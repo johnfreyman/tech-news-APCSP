@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-11-30-daily",
+  "date": "2026-11-30",
+  "coverage": "Nine stories · RuneScape breach, court cyberattack, Telnet, GTA 6 AI ports, encrypted AI, AI teamwork, smart glasses, SKA, Planet X2",
+  "cards": [
+    {
+      "id": "runescape-breach",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "RuneScape maker asks all players to change passwords after breach",
+      "summary": "Jagex, which makes RuneScape and Old School RuneScape, took both games offline Saturday after detecting unauthorized access to its systems. It confirmed a breach exposing millions of player email addresses and possibly hashed passwords and authenticator information. Service is back. Authenticator-app two-factor sign-in has been temporarily disabled, so players sign in with email codes. Jagex says no game information or payment details were exposed.",
+      "whyItMatters": "Even scrambled passwords are worth changing after a breach, especially if you reuse them elsewhere. Expect phishing emails pretending to be from the company.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Two-factor sign-in adds a second check; Jagex paused authenticator apps because data behind them may have been exposed."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "date": "2026-11-29",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+        }
+      ]
+    },
+    {
+      "id": "cook-county-court-paper",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Cyber incident forces large US county court back to paper",
+      "summary": "A cybersecurity incident on Thanksgiving Day targeted the online portal of the Cook County Circuit Court in Illinois and knocked its case management system offline. Starting Monday, November 30, the clerk's office is processing all case types on paper until the database is fixed. The clerk's office says users' personal information was not compromised. Hearings will go ahead, but processing delays are expected.",
+      "whyItMatters": "When one key computer system fails, whole public services can slow down. Backup plans, even low-tech ones like paper, keep essential work going.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "A single central database can become a single point of failure; redundancy and backup procedures add fault tolerance."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "date": "2026-11-30",
+          "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
+        }
+      ]
+    },
+    {
+      "id": "windows-telnet-deprecated",
+      "type": "news",
+      "category": "Networks",
+      "headline": "Microsoft will remove the decades-old Telnet tool from Windows",
+      "summary": "Microsoft has added the Telnet Client to its list of deprecated Windows features, saying it \"will be removed from Windows in a future release.\" Telnet is one of the internet's earliest ways to control a remote computer by typing commands. It sends everything, including passwords, as plain readable text. Newer tools such as SSH, which arrived in the mid-1990s, encrypt the connection instead. Microsoft has not given a removal date.",
+      "whyItMatters": "Protocols designed for a small, trusted early internet often aren't safe today. Knowing which tools encrypt your data helps you choose secure ones.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Protocols are agreed-upon rules for communication; Telnet sends plaintext, while SSH adds encryption."
+      },
+      "sources": [
+        {
+          "name": "The Register",
+          "date": "2026-11-30",
+          "url": "https://www.theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254"
+        }
+      ]
+    },
+    {
+      "id": "ai-game-cloning-gta6",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "AI tools speed unofficial efforts to bring GTA 6 to PC",
+      "summary": "Grand Theft Auto 6 is out only on consoles, but after a leak of files from an Xbox development build, groups are using AI coding tools to try to make it run on PC. One method is decompilation: turning a finished program back into something close to its original source code. Publisher Take-Two has sent takedown notices to public projects. A UK lawyer told the BBC that anyone releasing a clone would almost certainly be infringing copyright.",
+      "whyItMatters": "AI makes copying software faster, which worries game makers large and small. Being able to rebuild code does not give you the legal right to share it.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Copyright protects code just as it protects art and music; who may copy and redistribute it is a legal question, not a technical one."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "date": "2026-11-28",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"
+        }
+      ]
+    },
+    {
+      "id": "bel-0-encrypted-chatbot",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "Research chatbot answers questions it cannot read",
+      "summary": "Belfort Labs, a spinoff from KU Leuven in Belgium, released a three-day research preview of Bel-0, a chatbot built on fully homomorphic encryption. That kind of encryption lets a computer process data while it stays scrambled, so in principle the server never sees your question or its own answer. The company says it is about 70 times slower and over 600 times costlier to run than a normal model, and the demo still uses one shared key, so it is not yet private.",
+      "whyItMatters": "Most chatbots can read everything you type. This shows a possible way to get AI help without handing over your private data, though it is far from ready.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Encryption usually must be undone before data can be used; homomorphic encryption lets programs compute on data that stays encrypted."
+      },
+      "sources": [
+        {
+          "name": "WIRED",
+          "date": "2026-11-30",
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+        }
+      ]
+    },
+    {
+      "id": "mit-ai-human-teams",
+      "type": "news",
+      "category": "AI",
+      "headline": "MIT model predicts when AI help makes people's decisions worse",
+      "summary": "MIT researchers built a framework to estimate when AI assistance helps or hurts a person's choices. It focuses on two biases: counting the same evidence twice when the AI already knows what you know, and trusting the AI too much or too little. In a study with multiple-choice questions on physics, math and moral dilemmas, AI help improved accuracy, but people underused it. Calibrating their trust raised team scores by 2.6 percentage points.",
+      "whyItMatters": "Using AI well means knowing when to rely on it and when to check it. How well you combine its answer with your own thinking affects your results.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Researchers modeled human behavior and tested it with data to see how people and algorithms work together."
+      },
+      "sources": [
+        {
+          "name": "MIT News",
+          "date": "2026-11-30",
+          "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+        }
+      ]
+    },
+    {
+      "id": "smart-glasses-restrictions",
+      "type": "news",
+      "category": "Wearables",
+      "headline": "Schools, pools and venues worldwide restrict camera smart glasses",
+      "summary": "WIRED has tracked more than two dozen places that have restricted camera-equipped smart glasses such as Ray-Ban Meta glasses. They include schools in two Australian states, a school district in Carson City, Nevada, public pools, museums and concerts. Many cite secret filming, since the only signal is a small flashing light. South Korea banned them during exams. Meta says the glasses are helpful and that existing filming rules should be applied consistently.",
+      "whyItMatters": "Wearable cameras make it easy to record people without their knowledge. Schools and communities are deciding where these devices belong, and your consent matters.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "New devices raise questions about consent and privacy that laws and policies are still working out."
+      },
+      "sources": [
+        {
+          "name": "WIRED",
+          "date": "2026-11-29",
+          "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+        }
+      ]
+    },
+    {
+      "id": "ska-low-supercomputer",
+      "type": "news",
+      "category": "Space computing",
+      "headline": "Giant radio telescope builds computers for a flood of space data",
+      "summary": "The SKA-Low radio telescope, under construction in Western Australia, is expected to start observing in 2030. Each of its hundreds of antenna stations will produce about 47 petabytes of raw data a year. Data will travel about 800 km to Perth over an 8-terabit-per-second fiber link, where a new supercomputer does about 2 petaflops (quadrillion calculations a second). The team expects to need 50 petaflops by 2030 and is writing software to strip out noise.",
+      "whyItMatters": "Modern astronomy depends as much on code and computing power as on telescopes. Big science needs programmers who can handle enormous datasets.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Processing data at this scale requires parallel computing and algorithms like the Fast Fourier Transform to filter noise."
+      },
+      "sources": [
+        {
+          "name": "The Register",
+          "date": "2026-11-30",
+          "url": "https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246"
+        }
+      ]
+    },
+    {
+      "id": "planet-x2-simulations",
+      "type": "news",
+      "category": "Space science",
+      "headline": "Computer simulations suggest a smaller hidden planet beyond Neptune",
+      "summary": "Some very distant objects in our solar system have oddly clustered orbits, as if something massive is pulling on them. A team led by Patryk Sofia Lykawka ran computer simulations of the solar system's history and suggests a rocky, icy planet 1.5 to 2 times Earth's mass, orbiting 200 to 500 times farther from the sun than Earth. No survey has found it, and some astronomers think the clustering is chance. The Rubin Observatory may settle it.",
+      "whyItMatters": "Simulations let scientists test ideas about things they cannot see yet, then tell telescopes where to look. A prediction is not a discovery until it is observed.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Simulations model complex systems over time, letting researchers test many what-if scenarios that cannot be run in real life."
+      },
+      "sources": [
+        {
+          "name": "Space.com",
+          "date": "2026-11-30",
+          "url": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune"
+        }
+      ]
+    }
+  ]
+}
