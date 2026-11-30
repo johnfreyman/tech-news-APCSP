@@ -1,187 +1,177 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-11-27-daily",
-  "date": "2026-11-27",
-  "coverage": "Nine stories · Backloggd breach, AI voice scam, UV chip, Android addresses, X teen controls, Etsy AI, Backblaze, screen time, peatlands",
+  "editionId": "2026-11-30-daily",
+  "date": "2026-11-30",
+  "coverage": "Nine stories · RuneScape breach, court cyberattack, Telnet, GTA 6 AI ports, encrypted AI, AI teamwork, smart glasses, SKA, Planet X2",
   "cards": [
     {
-      "id": "backloggd-breach",
+      "id": "runescape-breach",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "Game-logging site Backloggd asks users to change passwords after breach",
-      "summary": "Backloggd, a site with about 1 million users who log and rate the video games they play, says someone exploited a bug to reach its admin tools. The attacker saw usernames, email addresses, hashed passwords and sign-in IP addresses. Hashing scrambles a password one way so the site never stores the original, but the admin warned that weak or common passwords can still be guessed from their hashes. Payment details, handled by Patreon, were not exposed.",
-      "whyItMatters": "If you reuse one password on several sites, a breach anywhere puts all those accounts at risk. Unique passwords, a password manager or passkeys limit the damage.",
+      "headline": "RuneScape maker asks all players to change passwords after breach",
+      "summary": "Jagex, which makes RuneScape and Old School RuneScape, took both games offline Saturday after detecting unauthorized access to its systems. It confirmed a breach exposing millions of player email addresses and possibly hashed passwords and authenticator information. Service is back. Authenticator-app two-factor sign-in has been temporarily disabled, so players sign in with email codes. Jagex says no game information or payment details were exposed.",
+      "whyItMatters": "Even scrambled passwords are worth changing after a breach, especially if you reuse them elsewhere. Expect phishing emails pretending to be from the company.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Hashing protects stored passwords, but attackers can hash common passwords and compare the results to find matches."
+        "connection": "Two-factor sign-in adds a second check; Jagex paused authenticator apps because data behind them may have been exposed."
       },
       "sources": [
         {
-          "name": "Engadget",
-          "date": "2026-11-26",
-          "url": "https://www.engadget.com/2329256/backloggd-breach-november-2026-password-reset/"
+          "name": "The Verge",
+          "date": "2026-11-29",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
         }
       ]
     },
     {
-      "id": "ai-voice-clone-scam-sentence",
+      "id": "cook-county-court-paper",
       "type": "news",
-      "category": "AI and crime",
-      "headline": "Man gets nearly 4 years in prison for AI voice-clone scam",
-      "summary": "A Florida man was sentenced to 47 months in prison after using AI to clone the voice of streamer N3on. Federal prosecutors say he pretended to be the streamer and his representative to convince the creators of a cryptocurrency project that N3on would promote it. They sent him about $260,000 in cryptocurrency. He pleaded guilty to money laundering and aggravated identity theft and must repay the victims.",
-      "whyItMatters": "A familiar voice on a call or voice message is no longer proof of who is speaking. Checking a request through a second, trusted channel can stop this kind of scam.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "AI can copy a person's voice from recordings, so audio alone can no longer verify someone's identity."
-      },
-      "sources": [
-        {
-          "name": "Engadget",
-          "date": "2026-11-26",
-          "url": "https://www.engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer/"
-        }
-      ]
-    },
-    {
-      "id": "harvard-uv-light-chip",
-      "type": "news",
-      "category": "Hardware",
-      "headline": "Harvard chip makes ultraviolet light 120 times stronger than before",
-      "summary": "Ultraviolet (UV) light loses power quickly as it travels through the tiny light channels on a chip. A Harvard team instead built a chip that makes UV light on the spot: inside a crystal called lithium niobate, two photons of red light combine into one UV photon. The researchers say their device produces about 120 times more UV power than similar earlier devices. Chip-sized UV sources could one day help shrink quantum computers and atomic clocks.",
-      "whyItMatters": "Many future technologies depend on making today's bulky lab equipment small enough to fit on a chip, the same path that turned room-sized computers into phones.",
+      "category": "Cybersecurity",
+      "headline": "Cyber incident forces large US county court back to paper",
+      "summary": "A cybersecurity incident on Thanksgiving Day targeted the online portal of the Cook County Circuit Court in Illinois and knocked its case management system offline. Starting Monday, November 30, the clerk's office is processing all case types on paper until the database is fixed. The clerk's office says users' personal information was not compromised. Hearings will go ahead, but processing delays are expected.",
+      "whyItMatters": "When one key computer system fails, whole public services can slow down. Backup plans, even low-tech ones like paper, keep essential work going.",
       "csp": {
         "idea": "Computer Systems and Networks",
-        "connection": "Photonic chips move information with light instead of electricity, an alternative way to build computing hardware."
-      },
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "date": "2026-11-26",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm"
-        }
-      ]
-    },
-    {
-      "id": "android-developer-addresses",
-      "type": "news",
-      "category": "Apps",
-      "headline": "Google will publish some Android developers' addresses worldwide",
-      "summary": "To meet European Union rules, Google says Android developers who earn money from their apps must declare themselves \"traders\" by February 1, 2027. Starting March 1, their phone number and address will be shown to Play Store users everywhere, and Google does not accept PO boxes. Independent developers who work from home worry about privacy. Apple, under the same rules, shows addresses only in the affected European countries and allows PO boxes.",
-      "whyItMatters": "Many app makers are teens or solo coders working from home. The same law can be applied in very different ways, with real effects on people's privacy.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Once personal data is published online, it can be copied and reused anywhere, so where it is shown matters."
+        "connection": "A single central database can become a single point of failure; redundancy and backup procedures add fault tolerance."
       },
       "sources": [
         {
           "name": "The Verge",
-          "date": "2026-11-26",
-          "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu"
-        },
-        {
-          "name": "Engadget",
-          "date": "2026-11-27",
-          "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/"
+          "date": "2026-11-30",
+          "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
         }
       ]
     },
     {
-      "id": "x-parental-controls",
+      "id": "windows-telnet-deprecated",
       "type": "news",
-      "category": "Social media",
-      "headline": "X adds its first parental controls for teen accounts",
-      "summary": "X, formerly Twitter, now lets a parent or guardian link to a 13- to 17-year-old's account if both agree. Parents can see time spent, set daily limits, approve new followers, filter words and control who can send direct messages. X says parents cannot read private messages, see searches or post as the teen, and the teen can see every change. Teen accounts also default to a protected mode that restricts sensitive media and blocks targeted ads.",
-      "whyItMatters": "Apps are under growing pressure to protect teen users. These controls try to balance safety with a teen's privacy, a trade-off every platform has to design.",
+      "category": "Networks",
+      "headline": "Microsoft will remove the decades-old Telnet tool from Windows",
+      "summary": "Microsoft has added the Telnet Client to its list of deprecated Windows features, saying it \"will be removed from Windows in a future release.\" Telnet is one of the internet's earliest ways to control a remote computer by typing commands. It sends everything, including passwords, as plain readable text. Newer tools such as SSH, which arrived in the mid-1990s, encrypt the connection instead. Microsoft has not given a removal date.",
+      "whyItMatters": "Protocols designed for a small, trusted early internet often aren't safe today. Knowing which tools encrypt your data helps you choose secure ones.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Protocols are agreed-upon rules for communication; Telnet sends plaintext, while SSH adds encryption."
+      },
+      "sources": [
+        {
+          "name": "The Register",
+          "date": "2026-11-30",
+          "url": "https://www.theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254"
+        }
+      ]
+    },
+    {
+      "id": "ai-game-cloning-gta6",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "AI tools speed unofficial efforts to bring GTA 6 to PC",
+      "summary": "Grand Theft Auto 6 is out only on consoles, but after a leak of files from an Xbox development build, groups are using AI coding tools to try to make it run on PC. One method is decompilation: turning a finished program back into something close to its original source code. Publisher Take-Two has sent takedown notices to public projects. A UK lawyer told the BBC that anyone releasing a clone would almost certainly be infringing copyright.",
+      "whyItMatters": "AI makes copying software faster, which worries game makers large and small. Being able to rebuild code does not give you the legal right to share it.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Designers choose which data parents can see and which stays private; those choices are built into the software."
+        "connection": "Copyright protects code just as it protects art and music; who may copy and redistribute it is a legal question, not a technical one."
       },
       "sources": [
         {
-          "name": "The Verge",
-          "date": "2026-11-26",
-          "url": "https://www.theverge.com/news/1043078/x-parental-controls-features"
-        },
-        {
-          "name": "Engadget",
-          "date": "2026-11-26",
-          "url": "https://www.engadget.com/2329049/x-is-adding-its-first-ever-parental-controls/"
+          "name": "BBC News",
+          "date": "2026-11-28",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"
         }
       ]
     },
     {
-      "id": "etsy-ai-terms",
-      "type": "news",
-      "category": "Creators",
-      "headline": "Etsy says it won't train AI to copy sellers' work",
-      "summary": "Etsy, an online marketplace for handmade goods, updated its terms to let it and its partners use sellers' content to train artificial intelligence. Some sellers closed long-running shops in protest. Etsy's CEO now says the company will not train AI models to create copies of sellers' items. One illustrator told Ars Technica the clarification was \"sugar coating\" and that he still plans to close his 15-year-old store on December 1.",
-      "whyItMatters": "Artists and creators want a say in whether their work trains AI. Terms of service, the rules you agree to when you sign up, decide what a company can do with your uploads.",
-      "csp": {
-        "idea": "Data",
-        "connection": "AI models learn patterns from training data, so who supplies that data and with what permission is a key question."
-      },
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "date": "2026-11-25",
-          "url": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/"
-        }
-      ]
-    },
-    {
-      "id": "backblaze-privacy-policy",
+      "id": "bel-0-encrypted-chatbot",
       "type": "news",
       "category": "Privacy",
-      "headline": "Backup company's new privacy policy worries some customers",
-      "summary": "Backblaze, which stores computer backups and files in the cloud, has a new privacy policy taking effect December 1. It says some account information, such as names, IP addresses and purchase history, may be sold or shared for targeted advertising. Some customers worried about their stored files. Backblaze told Ars Technica that the policy covers website and marketing data only, and that it does not sell or share the contents of customers' files.",
-      "whyItMatters": "Privacy policies are long, but they explain what a company can do with your information. Knowing the difference between account data and your actual files helps you judge the risk.",
+      "headline": "Research chatbot answers questions it cannot read",
+      "summary": "Belfort Labs, a spinoff from KU Leuven in Belgium, released a three-day research preview of Bel-0, a chatbot built on fully homomorphic encryption. That kind of encryption lets a computer process data while it stays scrambled, so in principle the server never sees your question or its own answer. The company says it is about 70 times slower and over 600 times costlier to run than a normal model, and the demo still uses one shared key, so it is not yet private.",
+      "whyItMatters": "Most chatbots can read everything you type. This shows a possible way to get AI help without handing over your private data, though it is far from ready.",
       "csp": {
         "idea": "Data",
-        "connection": "Metadata, like an IP address or purchase history, can reveal a lot about a person even without the contents of their files."
+        "connection": "Encryption usually must be undone before data can be used; homomorphic encryption lets programs compute on data that stays encrypted."
       },
       "sources": [
         {
-          "name": "Ars Technica",
-          "date": "2026-11-25",
-          "url": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/"
+          "name": "WIRED",
+          "date": "2026-11-30",
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
         }
       ]
     },
     {
-      "id": "screen-time-sensitive-ages",
+      "id": "mit-ai-human-teams",
       "type": "news",
-      "category": "Health tech",
-      "headline": "Screen time at ages 1 and 6 linked to later learning",
-      "summary": "Researchers in Singapore and France followed 502 children whose parents reported their screen viewing six times from infancy to middle childhood. Kids who watched more at age 1 and around age 6, when school starts, tended to score lower on academic tests at 9 and on working memory, the ability to hold and use information, at 10.5. The study shows a link, not proof that screens caused the differences.",
-      "whyItMatters": "When screen time happens may matter as much as how much. It is a reminder to separate correlation from cause when reading health studies about technology.",
+      "category": "AI",
+      "headline": "MIT model predicts when AI help makes people's decisions worse",
+      "summary": "MIT researchers built a framework to estimate when AI assistance helps or hurts a person's choices. It focuses on two biases: counting the same evidence twice when the AI already knows what you know, and trusting the AI too much or too little. In a study with multiple-choice questions on physics, math and moral dilemmas, AI help improved accuracy, but people underused it. Calibrating their trust raised team scores by 2.6 percentage points.",
+      "whyItMatters": "Using AI well means knowing when to rely on it and when to check it. How well you combine its answer with your own thinking affects your results.",
       "csp": {
-        "idea": "Data",
-        "connection": "Researchers found patterns by tracking the same children over years, but correlation in data does not prove cause and effect."
-      },
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "date": "2026-11-26",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm"
-        }
-      ]
-    },
-    {
-      "id": "peatland-drainage-warming",
-      "type": "news",
-      "category": "Climate",
-      "headline": "Draining wetlands caused about 2.7% of today's human-made warming",
-      "summary": "Peatlands, such as bogs and swamps, store about 30 percent of the world's soil carbon on only 3 to 4 percent of Earth's land. When people drain them for farms or building, the dried peat releases carbon dioxide for centuries. MIT researchers combined worldwide drainage data with models of how emissions change, and estimate that peatland drainage accounts for about 2.7 percent of present-day human-caused warming. The study appears in Nature.",
-      "whyItMatters": "Climate scientists rely on combining large datasets with computer models to measure effects no one can observe directly, and those results guide restoration efforts.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Combining data from many sources with models lets researchers estimate a global effect that cannot be measured directly."
+        "idea": "Impact of Computing",
+        "connection": "Researchers modeled human behavior and tested it with data to see how people and algorithms work together."
       },
       "sources": [
         {
           "name": "MIT News",
-          "date": "2026-11-25",
-          "url": "https://news.mit.edu/2026/draining-peatlands-leaves-long-warming-legacy-1125"
+          "date": "2026-11-30",
+          "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+        }
+      ]
+    },
+    {
+      "id": "smart-glasses-restrictions",
+      "type": "news",
+      "category": "Wearables",
+      "headline": "Schools, pools and venues worldwide restrict camera smart glasses",
+      "summary": "WIRED has tracked more than two dozen places that have restricted camera-equipped smart glasses such as Ray-Ban Meta glasses. They include schools in two Australian states, a school district in Carson City, Nevada, public pools, museums and concerts. Many cite secret filming, since the only signal is a small flashing light. South Korea banned them during exams. Meta says the glasses are helpful and that existing filming rules should be applied consistently.",
+      "whyItMatters": "Wearable cameras make it easy to record people without their knowledge. Schools and communities are deciding where these devices belong, and your consent matters.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "New devices raise questions about consent and privacy that laws and policies are still working out."
+      },
+      "sources": [
+        {
+          "name": "WIRED",
+          "date": "2026-11-29",
+          "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+        }
+      ]
+    },
+    {
+      "id": "ska-low-supercomputer",
+      "type": "news",
+      "category": "Space computing",
+      "headline": "Giant radio telescope builds computers for a flood of space data",
+      "summary": "The SKA-Low radio telescope, under construction in Western Australia, is expected to start observing in 2030. Each of its hundreds of antenna stations will produce about 47 petabytes of raw data a year. Data will travel about 800 km to Perth over an 8-terabit-per-second fiber link, where a new supercomputer does about 2 petaflops (quadrillion calculations a second). The team expects to need 50 petaflops by 2030 and is writing software to strip out noise.",
+      "whyItMatters": "Modern astronomy depends as much on code and computing power as on telescopes. Big science needs programmers who can handle enormous datasets.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Processing data at this scale requires parallel computing and algorithms like the Fast Fourier Transform to filter noise."
+      },
+      "sources": [
+        {
+          "name": "The Register",
+          "date": "2026-11-30",
+          "url": "https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246"
+        }
+      ]
+    },
+    {
+      "id": "planet-x2-simulations",
+      "type": "news",
+      "category": "Space science",
+      "headline": "Computer simulations suggest a smaller hidden planet beyond Neptune",
+      "summary": "Some very distant objects in our solar system have oddly clustered orbits, as if something massive is pulling on them. A team led by Patryk Sofia Lykawka ran computer simulations of the solar system's history and suggests a rocky, icy planet 1.5 to 2 times Earth's mass, orbiting 200 to 500 times farther from the sun than Earth. No survey has found it, and some astronomers think the clustering is chance. The Rubin Observatory may settle it.",
+      "whyItMatters": "Simulations let scientists test ideas about things they cannot see yet, then tell telescopes where to look. A prediction is not a discovery until it is observed.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Simulations model complex systems over time, letting researchers test many what-if scenarios that cannot be run in real life."
+      },
+      "sources": [
+        {
+          "name": "Space.com",
+          "date": "2026-11-30",
+          "url": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune"
         }
       ]
     }
