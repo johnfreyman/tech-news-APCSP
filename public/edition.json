@@ -1,177 +1,192 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-11-30-daily",
-  "date": "2026-11-30",
-  "coverage": "Nine stories · RuneScape breach, court cyberattack, Telnet, GTA 6 AI ports, encrypted AI, AI teamwork, smart glasses, SKA, Planet X2",
+  "editionId": "2026-12-01-daily",
+  "date": "2026-12-01",
+  "coverage": "Nine stories · College Board hack, lattice math, Steam Next Fest, Google AI opt-out, AI dialect bias, robot dog, gaming study, qubits, VR flock",
   "cards": [
     {
-      "id": "runescape-breach",
+      "id": "college-board-accounts-breach",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "RuneScape maker asks all players to change passwords after breach",
-      "summary": "Jagex, which makes RuneScape and Old School RuneScape, took both games offline Saturday after detecting unauthorized access to its systems. It confirmed a breach exposing millions of player email addresses and possibly hashed passwords and authenticator information. Service is back. Authenticator-app two-factor sign-in has been temporarily disabled, so players sign in with email codes. Jagex says no game information or payment details were exposed.",
-      "whyItMatters": "Even scrambled passwords are worth changing after a breach, especially if you reuse them elsewhere. Expect phishing emails pretending to be from the company.",
+      "headline": "College Board says some student accounts were hacked before SAT",
+      "summary": "The College Board, the nonprofit that runs the SAT and AP exams, said attackers broke into systems used to create accounts and submit CSS Profile financial aid forms. Users noticed passwords being reset without permission last week. The board says a subset of accounts was affected and test scores do not appear to have been accessed. It signed everyone out, required new passwords and added a one-time code at sign-in.",
+      "whyItMatters": "Many students have College Board accounts. If you got a reset email you did not request, use a fresh password and watch for phishing messages that pretend to be from the board.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Two-factor sign-in adds a second check; Jagex paused authenticator apps because data behind them may have been exposed."
+        "connection": "A one-time sign-in code is multi-factor authentication: a stolen password alone is no longer enough to log in."
       },
       "sources": [
         {
-          "name": "The Verge",
-          "date": "2026-11-29",
-          "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+          "name": "AP via Tech Xplore",
+          "date": "2026-12-01",
+          "url": "https://techxplore.com/news/2026-12-nonprofit-sat-student-accounts-hacked.html"
         }
       ]
     },
     {
-      "id": "cook-county-court-paper",
+      "id": "lattice-crypto-theory",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "Cyber incident forces large US county court back to paper",
-      "summary": "A cybersecurity incident on Thanksgiving Day targeted the online portal of the Cook County Circuit Court in Illinois and knocked its case management system offline. Starting Monday, November 30, the clerk's office is processing all case types on paper until the database is fixed. The clerk's office says users' personal information was not compromised. Hearings will go ahead, but processing delays are expected.",
-      "whyItMatters": "When one key computer system fails, whole public services can slow down. Backup plans, even low-tech ones like paper, keep essential work going.",
+      "headline": "AI-assisted math finds theoretical crack in quantum-safe encryption",
+      "summary": "Anthropic released research, produced with unreleased Claude models, describing a faster theoretical attack on lattice math behind new \"post-quantum\" encryption standards, which are designed to resist future quantum computers. An independent review group of cryptographers says the attack needs a large quantum computer and vastly more computing than is practical. Anthropic says there are no real-world consequences for today's security.",
+      "whyItMatters": "Encryption protects your messages and passwords. Experts still advise switching to quantum-safe methods, while designing systems so one scheme can be swapped out if it weakens.",
       "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "A single central database can become a single point of failure; redundancy and backup procedures add fault tolerance."
+        "idea": "Algorithms and Programming",
+        "connection": "Encryption is secure when breaking it takes an unreasonable amount of time; this result changes the theory, not the practice."
       },
       "sources": [
         {
-          "name": "The Verge",
+          "name": "Cryptography Incident Review Group",
           "date": "2026-11-30",
-          "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "name": "Scientific American",
+          "date": "2026-11-30",
+          "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
+        },
+        {
+          "name": "AP via Tech Xplore",
+          "date": "2026-12-01",
+          "url": "https://techxplore.com/news/2026-12-anthropic-theoretical-encryption-internet.html"
         }
       ]
     },
     {
-      "id": "windows-telnet-deprecated",
-      "type": "news",
-      "category": "Networks",
-      "headline": "Microsoft will remove the decades-old Telnet tool from Windows",
-      "summary": "Microsoft has added the Telnet Client to its list of deprecated Windows features, saying it \"will be removed from Windows in a future release.\" Telnet is one of the internet's earliest ways to control a remote computer by typing commands. It sends everything, including passwords, as plain readable text. Newer tools such as SSH, which arrived in the mid-1990s, encrypt the connection instead. Microsoft has not given a removal date.",
-      "whyItMatters": "Protocols designed for a small, trusted early internet often aren't safe today. Knowing which tools encrypt your data helps you choose secure ones.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Protocols are agreed-upon rules for communication; Telnet sends plaintext, while SSH adds encryption."
-      },
-      "sources": [
-        {
-          "name": "The Register",
-          "date": "2026-11-30",
-          "url": "https://www.theregister.com/os-platforms/2026/11/30/microsoft-binning-telnet-client-in-future-windows-release/5313254"
-        }
-      ]
-    },
-    {
-      "id": "ai-game-cloning-gta6",
+      "id": "steam-next-fest-canceled",
       "type": "news",
       "category": "Gaming",
-      "headline": "AI tools speed unofficial efforts to bring GTA 6 to PC",
-      "summary": "Grand Theft Auto 6 is out only on consoles, but after a leak of files from an Xbox development build, groups are using AI coding tools to try to make it run on PC. One method is decompilation: turning a finished program back into something close to its original source code. Publisher Take-Two has sent takedown notices to public projects. A UK lawyer told the BBC that anyone releasing a clone would almost certainly be infringing copyright.",
-      "whyItMatters": "AI makes copying software faster, which worries game makers large and small. Being able to rebuild code does not give you the legal right to share it.",
+      "headline": "Valve cancels February Steam Next Fest as game submissions surge",
+      "summary": "Valve canceled its February 2027 Steam Next Fest, a week when players try free demos of upcoming games. Valve cited a big increase in games shipping on Steam, which has slowed its review process. Ars Technica reports Steam releases rose from about 2,000 in October 2025 to 3,765 in October 2026, and many new games disclose AI use. The June event is still planned.",
+      "whyItMatters": "Tools that make creating easier can flood a platform faster than humans can review it. That affects which indie games you discover.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Copyright protects code just as it protects art and music; who may copy and redistribute it is a legal question, not a technical one."
+        "connection": "Scale matters: a review process that works for 2,000 games a month can break at nearly double that."
       },
       "sources": [
         {
-          "name": "BBC News",
-          "date": "2026-11-28",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"
+          "name": "Ars Technica",
+          "date": "2026-11-30",
+          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
         }
       ]
     },
     {
-      "id": "bel-0-encrypted-chatbot",
+      "id": "google-ai-training-optout",
       "type": "news",
       "category": "Privacy",
-      "headline": "Research chatbot answers questions it cannot read",
-      "summary": "Belfort Labs, a spinoff from KU Leuven in Belgium, released a three-day research preview of Bel-0, a chatbot built on fully homomorphic encryption. That kind of encryption lets a computer process data while it stays scrambled, so in principle the server never sees your question or its own answer. The company says it is about 70 times slower and over 600 times costlier to run than a normal model, and the demo still uses one shared key, so it is not yet private.",
-      "whyItMatters": "Most chatbots can read everything you type. This shows a possible way to get AI help without handing over your private data, though it is far from ready.",
+      "headline": "Google adds separate opt-out from AI training on searches",
+      "summary": "Google is adding a setting that lets people keep their search history saved while stopping future Search, Maps and Shopping activity from being used to train its generative AI models. Previously, the main way to avoid that training was to turn off search history entirely. Google says the control is rolling out globally over the coming months.",
+      "whyItMatters": "Your searches are data that can train AI. Separate settings let you choose what you share instead of facing an all-or-nothing choice.",
       "csp": {
         "idea": "Data",
-        "connection": "Encryption usually must be undone before data can be used; homomorphic encryption lets programs compute on data that stays encrypted."
+        "connection": "Data collected for one purpose, like showing your history, can be reused for another, like training models."
       },
       "sources": [
         {
-          "name": "WIRED",
+          "name": "Google",
           "date": "2026-11-30",
-          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "name": "TechCrunch",
+          "date": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
         }
       ]
     },
     {
-      "id": "mit-ai-human-teams",
+      "id": "ai-dialect-bias-study",
       "type": "news",
       "category": "AI",
-      "headline": "MIT model predicts when AI help makes people's decisions worse",
-      "summary": "MIT researchers built a framework to estimate when AI assistance helps or hurts a person's choices. It focuses on two biases: counting the same evidence twice when the AI already knows what you know, and trusting the AI too much or too little. In a study with multiple-choice questions on physics, math and moral dilemmas, AI help improved accuracy, but people underused it. Calibrating their trust raised team scores by 2.6 percentage points.",
-      "whyItMatters": "Using AI well means knowing when to rely on it and when to check it. How well you combine its answer with your own thinking affects your results.",
+      "headline": "Study finds AI models judge people by how they write",
+      "summary": "Dalhousie University researchers gave 10 open-weight AI language models the same sentences written in four English varieties and asked them to judge people in housing scenarios, like picking a roommate. The models linked African American Vernacular English and Nigerian Pidgin with more negative traits. The researchers say standard checks of a model's answers can miss these hidden biases.",
+      "whyItMatters": "AI is being tested for screening tasks like rentals and hiring. Bias that depends on writing style can treat people unfairly even when the meaning is identical.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Researchers modeled human behavior and tested it with data to see how people and algorithms work together."
+        "connection": "Models learn from human-written data, so they can absorb and repeat human biases."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-11-30",
+          "url": "https://techxplore.com/news/2026-11-affect-ai-hidden-biases.html"
+        }
+      ]
+    },
+    {
+      "id": "robot-dog-alps-hike",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "AI-guided robot dog hikes Swiss Alps trails mostly on its own",
+      "summary": "ETH Zurich and Apple researchers used a four-legged robot with cameras and lidar, a laser distance sensor, to hike a 10-kilometer trail near Zermatt. An AI model that understands images labeled terrain like gravel, grass and water as safe or risky. The robot ran on its own 96.7% of the time, with two major human interventions for safety. It still needs internet access and a preplanned route.",
+      "whyItMatters": "Robots that read messy outdoor terrain could help with search and rescue or inspections, but humans still step in when stakes are high.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Control systems were trained in simulation with reinforcement learning: trial, error and reward."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-11-29",
+          "url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html"
+        }
+      ]
+    },
+    {
+      "id": "gaming-screen-time-study",
+      "type": "news",
+      "category": "Health",
+      "headline": "Gaming hours alone do not predict gaming problems, study finds",
+      "summary": "Researchers from Iowa State University and the University of Geneva reanalyzed a two-year study of more than 3,000 children and young teens. For occasional gamers, more play time best predicted rising problem symptoms. For heavy gamers, changes in impulsivity mattered more than hours played. Better family relationships were linked to fewer problems. The data were self-reported.",
+      "whyItMatters": "A single number like screen time can hide what really matters. How and why someone plays can say more than how long.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Splitting data into groups revealed patterns that one overall average would hide."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-11-30",
+          "url": "https://techxplore.com/news/2026-11-screen-fallacy-gaming-vary-widely.html"
+        }
+      ]
+    },
+    {
+      "id": "quantum-error-decoder",
+      "type": "news",
+      "category": "Quantum computing",
+      "headline": "MIT decoder cuts errors in simulated quantum computers about 100-fold",
+      "summary": "Qubits, the basic units of quantum computers, are easily disturbed by noise, so systems must detect and fix errors quickly. MIT and Northeastern researchers adapted a decoder first built for wireless signals that ranks likely errors by probability instead of making rigid yes-or-no choices. In simulations, it cut error rates about 100 times versus a baseline. It has not yet been tested on real hardware.",
+      "whyItMatters": "Reliable error correction is one of the biggest hurdles before quantum computers become useful. Ideas from your phone's wireless tech are helping.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Like error checks in internet data, redundancy lets a system detect and repair corrupted bits."
       },
       "sources": [
         {
           "name": "MIT News",
-          "date": "2026-11-30",
-          "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+          "date": "2026-12-01",
+          "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201"
         }
       ]
     },
     {
-      "id": "smart-glasses-restrictions",
+      "id": "vr-flock-peripheral-vision",
       "type": "news",
-      "category": "Wearables",
-      "headline": "Schools, pools and venues worldwide restrict camera smart glasses",
-      "summary": "WIRED has tracked more than two dozen places that have restricted camera-equipped smart glasses such as Ray-Ban Meta glasses. They include schools in two Australian states, a school district in Carson City, Nevada, public pools, museums and concerts. Many cite secret filming, since the only signal is a small flashing light. South Korea banned them during exams. Meta says the glasses are helpful and that existing filming rules should be applied consistently.",
-      "whyItMatters": "Wearable cameras make it easy to record people without their knowledge. Schools and communities are deciding where these devices belong, and your consent matters.",
+      "category": "Virtual reality",
+      "headline": "VR flight with virtual birds shows side vision guides group movement",
+      "summary": "EPFL researchers had 40 volunteers wear VR headsets with eye tracking and \"fly\" with a flock of computer-generated birds. With only central vision, people stayed in the flock 63% of the time, versus 93% with normal vision. Peripheral vision alone worked about as well as normal sight. The team says the results could inform robot swarm algorithms.",
+      "whyItMatters": "VR lets scientists run controlled experiments impossible in real life. Understanding how we follow a group can help design safer drones and interfaces.",
       "csp": {
-        "idea": "Impact of Computing",
-        "connection": "New devices raise questions about consent and privacy that laws and policies are still working out."
+        "idea": "Creative Development",
+        "connection": "A simulation let researchers change one variable, what each person could see, while keeping everything else the same."
       },
       "sources": [
         {
-          "name": "WIRED",
-          "date": "2026-11-29",
-          "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
-        }
-      ]
-    },
-    {
-      "id": "ska-low-supercomputer",
-      "type": "news",
-      "category": "Space computing",
-      "headline": "Giant radio telescope builds computers for a flood of space data",
-      "summary": "The SKA-Low radio telescope, under construction in Western Australia, is expected to start observing in 2030. Each of its hundreds of antenna stations will produce about 47 petabytes of raw data a year. Data will travel about 800 km to Perth over an 8-terabit-per-second fiber link, where a new supercomputer does about 2 petaflops (quadrillion calculations a second). The team expects to need 50 petaflops by 2030 and is writing software to strip out noise.",
-      "whyItMatters": "Modern astronomy depends as much on code and computing power as on telescopes. Big science needs programmers who can handle enormous datasets.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Processing data at this scale requires parallel computing and algorithms like the Fast Fourier Transform to filter noise."
-      },
-      "sources": [
-        {
-          "name": "The Register",
-          "date": "2026-11-30",
-          "url": "https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246"
-        }
-      ]
-    },
-    {
-      "id": "planet-x2-simulations",
-      "type": "news",
-      "category": "Space science",
-      "headline": "Computer simulations suggest a smaller hidden planet beyond Neptune",
-      "summary": "Some very distant objects in our solar system have oddly clustered orbits, as if something massive is pulling on them. A team led by Patryk Sofia Lykawka ran computer simulations of the solar system's history and suggests a rocky, icy planet 1.5 to 2 times Earth's mass, orbiting 200 to 500 times farther from the sun than Earth. No survey has found it, and some astronomers think the clustering is chance. The Rubin Observatory may settle it.",
-      "whyItMatters": "Simulations let scientists test ideas about things they cannot see yet, then tell telescopes where to look. A prediction is not a discovery until it is observed.",
-      "csp": {
-        "idea": "Algorithms and Programming",
-        "connection": "Simulations model complex systems over time, letting researchers test many what-if scenarios that cannot be run in real life."
-      },
-      "sources": [
-        {
-          "name": "Space.com",
-          "date": "2026-11-30",
-          "url": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune"
+          "name": "Tech Xplore",
+          "date": "2026-12-01",
+          "url": "https://techxplore.com/news/2026-12-peripheral-vision-people-fly-flock.html"
         }
       ]
     }
