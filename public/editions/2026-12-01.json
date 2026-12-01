@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-01-daily",
+  "date": "2026-12-01",
+  "coverage": "Nine stories · College Board hack, lattice math, Steam Next Fest, Google AI opt-out, AI dialect bias, robot dog, gaming study, qubits, VR flock",
+  "cards": [
+    {
+      "id": "college-board-accounts-breach",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "College Board says some student accounts were hacked before SAT",
+      "summary": "The College Board, the nonprofit that runs the SAT and AP exams, said attackers broke into systems used to create accounts and submit CSS Profile financial aid forms. Users noticed passwords being reset without permission last week. The board says a subset of accounts was affected and test scores do not appear to have been accessed. It signed everyone out, required new passwords and added a one-time code at sign-in.",
+      "whyItMatters": "Many students have College Board accounts. If you got a reset email you did not request, use a fresh password and watch for phishing messages that pretend to be from the board.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "A one-time sign-in code is multi-factor authentication: a stolen password alone is no longer enough to log in."
+      },
+      "sources": [
+        {
+          "name": "AP via Tech Xplore",
+          "date": "2026-12-01",
+          "url": "https://techxplore.com/news/2026-12-nonprofit-sat-student-accounts-hacked.html"
+        }
+      ]
+    },
+    {
+      "id": "lattice-crypto-theory",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "AI-assisted math finds theoretical crack in quantum-safe encryption",
+      "summary": "Anthropic released research, produced with unreleased Claude models, describing a faster theoretical attack on lattice math behind new \"post-quantum\" encryption standards, which are designed to resist future quantum computers. An independent review group of cryptographers says the attack needs a large quantum computer and vastly more computing than is practical. Anthropic says there are no real-world consequences for today's security.",
+      "whyItMatters": "Encryption protects your messages and passwords. Experts still advise switching to quantum-safe methods, while designing systems so one scheme can be swapped out if it weakens.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Encryption is secure when breaking it takes an unreasonable amount of time; this result changes the theory, not the practice."
+      },
+      "sources": [
+        {
+          "name": "Cryptography Incident Review Group",
+          "date": "2026-11-30",
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "name": "Scientific American",
+          "date": "2026-11-30",
+          "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
+        },
+        {
+          "name": "AP via Tech Xplore",
+          "date": "2026-12-01",
+          "url": "https://techxplore.com/news/2026-12-anthropic-theoretical-encryption-internet.html"
+        }
+      ]
+    },
+    {
+      "id": "steam-next-fest-canceled",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "Valve cancels February Steam Next Fest as game submissions surge",
+      "summary": "Valve canceled its February 2027 Steam Next Fest, a week when players try free demos of upcoming games. Valve cited a big increase in games shipping on Steam, which has slowed its review process. Ars Technica reports Steam releases rose from about 2,000 in October 2025 to 3,765 in October 2026, and many new games disclose AI use. The June event is still planned.",
+      "whyItMatters": "Tools that make creating easier can flood a platform faster than humans can review it. That affects which indie games you discover.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Scale matters: a review process that works for 2,000 games a month can break at nearly double that."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-11-30",
+          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+        }
+      ]
+    },
+    {
+      "id": "google-ai-training-optout",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "Google adds separate opt-out from AI training on searches",
+      "summary": "Google is adding a setting that lets people keep their search history saved while stopping future Search, Maps and Shopping activity from being used to train its generative AI models. Previously, the main way to avoid that training was to turn off search history entirely. Google says the control is rolling out globally over the coming months.",
+      "whyItMatters": "Your searches are data that can train AI. Separate settings let you choose what you share instead of facing an all-or-nothing choice.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Data collected for one purpose, like showing your history, can be reused for another, like training models."
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "date": "2026-11-30",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "name": "TechCrunch",
+          "date": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ]
+    },
+    {
+      "id": "ai-dialect-bias-study",
+      "type": "news",
+      "category": "AI",
+      "headline": "Study finds AI models judge people by how they write",
+      "summary": "Dalhousie University researchers gave 10 open-weight AI language models the same sentences written in four English varieties and asked them to judge people in housing scenarios, like picking a roommate. The models linked African American Vernacular English and Nigerian Pidgin with more negative traits. The researchers say standard checks of a model's answers can miss these hidden biases.",
+      "whyItMatters": "AI is being tested for screening tasks like rentals and hiring. Bias that depends on writing style can treat people unfairly even when the meaning is identical.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Models learn from human-written data, so they can absorb and repeat human biases."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-11-30",
+          "url": "https://techxplore.com/news/2026-11-affect-ai-hidden-biases.html"
+        }
+      ]
+    },
+    {
+      "id": "robot-dog-alps-hike",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "AI-guided robot dog hikes Swiss Alps trails mostly on its own",
+      "summary": "ETH Zurich and Apple researchers used a four-legged robot with cameras and lidar, a laser distance sensor, to hike a 10-kilometer trail near Zermatt. An AI model that understands images labeled terrain like gravel, grass and water as safe or risky. The robot ran on its own 96.7% of the time, with two major human interventions for safety. It still needs internet access and a preplanned route.",
+      "whyItMatters": "Robots that read messy outdoor terrain could help with search and rescue or inspections, but humans still step in when stakes are high.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Control systems were trained in simulation with reinforcement learning: trial, error and reward."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-11-29",
+          "url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html"
+        }
+      ]
+    },
+    {
+      "id": "gaming-screen-time-study",
+      "type": "news",
+      "category": "Health",
+      "headline": "Gaming hours alone do not predict gaming problems, study finds",
+      "summary": "Researchers from Iowa State University and the University of Geneva reanalyzed a two-year study of more than 3,000 children and young teens. For occasional gamers, more play time best predicted rising problem symptoms. For heavy gamers, changes in impulsivity mattered more than hours played. Better family relationships were linked to fewer problems. The data were self-reported.",
+      "whyItMatters": "A single number like screen time can hide what really matters. How and why someone plays can say more than how long.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Splitting data into groups revealed patterns that one overall average would hide."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-11-30",
+          "url": "https://techxplore.com/news/2026-11-screen-fallacy-gaming-vary-widely.html"
+        }
+      ]
+    },
+    {
+      "id": "quantum-error-decoder",
+      "type": "news",
+      "category": "Quantum computing",
+      "headline": "MIT decoder cuts errors in simulated quantum computers about 100-fold",
+      "summary": "Qubits, the basic units of quantum computers, are easily disturbed by noise, so systems must detect and fix errors quickly. MIT and Northeastern researchers adapted a decoder first built for wireless signals that ranks likely errors by probability instead of making rigid yes-or-no choices. In simulations, it cut error rates about 100 times versus a baseline. It has not yet been tested on real hardware.",
+      "whyItMatters": "Reliable error correction is one of the biggest hurdles before quantum computers become useful. Ideas from your phone's wireless tech are helping.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Like error checks in internet data, redundancy lets a system detect and repair corrupted bits."
+      },
+      "sources": [
+        {
+          "name": "MIT News",
+          "date": "2026-12-01",
+          "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201"
+        }
+      ]
+    },
+    {
+      "id": "vr-flock-peripheral-vision",
+      "type": "news",
+      "category": "Virtual reality",
+      "headline": "VR flight with virtual birds shows side vision guides group movement",
+      "summary": "EPFL researchers had 40 volunteers wear VR headsets with eye tracking and \"fly\" with a flock of computer-generated birds. With only central vision, people stayed in the flock 63% of the time, versus 93% with normal vision. Peripheral vision alone worked about as well as normal sight. The team says the results could inform robot swarm algorithms.",
+      "whyItMatters": "VR lets scientists run controlled experiments impossible in real life. Understanding how we follow a group can help design safer drones and interfaces.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "A simulation let researchers change one variable, what each person could see, while keeping everything else the same."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-01",
+          "url": "https://techxplore.com/news/2026-12-peripheral-vision-people-fly-flock.html"
+        }
+      ]
+    }
+  ]
+}
