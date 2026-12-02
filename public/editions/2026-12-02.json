@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-02-daily",
+  "date": "2026-12-02",
+  "coverage": "Nine stories · Canada hacks, FAA outage, Character.AI data, smart bed update, Gemini lawsuit, YouTube Recap, mahjong AI, origami robot, Gaia",
+  "cards": [
+    {
+      "id": "canada-ai-assisted-hacks",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Canada says hackers used AI tools to break into government systems",
+      "summary": "Canada's government says attackers were inside several department networks for weeks, including an online export-permit system where a breach was found on Nov. 25. Defense Minister David McGuinty confirmed that data was stolen, though officials have not said what. Officials say the attackers used AI hacking tools that chain and repeat attack steps across many targets, and some public websites may go offline while weak spots are patched.",
+      "whyItMatters": "Automated tools let attackers find old, unpatched weaknesses faster. Installing updates quickly is one of the simplest defenses for any system, from a government site to your own laptop.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "A patch is a software fix for a known vulnerability; the sooner it is installed, the shorter the window attackers have to use it."
+      },
+      "sources": [
+        {
+          "name": "AP via Tech Xplore",
+          "date": "2026-12-01",
+          "url": "https://techxplore.com/news/2026-12-carney-compromised-canadian-cyberattack-ai.html"
+        },
+        {
+          "name": "TechCrunch",
+          "date": "2026-12-01",
+          "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+        }
+      ]
+    },
+    {
+      "id": "faa-outage-router-cause",
+      "type": "news",
+      "category": "Networks",
+      "headline": "One router install helped trigger November's nationwide flight halt",
+      "summary": "On Nov. 13, a U.S. ground stop halted departures for four hours and more than 16,000 flights were canceled. The FAA's chief told Congress the root cause was a faulty fiber-optic line plus a router forced into place at a radio center in Arkansas. That set off a flood of messages on a backup copper line. Contractor L3Harris blamed an incompatibility between two router types.",
+      "whyItMatters": "Engineers usually design networks so one failure stays local. This case shows how a small, hidden fault can spread when backup paths are not ready for the traffic.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Redundancy only improves fault tolerance if the backup path can handle the load when the main path fails."
+      },
+      "sources": [
+        {
+          "name": "AFP via Tech Xplore",
+          "date": "2026-12-02",
+          "url": "https://techxplore.com/news/2026-12-aviation-november-outage.html"
+        }
+      ]
+    },
+    {
+      "id": "character-ai-data-sale",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "States object as bankrupt Character.AI tries to sell users' chat data",
+      "summary": "Chatbot company Character.AI filed for bankruptcy in October and wants to sell data from about 21 million U.S. accounts, including chat logs and IP addresses. The lead bidder, a newly formed company, has offered $10 million. A coalition of 42 state attorneys general objected in bankruptcy court, arguing a buyer would not have to follow the company's privacy policy.",
+      "whyItMatters": "More than 2 million of the accounts were registered to minors. What you type into an app can outlast the company, so think about what you share with any chatbot.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Stored data is an asset that can change owners, so a privacy policy protects you only as long as someone enforces it."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "date": "2026-12-01",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        },
+        {
+          "name": "Gizmodo",
+          "date": "2026-11-25",
+          "url": "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664"
+        }
+      ]
+    },
+    {
+      "id": "eight-sleep-update-bricked",
+      "type": "news",
+      "category": "Smart Devices",
+      "headline": "Smart bed maker replaces devices after an update broke them",
+      "summary": "Eight Sleep says a firmware problem disabled some older Pod smart beds, which are run by a central control unit called a Hub. Owners began complaining in late October. Because the broken Hubs no longer respond, they cannot be fixed with another remote update, so the company is offering free repairs or replacements, even outside the warranty.",
+      "whyItMatters": "Many everyday objects now depend on software updates sent over the internet. A bad update can turn a working device into one that needs physical repair.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Firmware is the low-level software that runs a device's hardware; if it fails, the device may not connect long enough to receive a fix."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "date": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-schools-lawsuit",
+      "type": "news",
+      "category": "Education Tech",
+      "headline": "Parents sue Google to remove Gemini AI from school products",
+      "summary": "Parents from eight states filed a proposed class action in federal court in Texas asking for Google's Gemini AI to be removed from its education tools. They are not seeking money. The suit says Google products reach more than 150 million students worldwide. Google says schools control access and settings, and that it will review the claims.",
+      "whyItMatters": "Many schools run on Chromebooks and Google accounts. Courts and school districts are now deciding who controls which AI features students see.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Default settings shape what most people use, which is why who controls the defaults is debated."
+      },
+      "sources": [
+        {
+          "name": "AP via Tech Xplore",
+          "date": "2026-12-02",
+          "url": "https://techxplore.com/news/2026-12-google-lawsuit-parents-ai-schools.html"
+        }
+      ]
+    },
+    {
+      "id": "youtube-recap-2026",
+      "type": "news",
+      "category": "Streaming",
+      "headline": "YouTube launches year-end recaps of viewing and music",
+      "summary": "YouTube Recap turns a user's watch history into up to 13 cards about their interests, daily viewing patterns and top topics, plus trivia about videos they watched. YouTube Music Recap breaks down top artists, songs and podcasts. Both are available now in the apps and at youtube.com/recap, following Apple Music Replay and ahead of Spotify Wrapped.",
+      "whyItMatters": "These recaps show how much a platform learns from your clicks. The same history that makes a fun summary also feeds recommendation algorithms all year.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A recap is aggregation: millions of individual play events are counted and grouped into patterns."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "date": "2026-12-01",
+          "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/"
+        }
+      ]
+    },
+    {
+      "id": "mahjong-expert-ai",
+      "type": "news",
+      "category": "Games & AI",
+      "headline": "AI learns to predict expert mahjong players' moves",
+      "summary": "Researchers at the University of Electro-Communications in Tokyo trained a model on about 15 million discards by top players on Tenhou, a Japanese online mahjong site. Besides predicting each discard, it learns to guess the player's goal and how close opponents are to winning. It matched the experts' choice 78.46% of the time on test data, beating earlier models.",
+      "whyItMatters": "The team hopes the approach could power personalized coaching. It also shows how AI can learn from games where players cannot see all the information.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Testing on held-out data the model never trained on checks whether it learned patterns or just memorized examples."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-02",
+          "url": "https://techxplore.com/news/2026-12-ai-expert-mahjong-players-personalized.html"
+        }
+      ]
+    },
+    {
+      "id": "origami-magnet-robot",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "One magnet steers a folding origami robot through 16 shapes",
+      "summary": "Princeton engineers built a hollow soft robot from four origami-inspired cells that can fold or unfold. Each cell takes a different amount of energy to flip, so carefully timed magnetic pulses acting on one magnet can change cells one at a time. The robot can reach 16 stable shapes and can be reset to a known starting shape. The work appeared in PNAS.",
+      "whyItMatters": "Earlier designs needed a magnet between every segment. The team hopes smaller versions could someday carry medicine through blood vessels or work in space.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Four cells with two positions each give 2^4 = 16 states, and the paper's title calls the robot a state machine."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-02",
+          "url": "https://techxplore.com/news/2026-12-fundamentally-robots-magnet.html"
+        }
+      ]
+    },
+    {
+      "id": "gaia-milky-way-map",
+      "type": "news",
+      "category": "Space & Data",
+      "headline": "Gaia data release maps nearly 2 billion stars in 3D",
+      "summary": "The European Space Agency released a new catalog from its retired Gaia space telescope. It covers 2.8 billion objects and maps nearly 2 billion stars by position, motion and distance, built from more than 1.5 trillion observations. Scientists also flagged about 8,200 possible planets that still need confirmation and 26 dormant black holes.",
+      "whyItMatters": "No one can check 1.5 trillion observations by hand. Discoveries like these come from software that searches huge datasets for patterns worth a closer look.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Large datasets need automated processing to turn raw measurements into useful information."
+      },
+      "sources": [
+        {
+          "name": "AP via Phys.org",
+          "date": "2026-12-02",
+          "url": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html"
+        }
+      ]
+    }
+  ]
+}
