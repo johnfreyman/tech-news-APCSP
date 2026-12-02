@@ -52,7 +52,7 @@
       "type": "news",
       "category": "Privacy",
       "headline": "States object as bankrupt Character.AI tries to sell users' chat data",
-      "summary": "Chatbot company Character.AI filed for bankruptcy in October and wants to sell data from about 21 million U.S. accounts, including chat logs and IP addresses. The lead bidder, a newly formed company, has offered $10 million. Attorneys general from 41 states and Washington, D.C., objected in bankruptcy court, arguing a buyer would not have to follow the company's privacy policy.",
+      "summary": "Chatbot company Character.AI filed for bankruptcy in October and wants to sell data from about 21 million U.S. accounts, including chat logs and IP addresses. The lead bidder, a newly formed company, has offered $10 million. A coalition of 42 state attorneys general objected in bankruptcy court, arguing a buyer would not have to follow the company's privacy policy.",
       "whyItMatters": "More than 2 million of the accounts were registered to minors. What you type into an app can outlast the company, so think about what you share with any chatbot.",
       "csp": {
         "idea": "Impact of Computing",
