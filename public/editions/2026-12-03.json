@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-03-daily",
+  "date": "2026-12-03",
+  "coverage": "Nine stories · encryption upgrade, tiny chip wires, robot-arm AI, AI campaigns, smart-glasses ban, Meet badge, robotaxis, Xbox, film editing",
+  "cards": [
+    {
+      "id": "post-quantum-encryption-push",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "U.S. agencies and tech firms urge faster switch to new encryption",
+      "summary": "The NSA, CISA and the Office of the National Cyber Director say math skills shown by advanced AI models have real implications for encryption, though CISA says they are not an immediate, widespread threat. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others backed the call to adopt NIST's post-quantum standards. It follows an AI-assisted paper describing a theoretical attack on one type of this new encryption that experts say is far from practical.",
+      "whyItMatters": "Encryption protects your passwords, messages and payments. Upgrading it across the whole internet takes years, so officials want the work to start now rather than after a real break.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Encryption is secure only while the math problem behind it stays too hard to solve in a reasonable amount of time."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "date": "2026-12-03",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-01",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+        }
+      ]
+    },
+    {
+      "id": "nanowires-beat-copper",
+      "type": "news",
+      "category": "Hardware",
+      "headline": "Stanford wires conduct better as they get thinner, unlike copper",
+      "summary": "Inside a chip, copper wires connect billions of transistors, but copper resists electricity more as the wires shrink below about 20 nanometers. A Stanford team made wires as narrow as 6 nanometers from niobium phosphide, a material that carries much of its current along its surface. The team used a cutting process closer to how factories work, but it still needs to grow the material on silicon. The work appeared in Nature.",
+      "whyItMatters": "Faster chips are not only about smaller transistors. The wires between them now limit speed, so new materials could shape the phones and laptops you use in the future.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "A processor's speed depends on how fast signals travel between its parts, not just on how fast each part switches."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-02",
+          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"
+        }
+      ]
+    },
+    {
+      "id": "omniact-robot-arms",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "AI trained on a million virtual robots controls real arms",
+      "summary": "Researchers from the University of Washington, the Allen Institute for AI and others built OmniAct, a model trained on about 1 million simulated task demonstrations using robot designs created by computer. In simulation it succeeded in 63% of tests with unfamiliar robots and scenes. With no extra training, it finished 13 of 20 tasks on one real arm and 14 of 20 on another. The work is a preprint, not yet peer reviewed.",
+      "whyItMatters": "Most robot software works only on the machine it was built for. A controller that adapts to new designs could make cheaper robots useful in labs and classrooms.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Simulation lets programs gather huge amounts of practice data that would be slow or costly to collect with real machines."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-02",
+          "url": "https://techxplore.com/news/2026-12-million-virtual-robots-ai-real.html"
+        }
+      ]
+    },
+    {
+      "id": "spotting-ai-campaigns",
+      "type": "news",
+      "category": "Social Media",
+      "headline": "Researchers spot fake AI campaigns by when and where accounts post",
+      "summary": "AI chatbots can write posts that all sound different, which defeats older bot detectors that looked for repeated text. Researchers at Paderborn University and Münster instead score each post for likely AI writing, then look for clusters by time, account network and topic. In tests with planted fake posts, the method reliably found hidden campaigns. It works best when AI posts are a minority and researchers can see nearly all platform data.",
+      "whyItMatters": "Coordinated fake accounts can make an idea look more popular than it is. Knowing these tactics helps you judge whether a trend in your feed is real.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Combining many weak clues across a large dataset can reveal patterns that no single post shows."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-03",
+          "url": "https://techxplore.com/news/2026-12-ai-campaigns-tracking-accounts.html"
+        }
+      ]
+    },
+    {
+      "id": "uk-parliament-smart-glasses",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "UK Parliament bans smart glasses on its grounds",
+      "summary": "Starting Dec. 7, smart glasses and other wearables with cameras will be banned across the British Parliament's central London site, with possible exceptions for medical or disability reasons. These devices can take photos, record video and talk to AI assistants. Critics say people can be recorded without knowing it, and the U.K. education ministry plans to update its guidance to ban the devices in schools.",
+      "whyItMatters": "Cameras are shrinking into everyday glasses, which makes recording harder to notice. Schools and public places are now writing rules about when wearables are allowed.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "The same feature can be helpful or harmful depending on consent, which is why rules often focus on where devices are used."
+      },
+      "sources": [
+        {
+          "name": "AFP via Tech Xplore",
+          "date": "2026-12-02",
+          "url": "https://techxplore.com/news/2026-12-uk-parliament-smart-glasses-grounds.html"
+        }
+      ]
+    },
+    {
+      "id": "google-meet-capturing-badge",
+      "type": "news",
+      "category": "Apps",
+      "headline": "Google Meet adds one clear badge when a call is recorded",
+      "summary": "Google Meet on the web is adding a \"Capturing\" badge in the top-right corner when recording, transcription or AI note-taking is on. Before, each feature showed its own separate badge. Hovering over the new badge lists exactly which features are active. Google says it is rolling out now to Workspace customers and personal Google accounts.",
+      "whyItMatters": "Many classes and clubs meet on Google Meet. A clear signal helps everyone know when their words are being saved before they speak.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Good interface design makes important system status visible, so users can make informed choices."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "date": "2026-12-02",
+          "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"
+        }
+      ]
+    },
+    {
+      "id": "uber-motional-las-vegas",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Uber riders in Las Vegas can now get a self-driving car",
+      "summary": "Motional's self-driving Hyundai Ioniq 5s are joining Uber's network in Las Vegas, alongside Waymo and Zoox robotaxis already in the city. Riders who book certain Uber options inside the service area may be matched with a robotaxi and can accept it or switch to a human driver. Motional paused rides in 2024 and restarted testing with safety drivers in early 2026.",
+      "whyItMatters": "Robotaxis are spreading to more cities and apps. Offering a choice to switch back shows that companies still have to earn riders' trust.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Self-driving cars combine sensors, maps and software that must make safe decisions in real time."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-02",
+          "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
+        }
+      ]
+    },
+    {
+      "id": "xbox-achievement-stacking",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "Xbox ends duplicate achievements for the same game",
+      "summary": "Some games have separate Xbox One, Xbox Series X/S and PC versions, each with its own achievements, so players could earn the same rewards several times. Xbox says it will end duplicate achievements for the same experience across platforms. It also announced changes for developers, including playtests for up to 10,000 players before a game is fully certified.",
+      "whyItMatters": "Achievements are a data record of what players did. Rules about counting them decide whether a Gamerscore means the same thing for everyone.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Duplicate records can inflate a total, so systems need rules for what counts as one unique item."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "date": "2026-12-02",
+          "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"
+        }
+      ]
+    },
+    {
+      "id": "micro-edits-film-tool",
+      "type": "news",
+      "category": "Creator Tools",
+      "headline": "Cornell tool helps film editors try split-second changes",
+      "summary": "Cornell researchers and Adobe Research built Micro-Edits, which helps editors adjust cuts by fractions of a second. AI models find moments where audio and video can be split without lip-sync errors, and the tool flags silent moments for reaction shots. In tests, 16 experienced editors gave a median 7 out of 7 for efficiency. The paper won a Best Paper Honorable Mention at a major interface conference.",
+      "whyItMatters": "Moving a cut by half a second can change how a scene feels. Tools that remove tedious clicking leave more time for creative choices.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "The team interviewed editors first, then built and tested the tool with them, an example of user-centered design."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-02",
+          "url": "https://techxplore.com/news/2026-12-tool-flags-editors.html"
+        }
+      ]
+    }
+  ]
+}
