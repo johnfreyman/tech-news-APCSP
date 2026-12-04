@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-04-daily",
+  "date": "2026-12-04",
+  "coverage": "Nine stories · DoorDash breach, network weak points, ChatGPT study, WhatsApp groups, dumbphones, game effects, traffic math, Gaia, ocean tag",
+  "cards": [
+    {
+      "id": "doordash-ai-breach",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "DoorDash says attackers used AI tools to reach user data",
+      "summary": "DoorDash says attackers used automated AI tools to exploit a weakness in its systems between Oct. 22 and Nov. 25, and it found the activity in November. Exposed data was mostly contact details, such as names, emails, phone numbers and delivery addresses. DoorDash says passwords, payment cards and full bank account numbers were not accessed. It has not said how many people were affected or which weakness was used.",
+      "whyItMatters": "Stolen contact details are often used for convincing phishing messages. If a text or email asks you to click a link or share a sign-in code, check it carefully first.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Automation helps attackers test many weak spots quickly, which is why defenders also use automated tools to find and fix flaws."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-04",
+          "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+        },
+        {
+          "name": "Help Net Security",
+          "date": "2026-12-04",
+          "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/"
+        }
+      ]
+    },
+    {
+      "id": "critrl-critical-nodes",
+      "type": "news",
+      "category": "Networks",
+      "headline": "AI model finds the weak points that can break a network",
+      "summary": "In a network, a \"critical node\" is a point whose failure can disrupt everything connected to it. Researchers at Rensselaer Polytechnic Institute, IBM Research and Bar-Ilan University built CritRL, which uses reinforcement learning (learning by trial and reward) to find these nodes. It trained on small practice networks of 40 to 50 nodes, then worked on real networks with thousands. The study is in Nature Communications, and the code is free.",
+      "whyItMatters": "Power grids, roads and the internet all fail at their weakest links. Tools that find those points early can help engineers add backups before something breaks.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Redundancy, or having more than one path, keeps a network working when a single node or connection fails."
+      },
+      "sources": [
+        {
+          "name": "Rensselaer Polytechnic Institute via Tech Xplore",
+          "date": "2026-12-03",
+          "url": "https://techxplore.com/news/2026-12-scientists-network-failures.html"
+        }
+      ]
+    },
+    {
+      "id": "state-of-the-prompt",
+      "type": "news",
+      "category": "AI & Data",
+      "headline": "Study of 3.9 million chats shows what people ask ChatGPT",
+      "summary": "Rutgers researchers analyzed about 3.9 million ChatGPT conversations shared by 73,852 U.S. volunteers between July 2025 and June 2026. About 22% were about health, and schoolwork questions rose and fell with the school calendar. In political chats, users disputed an answer only 1.6% of the time and asked for evidence even less. Volunteers chose to join, so results may not represent everyone, and the work is not yet peer reviewed.",
+      "whyItMatters": "People often accept chatbot answers without checking them. Asking for sources or comparing with another site is a simple habit that catches mistakes.",
+      "csp": {
+        "idea": "Data",
+        "connection": "The team used machine learning to sort millions of chats into about 100 topics, a task too large to do by hand."
+      },
+      "sources": [
+        {
+          "name": "Rutgers University via Tech Xplore",
+          "date": "2026-12-03",
+          "url": "https://techxplore.com/news/2026-12-people-chatgpt-millions-conversations.html"
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-group-interop",
+      "type": "news",
+      "category": "Apps",
+      "headline": "WhatsApp group chats can now include other messaging apps in Europe",
+      "summary": "WhatsApp users in the European Union can now start or join group chats with people on certain other messaging apps, not just one-on-one chats. Balsio is the first partner app with group support, and Meta says the feature will reach EU users over the next few weeks. An EU law, the Digital Markets Act, requires large platforms to allow this. Partner apps must use end-to-end encryption, and users can turn the feature on or off.",
+      "whyItMatters": "Most messaging apps only talk to themselves, so friends must all join the same app. Rules like this test whether different apps can work together safely.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Different systems can exchange messages only when they agree on shared protocols, which is how email already works."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-04",
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/"
+        }
+      ]
+    },
+    {
+      "id": "gen-z-dumbphones",
+      "type": "news",
+      "category": "Digital Culture",
+      "headline": "Some young adults are switching to simpler \"dumbphones\"",
+      "summary": "A small but growing group of Gen Z users are trading smartphones for basic phones with few or no apps, games or social media, AFP reports. Some cite screen time, and some say they are tired of AI in everything. One startup, dumb.co, says it sold 15,000 phones in its first year to customers averaging age 24. An analyst says wide adoption is unlikely because smartphones are needed for tickets, rides and QR-code menus.",
+      "whyItMatters": "The devices you choose shape how much time you spend online. This trend shows some people are deciding which features they actually want.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Many apps are designed to hold attention, so some users are choosing devices with fewer features on purpose."
+      },
+      "sources": [
+        {
+          "name": "AFP via Tech Xplore",
+          "date": "2026-12-04",
+          "url": "https://techxplore.com/news/2026-12-dumbphones-gen-solution-ai-fatigue.html"
+        }
+      ]
+    },
+    {
+      "id": "spell-vfx-from-text",
+      "type": "news",
+      "category": "Creator Tools",
+      "headline": "Tool turns a text prompt into editable 3D game effects",
+      "summary": "Researchers at the Gwangju Institute of Science and Technology in South Korea built SpeLL, which turns a prompt such as \"fire explosion with smoke\" into a 3D visual-effects draft. Instead of drawing everything from scratch, a language model picks and arranges pieces from a library of professional effects. Designers can then change each piece's size, color and timing. In a test with 20 professional designers, tasks took about a quarter of the time of working by hand.",
+      "whyItMatters": "Magic blasts and explosions in games take many hours to build. Tools that produce an editable first draft can leave artists more time for creative choices.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Breaking an effect into separate, adjustable parts is an example of modular design."
+      },
+      "sources": [
+        {
+          "name": "GIST via Tech Xplore",
+          "date": "2026-12-03",
+          "url": "https://techxplore.com/news/2026-12-ai-framework-3d-visual-effects.html"
+        }
+      ]
+    },
+    {
+      "id": "traffic-car-ahead",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Traffic math improves by checking whether the car ahead moves",
+      "summary": "Physicists use simplified equations to predict how cars bunch up and flow on a road. Researchers at the Universities of Cologne and Duisburg-Essen added one detail to these equations: whether the car ahead is stopped or moving. The updated equations matched computer simulations more closely, even when a traffic jam sat on one part of the road. The work appeared in the Journal of Statistical Mechanics.",
+      "whyItMatters": "Better traffic predictions can improve navigation apps and road planning. Researchers say self-driving cars also need to predict what the car ahead will do.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Every model leaves out details; adding the right one can make predictions much more accurate."
+      },
+      "sources": [
+        {
+          "name": "SISSA Medialab via Tech Xplore",
+          "date": "2026-12-04",
+          "url": "https://techxplore.com/news/2026-12-car-physicists-traffic-accurately.html"
+        }
+      ]
+    },
+    {
+      "id": "gaia-data-release-4",
+      "type": "news",
+      "category": "Space",
+      "headline": "Gaia's giant star map reveals 23 new hidden black holes",
+      "summary": "The European Space Agency released the fourth batch of data from its Gaia space telescope, covering about 5.5 years of observations of nearly 2 billion stars and other objects. It includes 23 newly found \"dormant\" black holes, which were spotted by the wobble they cause in a companion star, plus thousands of possible planets. Engadget reports the release holds more than 400 terabytes of data, processed by hundreds of scientists across Europe.",
+      "whyItMatters": "Many discoveries now come from searching huge public datasets with software, not from a single look through a telescope. Anyone can download Gaia's data.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Patterns like a tiny repeated wobble only appear when computers compare many measurements of the same star over time."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-03",
+          "url": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/"
+        },
+        {
+          "name": "University of Geneva via Phys.org",
+          "date": "2026-12-02",
+          "url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html"
+        }
+      ]
+    },
+    {
+      "id": "ocean-sensing-tag",
+      "type": "news",
+      "category": "Climate Tech",
+      "headline": "Tiny ocean sensor uses sound to send data in real time",
+      "summary": "Researchers at the University of Connecticut and Pacific Northwest National Laboratory built a soft tag weighing about 5 grams that measures water salinity, temperature and depth. Radio signals travel poorly underwater, so the tag sends its readings as sound to underwater receivers. In tests in the Salish Sea, its readings closely matched a commercial instrument, and it was light enough to test on a young Chinook salmon. The study is in Science Advances.",
+      "whyItMatters": "Ocean data helps scientists track warming water and protect fish such as salmon. Cheaper, smaller sensors could gather far more of it, including in the Pacific Northwest.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Engineers choose how to transmit data based on the medium; underwater, sound carries signals farther than radio."
+      },
+      "sources": [
+        {
+          "name": "University of Connecticut via Tech Xplore",
+          "date": "2026-12-03",
+          "url": "https://techxplore.com/news/2026-12-miniature-ocean-tag-real.html"
+        }
+      ]
+    }
+  ]
+}

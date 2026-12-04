@@ -1,182 +1,187 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-03-daily",
-  "date": "2026-12-03",
-  "coverage": "Nine stories · encryption upgrade, tiny chip wires, robot-arm AI, AI campaigns, smart-glasses ban, Meet badge, robotaxis, Xbox, film editing",
+  "editionId": "2026-12-04-daily",
+  "date": "2026-12-04",
+  "coverage": "Nine stories · DoorDash breach, network weak points, ChatGPT study, WhatsApp groups, dumbphones, game effects, traffic math, Gaia, ocean tag",
   "cards": [
     {
-      "id": "post-quantum-encryption-push",
+      "id": "doordash-ai-breach",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "U.S. agencies and tech firms urge faster switch to new encryption",
-      "summary": "The NSA, CISA and the Office of the National Cyber Director say math skills shown by advanced AI models have real implications for encryption, though CISA says they are not an immediate, widespread threat. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others backed the call to adopt NIST's post-quantum standards. It follows an AI-assisted paper describing a theoretical attack on one type of this new encryption that experts say is far from practical.",
-      "whyItMatters": "Encryption protects your passwords, messages and payments. Upgrading it across the whole internet takes years, so officials want the work to start now rather than after a real break.",
+      "headline": "DoorDash says attackers used AI tools to reach user data",
+      "summary": "DoorDash says attackers used automated AI tools to exploit a weakness in its systems between Oct. 22 and Nov. 25, and it found the activity in November. Exposed data was mostly contact details, such as names, emails, phone numbers and delivery addresses. DoorDash says passwords, payment cards and full bank account numbers were not accessed. It has not said how many people were affected or which weakness was used.",
+      "whyItMatters": "Stolen contact details are often used for convincing phishing messages. If a text or email asks you to click a link or share a sign-in code, check it carefully first.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Encryption is secure only while the math problem behind it stays too hard to solve in a reasonable amount of time."
+        "connection": "Automation helps attackers test many weak spots quickly, which is why defenders also use automated tools to find and fix flaws."
       },
       "sources": [
         {
-          "name": "The Verge",
-          "date": "2026-12-03",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+          "name": "Engadget",
+          "date": "2026-12-04",
+          "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
         },
         {
-          "name": "Ars Technica",
-          "date": "2026-12-01",
-          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+          "name": "Help Net Security",
+          "date": "2026-12-04",
+          "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/"
         }
       ]
     },
     {
-      "id": "nanowires-beat-copper",
+      "id": "critrl-critical-nodes",
       "type": "news",
-      "category": "Hardware",
-      "headline": "Stanford wires conduct better as they get thinner, unlike copper",
-      "summary": "Inside a chip, copper wires connect billions of transistors, but copper resists electricity more as the wires shrink below about 20 nanometers. A Stanford team made wires as narrow as 6 nanometers from niobium phosphide, a material that carries much of its current along its surface. The team used a cutting process closer to how factories work, but it still needs to grow the material on silicon. The work appeared in Nature.",
-      "whyItMatters": "Faster chips are not only about smaller transistors. The wires between them now limit speed, so new materials could shape the phones and laptops you use in the future.",
+      "category": "Networks",
+      "headline": "AI model finds the weak points that can break a network",
+      "summary": "In a network, a \"critical node\" is a point whose failure can disrupt everything connected to it. Researchers at Rensselaer Polytechnic Institute, IBM Research and Bar-Ilan University built CritRL, which uses reinforcement learning (learning by trial and reward) to find these nodes. It trained on small practice networks of 40 to 50 nodes, then worked on real networks with thousands. The study is in Nature Communications, and the code is free.",
+      "whyItMatters": "Power grids, roads and the internet all fail at their weakest links. Tools that find those points early can help engineers add backups before something breaks.",
       "csp": {
         "idea": "Computer Systems and Networks",
-        "connection": "A processor's speed depends on how fast signals travel between its parts, not just on how fast each part switches."
+        "connection": "Redundancy, or having more than one path, keeps a network working when a single node or connection fails."
       },
       "sources": [
         {
-          "name": "Ars Technica",
-          "date": "2026-12-02",
-          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/"
+          "name": "Rensselaer Polytechnic Institute via Tech Xplore",
+          "date": "2026-12-03",
+          "url": "https://techxplore.com/news/2026-12-scientists-network-failures.html"
         }
       ]
     },
     {
-      "id": "omniact-robot-arms",
+      "id": "state-of-the-prompt",
       "type": "news",
-      "category": "Robotics",
-      "headline": "AI trained on a million virtual robots controls real arms",
-      "summary": "Researchers from the University of Washington, the Allen Institute for AI and others built OmniAct, a model trained on about 1 million simulated task demonstrations using robot designs created by computer. In simulation it succeeded in 63% of tests with unfamiliar robots and scenes. With no extra training, it finished 13 of 20 tasks on one real arm and 14 of 20 on another. The work is a preprint, not yet peer reviewed.",
-      "whyItMatters": "Most robot software works only on the machine it was built for. A controller that adapts to new designs could make cheaper robots useful in labs and classrooms.",
-      "csp": {
-        "idea": "Algorithms and Programming",
-        "connection": "Simulation lets programs gather huge amounts of practice data that would be slow or costly to collect with real machines."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore",
-          "date": "2026-12-02",
-          "url": "https://techxplore.com/news/2026-12-million-virtual-robots-ai-real.html"
-        }
-      ]
-    },
-    {
-      "id": "spotting-ai-campaigns",
-      "type": "news",
-      "category": "Social Media",
-      "headline": "Researchers spot fake AI campaigns by when and where accounts post",
-      "summary": "AI chatbots can write posts that all sound different, which defeats older bot detectors that looked for repeated text. Researchers at Paderborn University and Münster instead score each post for likely AI writing, then look for clusters by time, account network and topic. In tests with planted fake posts, the method reliably found hidden campaigns. It works best when AI posts are a minority and researchers can see nearly all platform data.",
-      "whyItMatters": "Coordinated fake accounts can make an idea look more popular than it is. Knowing these tactics helps you judge whether a trend in your feed is real.",
+      "category": "AI & Data",
+      "headline": "Study of 3.9 million chats shows what people ask ChatGPT",
+      "summary": "Rutgers researchers analyzed about 3.9 million ChatGPT conversations shared by 73,852 U.S. volunteers between July 2025 and June 2026. About 22% were about health, and schoolwork questions rose and fell with the school calendar. In political chats, users disputed an answer only 1.6% of the time and asked for evidence even less. Volunteers chose to join, so results may not represent everyone, and the work is not yet peer reviewed.",
+      "whyItMatters": "People often accept chatbot answers without checking them. Asking for sources or comparing with another site is a simple habit that catches mistakes.",
       "csp": {
         "idea": "Data",
-        "connection": "Combining many weak clues across a large dataset can reveal patterns that no single post shows."
+        "connection": "The team used machine learning to sort millions of chats into about 100 topics, a task too large to do by hand."
       },
       "sources": [
         {
-          "name": "Tech Xplore",
+          "name": "Rutgers University via Tech Xplore",
           "date": "2026-12-03",
-          "url": "https://techxplore.com/news/2026-12-ai-campaigns-tracking-accounts.html"
+          "url": "https://techxplore.com/news/2026-12-people-chatgpt-millions-conversations.html"
         }
       ]
     },
     {
-      "id": "uk-parliament-smart-glasses",
+      "id": "whatsapp-group-interop",
       "type": "news",
-      "category": "Privacy",
-      "headline": "UK Parliament bans smart glasses on its grounds",
-      "summary": "Starting Dec. 7, smart glasses and other wearables with cameras will be banned across the British Parliament's central London site, with possible exceptions for medical or disability reasons. These devices can take photos, record video and talk to AI assistants. Critics say people can be recorded without knowing it, and the U.K. education ministry plans to update its guidance to ban the devices in schools.",
-      "whyItMatters": "Cameras are shrinking into everyday glasses, which makes recording harder to notice. Schools and public places are now writing rules about when wearables are allowed.",
+      "category": "Apps",
+      "headline": "WhatsApp group chats can now include other messaging apps in Europe",
+      "summary": "WhatsApp users in the European Union can now start or join group chats with people on certain other messaging apps, not just one-on-one chats. Balsio is the first partner app with group support, and Meta says the feature will reach EU users over the next few weeks. An EU law, the Digital Markets Act, requires large platforms to allow this. Partner apps must use end-to-end encryption, and users can turn the feature on or off.",
+      "whyItMatters": "Most messaging apps only talk to themselves, so friends must all join the same app. Rules like this test whether different apps can work together safely.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Different systems can exchange messages only when they agree on shared protocols, which is how email already works."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-04",
+          "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/"
+        }
+      ]
+    },
+    {
+      "id": "gen-z-dumbphones",
+      "type": "news",
+      "category": "Digital Culture",
+      "headline": "Some young adults are switching to simpler \"dumbphones\"",
+      "summary": "A small but growing group of Gen Z users are trading smartphones for basic phones with few or no apps, games or social media, AFP reports. Some cite screen time, and some say they are tired of AI in everything. One startup, dumb.co, says it sold 15,000 phones in its first year to customers averaging age 24. An analyst says wide adoption is unlikely because smartphones are needed for tickets, rides and QR-code menus.",
+      "whyItMatters": "The devices you choose shape how much time you spend online. This trend shows some people are deciding which features they actually want.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "The same feature can be helpful or harmful depending on consent, which is why rules often focus on where devices are used."
+        "connection": "Many apps are designed to hold attention, so some users are choosing devices with fewer features on purpose."
       },
       "sources": [
         {
           "name": "AFP via Tech Xplore",
-          "date": "2026-12-02",
-          "url": "https://techxplore.com/news/2026-12-uk-parliament-smart-glasses-grounds.html"
+          "date": "2026-12-04",
+          "url": "https://techxplore.com/news/2026-12-dumbphones-gen-solution-ai-fatigue.html"
         }
       ]
     },
     {
-      "id": "google-meet-capturing-badge",
-      "type": "news",
-      "category": "Apps",
-      "headline": "Google Meet adds one clear badge when a call is recorded",
-      "summary": "Google Meet on the web is adding a \"Capturing\" badge in the top-right corner when recording, transcription or AI note-taking is on. Before, each feature showed its own separate badge. Hovering over the new badge lists exactly which features are active. Google says it is rolling out now to Workspace customers and personal Google accounts.",
-      "whyItMatters": "Many classes and clubs meet on Google Meet. A clear signal helps everyone know when their words are being saved before they speak.",
-      "csp": {
-        "idea": "Creative Development",
-        "connection": "Good interface design makes important system status visible, so users can make informed choices."
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "date": "2026-12-02",
-          "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed"
-        }
-      ]
-    },
-    {
-      "id": "uber-motional-las-vegas",
-      "type": "news",
-      "category": "Transportation",
-      "headline": "Uber riders in Las Vegas can now get a self-driving car",
-      "summary": "Motional's self-driving Hyundai Ioniq 5s are joining Uber's network in Las Vegas, alongside Waymo and Zoox robotaxis already in the city. Riders who book certain Uber options inside the service area may be matched with a robotaxi and can accept it or switch to a human driver. Motional paused rides in 2024 and restarted testing with safety drivers in early 2026.",
-      "whyItMatters": "Robotaxis are spreading to more cities and apps. Offering a choice to switch back shows that companies still have to earn riders' trust.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Self-driving cars combine sensors, maps and software that must make safe decisions in real time."
-      },
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "date": "2026-12-02",
-          "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/"
-        }
-      ]
-    },
-    {
-      "id": "xbox-achievement-stacking",
-      "type": "news",
-      "category": "Gaming",
-      "headline": "Xbox ends duplicate achievements for the same game",
-      "summary": "Some games have separate Xbox One, Xbox Series X/S and PC versions, each with its own achievements, so players could earn the same rewards several times. Xbox says it will end duplicate achievements for the same experience across platforms. It also announced changes for developers, including playtests for up to 10,000 players before a game is fully certified.",
-      "whyItMatters": "Achievements are a data record of what players did. Rules about counting them decide whether a Gamerscore means the same thing for everyone.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Duplicate records can inflate a total, so systems need rules for what counts as one unique item."
-      },
-      "sources": [
-        {
-          "name": "The Verge",
-          "date": "2026-12-02",
-          "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"
-        }
-      ]
-    },
-    {
-      "id": "micro-edits-film-tool",
+      "id": "spell-vfx-from-text",
       "type": "news",
       "category": "Creator Tools",
-      "headline": "Cornell tool helps film editors try split-second changes",
-      "summary": "Cornell researchers and Adobe Research built Micro-Edits, which helps editors adjust cuts by fractions of a second. AI models find moments where audio and video can be split without lip-sync errors, and the tool flags silent moments for reaction shots. In tests, 16 experienced editors gave a median 7 out of 7 for efficiency. The paper won a Best Paper Honorable Mention at a major interface conference.",
-      "whyItMatters": "Moving a cut by half a second can change how a scene feels. Tools that remove tedious clicking leave more time for creative choices.",
+      "headline": "Tool turns a text prompt into editable 3D game effects",
+      "summary": "Researchers at the Gwangju Institute of Science and Technology in South Korea built SpeLL, which turns a prompt such as \"fire explosion with smoke\" into a 3D visual-effects draft. Instead of drawing everything from scratch, a language model picks and arranges pieces from a library of professional effects. Designers can then change each piece's size, color and timing. In a test with 20 professional designers, tasks took about a quarter of the time of working by hand.",
+      "whyItMatters": "Magic blasts and explosions in games take many hours to build. Tools that produce an editable first draft can leave artists more time for creative choices.",
       "csp": {
         "idea": "Creative Development",
-        "connection": "The team interviewed editors first, then built and tested the tool with them, an example of user-centered design."
+        "connection": "Breaking an effect into separate, adjustable parts is an example of modular design."
       },
       "sources": [
         {
-          "name": "Tech Xplore",
+          "name": "GIST via Tech Xplore",
+          "date": "2026-12-03",
+          "url": "https://techxplore.com/news/2026-12-ai-framework-3d-visual-effects.html"
+        }
+      ]
+    },
+    {
+      "id": "traffic-car-ahead",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Traffic math improves by checking whether the car ahead moves",
+      "summary": "Physicists use simplified equations to predict how cars bunch up and flow on a road. Researchers at the Universities of Cologne and Duisburg-Essen added one detail to these equations: whether the car ahead is stopped or moving. The updated equations matched computer simulations more closely, even when a traffic jam sat on one part of the road. The work appeared in the Journal of Statistical Mechanics.",
+      "whyItMatters": "Better traffic predictions can improve navigation apps and road planning. Researchers say self-driving cars also need to predict what the car ahead will do.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Every model leaves out details; adding the right one can make predictions much more accurate."
+      },
+      "sources": [
+        {
+          "name": "SISSA Medialab via Tech Xplore",
+          "date": "2026-12-04",
+          "url": "https://techxplore.com/news/2026-12-car-physicists-traffic-accurately.html"
+        }
+      ]
+    },
+    {
+      "id": "gaia-data-release-4",
+      "type": "news",
+      "category": "Space",
+      "headline": "Gaia's giant star map reveals 23 new hidden black holes",
+      "summary": "The European Space Agency released the fourth batch of data from its Gaia space telescope, covering about 5.5 years of observations of nearly 2 billion stars and other objects. It includes 23 newly found \"dormant\" black holes, which were spotted by the wobble they cause in a companion star, plus thousands of possible planets. Engadget reports the release holds more than 400 terabytes of data, processed by hundreds of scientists across Europe.",
+      "whyItMatters": "Many discoveries now come from searching huge public datasets with software, not from a single look through a telescope. Anyone can download Gaia's data.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Patterns like a tiny repeated wobble only appear when computers compare many measurements of the same star over time."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-03",
+          "url": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/"
+        },
+        {
+          "name": "University of Geneva via Phys.org",
           "date": "2026-12-02",
-          "url": "https://techxplore.com/news/2026-12-tool-flags-editors.html"
+          "url": "https://phys.org/news/2026-12-gaia-stars-exoplanets-black-holes.html"
+        }
+      ]
+    },
+    {
+      "id": "ocean-sensing-tag",
+      "type": "news",
+      "category": "Climate Tech",
+      "headline": "Tiny ocean sensor uses sound to send data in real time",
+      "summary": "Researchers at the University of Connecticut and Pacific Northwest National Laboratory built a soft tag weighing about 5 grams that measures water salinity, temperature and depth. Radio signals travel poorly underwater, so the tag sends its readings as sound to underwater receivers. In tests in the Salish Sea, its readings closely matched a commercial instrument, and it was light enough to test on a young Chinook salmon. The study is in Science Advances.",
+      "whyItMatters": "Ocean data helps scientists track warming water and protect fish such as salmon. Cheaper, smaller sensors could gather far more of it, including in the Pacific Northwest.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Engineers choose how to transmit data based on the medium; underwater, sound carries signals farther than radio."
+      },
+      "sources": [
+        {
+          "name": "University of Connecticut via Tech Xplore",
+          "date": "2026-12-03",
+          "url": "https://techxplore.com/news/2026-12-miniature-ocean-tag-real.html"
         }
       ]
     }
