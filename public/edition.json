@@ -105,7 +105,7 @@
       "type": "news",
       "category": "Data",
       "headline": "Drones and virtual water find parking lot spots where puddles form",
-      "summary": "Researchers at Saitama University in Japan used a drone to photograph parking lots and build 3D models of the pavement. Software then fills each model with virtual water to find dips that would collect rain, and engineers check the results. On four lots, it matched expert maps better than earlier methods, and every real puddle seen after rain matched a detected dip. The team shared its code as open source.",
+      "summary": "Researchers at Saitama University in Japan used a drone to photograph parking lots and build 3D models of the pavement. Software then fills each model with virtual water to find dips that would collect rain, and engineers check the results. On four lots, it matched expert maps better than earlier methods. At two lots, every puddle seen in photos after rain matched a detected dip. The team shared its code as open source.",
       "whyItMatters": "Standing water wears down pavement and creates hazards. Finding low spots early can help crews fix them before damage spreads.",
       "csp": {
         "idea": "Data",
