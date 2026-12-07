@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-07-daily",
+  "date": "2026-12-07",
+  "coverage": "Nine stories · AI encryption flaws, police AI reports, accessible coding, smart tires, game frames, puddle maps, VR flock, metal tags, robot muscles",
+  "cards": [
+    {
+      "id": "ai-finds-crypto-weaknesses",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "OpenAI and Anthropic say their AI found encryption weaknesses",
+      "summary": "Encryption scrambles data so only the right people can read it, and it relies on math problems that are very hard to solve. On Saturday, OpenAI and Anthropic said unreleased AI models found weaknesses in some of that math, and they reported the findings to the U.S. government. The companies did not name the affected methods. They say the flaws are not an immediate threat to the public and do not affect newer post-quantum standards.",
+      "whyItMatters": "Encryption protects passwords, messages and online payments. The companies are keeping their methods private and plan to move their own systems to newer encryption in the first half of 2027.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Public key encryption depends on math that is easy to check but hard to reverse. If that math gets easier to solve, the protection gets weaker."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-05",
+          "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+        },
+        {
+          "name": "Associated Press via Tech Xplore",
+          "date": "2026-12-06",
+          "url": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-police-reports",
+      "type": "news",
+      "category": "AI & Society",
+      "headline": "Studies find AI-drafted police reports may not save time",
+      "summary": "Some police departments use AI tools that draft reports from body-camera audio. In a 2024 study of 755 reports, officers using Axon's Draft One did not write reports significantly faster, though Axon claims the tool cuts writing time in half. In another study, supervisors could not tell which reports used AI but rated those reports lower for accuracy. King County, Washington, does not accept AI-drafted reports.",
+      "whyItMatters": "Police reports can affect searches and court cases. The researchers say agencies should test the tools for accuracy, audit them regularly and keep the original AI drafts.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Automation bias is when people trust a computer's output too much and miss its mistakes, even while reviewing it."
+      },
+      "sources": [
+        {
+          "name": "The Conversation via Phys.org",
+          "date": "2026-12-06",
+          "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html"
+        }
+      ]
+    },
+    {
+      "id": "earsketch-accessible-ai",
+      "type": "news",
+      "category": "Accessibility",
+      "headline": "Blind students help design an AI coding helper for music",
+      "summary": "Georgia Tech researchers worked with five blind and low-vision high school students and two teachers from the Washington State School for the Blind. The students already code music in EarSketch, using tools such as screen readers and braille keyboards. They described an AI assistant that knows what they are working on and helps find problems in their code. They also wanted it to guide them step by step instead of writing the whole song.",
+      "whyItMatters": "Designing with the people who will use a tool helps catch problems early. The team plans to build the assistant and test it in real classrooms.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Getting feedback from diverse users during design helps a program work for more people."
+      },
+      "sources": [
+        {
+          "name": "Georgia Tech via Tech Xplore",
+          "date": "2026-12-04",
+          "url": "https://techxplore.com/news/2026-12-accessible-ai.html"
+        }
+      ]
+    },
+    {
+      "id": "pirelli-cyber-tire",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Tires with Bluetooth sensors can tell a car about the road",
+      "summary": "Pirelli's Cyber Tire has a small Bluetooth Low Energy sensor glued inside the tire. Depending on the model, it can report temperature, pressure, remaining tread and the forces on the tire, and it may detect ice or potholes. In an Engadget track test, a car using the tire data stopped 8.5 feet shorter from 50 mph. Pirelli plans to mass-produce the tires in Rome, Georgia, but has not announced prices.",
+      "whyItMatters": "Cars increasingly use sensor data to make safety decisions like braking. Because the sensor's battery cannot be replaced or recharged, it must last as long as the tire.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Bluetooth Low Energy is a wireless protocol built to send small amounts of data while using very little power."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-07",
+          "url": "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/"
+        }
+      ]
+    },
+    {
+      "id": "apex-frame-generation",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "New frame-generation tool aims to rival Nvidia's DLSS on more GPUs",
+      "summary": "Frame generation uses machine learning to create extra frames between the ones a graphics card draws, so games look smoother. Apex Compute released a beta of its tool on GitHub for Nvidia, AMD, Intel and Apple chips; Nvidia's own frame generation needs RTX 40-series cards or newer. Apex claims better results than DLSS. Early reviewers found similar speed in some games but more visual glitches in some scenes.",
+      "whyItMatters": "Tools that run on more hardware could help older or cheaper computers play newer games. Frame generation works best when a game already runs at a solid frame rate.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-06",
+          "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/"
+        }
+      ]
+    },
+    {
+      "id": "virtual-puddles",
+      "type": "news",
+      "category": "Data",
+      "headline": "Drones and virtual water find parking lot spots where puddles form",
+      "summary": "Researchers at Saitama University in Japan used a drone to photograph parking lots and build 3D models of the pavement. Software then fills each model with virtual water to find dips that would collect rain, and engineers check the results. On four lots, it matched expert maps better than earlier methods, and every real puddle seen after rain matched a detected dip. The team shared its code as open source.",
+      "whyItMatters": "Standing water wears down pavement and creates hazards. Finding low spots early can help crews fix them before damage spreads.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Turning many drone photos into a 3D elevation model lets software measure small dips people can't see by eye."
+      },
+      "sources": [
+        {
+          "name": "Saitama University via Tech Xplore",
+          "date": "2026-12-07",
+          "url": "https://techxplore.com/news/2026-12-virtual-puddles-reveal-hidden-pavement.html"
+        }
+      ]
+    },
+    {
+      "id": "vr-bird-flock",
+      "type": "news",
+      "category": "Virtual Reality",
+      "headline": "VR flight test shows side vision keeps people with a flock",
+      "summary": "EPFL researchers in Switzerland had 40 people fly as birds in a VR flight simulator, steering with their arms inside a flock of 60 virtual birds. Eye tracking let the headset black out either the center or the edges of each person's view, wherever they looked. Blocking side vision, called peripheral vision, made people struggle to stay with the flock. Blocking central vision did not significantly change how well they flew.",
+      "whyItMatters": "Knowing how people follow moving groups could help design robots that move safely around people. The researchers also see links to conditions like glaucoma, which can affect side vision.",
+      "sources": [
+        {
+          "name": "Phys.org",
+          "date": "2026-12-06",
+          "url": "https://phys.org/news/2026-12-peripheral-vision-people-bird-flocks.html"
+        }
+      ]
+    },
+    {
+      "id": "liquid-metal-puf",
+      "type": "news",
+      "category": "Hardware Security",
+      "headline": "Liquid metal security tags are built to resist AI copying",
+      "summary": "A physical unclonable function, or PUF, uses tiny random differences from manufacturing as a device's fingerprint. KAIST researchers in South Korea mixed liquid metal particles into soft plastic, and an infrared camera sees each tag heat in a unique pattern that changes about every 16 seconds. Cooling adds random decoy patterns. With decoys added, seven AI models trained to predict the patterns dropped from 69.9% to 38.7% average accuracy.",
+      "whyItMatters": "Fake products and copied ID tags are real problems. A security key that keeps changing is harder for attackers to predict, even with AI.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Authentication checks that a person or device is who it claims to be before allowing access."
+      },
+      "sources": [
+        {
+          "name": "KAIST via Tech Xplore",
+          "date": "2026-12-05",
+          "url": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html"
+        }
+      ]
+    },
+    {
+      "id": "lab-grown-muscle-robots",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "Lab-grown muscles snap into robots like replaceable parts",
+      "summary": "Carnegie Mellon University researchers grew muscle tissue from immature muscle cells on flexible frames that let the muscle exercise as it matured. Muscle grown against more resistance produced more force. Magnets let the muscles attach to robots and be swapped out without damage, and an electric field makes them contract. The team used them to move grippers and arms with several joints.",
+      "whyItMatters": "Biohybrid robots combine living tissue with machines. Swappable muscle parts mean a damaged one can be replaced without throwing away the whole robot.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Modular design lets one part be replaced or upgraded without rebuilding the whole system."
+      },
+      "sources": [
+        {
+          "name": "Carnegie Mellon University via Tech Xplore",
+          "date": "2026-12-04",
+          "url": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html"
+        }
+      ]
+    }
+  ]
+}
