@@ -1,174 +1,178 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-07-daily",
-  "date": "2026-12-07",
-  "coverage": "Nine stories · AI encryption flaws, police AI reports, accessible coding, smart tires, game frames, puddle maps, VR flock, metal tags, robot muscles",
+  "editionId": "2026-12-08-daily",
+  "date": "2026-12-08",
+  "coverage": "Nine stories · scam alerts, Roman telescope, UK teen social ban, fake citations, Khmer speech AI, dog types, AI music, BabyLM, lesson plans",
   "cards": [
     {
-      "id": "ai-finds-crypto-weaknesses",
+      "id": "whatsapp-scam-alert",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "OpenAI and Anthropic say their AI found encryption weaknesses",
-      "summary": "Encryption scrambles data so only the right people can read it, and it relies on math problems that are very hard to solve. On Saturday, OpenAI and Anthropic said unreleased AI models found weaknesses in some of that math, and they reported the findings to the U.S. government. The companies did not name the affected methods. They say the flaws are not an immediate threat to the public and do not affect newer post-quantum standards.",
-      "whyItMatters": "Encryption protects passwords, messages and online payments. The companies are keeping their methods private and plan to move their own systems to newer encryption in the first half of 2027.",
+      "headline": "WhatsApp adds warnings for chats that look like scams",
+      "summary": "WhatsApp's new Scam Alert feature warns you when a message from someone you don't know matches common scam patterns. It shows details such as the sender's location and whether you share any groups, then lets you block them or keep chatting. Meta says the AI model runs on the phone itself, so messages stay end-to-end encrypted. It is rolling out first in countries where English is widely spoken.",
+      "whyItMatters": "Scam messages are a common way people lose money or accounts. Meta says the tool is not foolproof, and it only flags chats from people you are not already connected with.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Public key encryption depends on math that is easy to check but hard to reverse. If that math gets easier to solve, the protection gets weaker."
+        "connection": "Running a model on the device lets an app check data without sending it to a company's servers."
       },
       "sources": [
         {
           "name": "Engadget",
-          "date": "2026-12-05",
-          "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
-        },
-        {
-          "name": "Associated Press via Tech Xplore",
-          "date": "2026-12-06",
-          "url": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html"
+          "date": "2026-12-08",
+          "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/"
         }
       ]
     },
     {
-      "id": "ai-police-reports",
+      "id": "roman-telescope-first-images",
       "type": "news",
-      "category": "AI & Society",
-      "headline": "Studies find AI-drafted police reports may not save time",
-      "summary": "Some police departments use AI tools that draft reports from body-camera audio. In a 2024 study of 755 reports, officers using Axon's Draft One did not write reports significantly faster, though Axon claims the tool cuts writing time in half. In another study, supervisors could not tell which reports used AI but rated those reports lower for accuracy. King County, Washington, does not accept AI-drafted reports.",
-      "whyItMatters": "Police reports can affect searches and court cases. The researchers say agencies should test the tools for accuracy, audit them regularly and keep the original AI drafts.",
+      "category": "Space",
+      "headline": "NASA's Roman Space Telescope sends its first images",
+      "summary": "NASA released seven of the first images from the Roman Space Telescope, which launched in August. One shows the center of the Milky Way as a mosaic, or a set of overlapping pictures stitched together, made from 28 of Roman's camera views and holding about 300 million stars. NASA says each image took hours to gather, while earlier telescopes needed years for similar results. Full science work is scheduled to start next month.",
+      "whyItMatters": "Roman will survey huge areas of sky to study dark energy, dark matter and planets around other stars. Its wide views help the Hubble and Webb telescopes choose what to look at closely.",
       "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Automation bias is when people trust a computer's output too much and miss its mistakes, even while reviewing it."
+        "idea": "Data",
+        "connection": "Before release, software removes errors such as cosmic ray hits, stitches nearby views together and maps infrared data to visible colors."
       },
       "sources": [
         {
+          "name": "Associated Press via Phys.org",
+          "date": "2026-12-08",
+          "url": "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html"
+        },
+        {
           "name": "The Conversation via Phys.org",
-          "date": "2026-12-06",
-          "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html"
+          "date": "2026-12-08",
+          "url": "https://phys.org/news/2026-12-nasa-unveiling-roman-space-telescope.html"
         }
       ]
     },
     {
-      "id": "earsketch-accessible-ai",
+      "id": "uk-under-16-social-media",
       "type": "news",
-      "category": "Accessibility",
-      "headline": "Blind students help design an AI coding helper for music",
-      "summary": "Georgia Tech researchers worked with five blind and low-vision high school students and two teachers from the Washington State School for the Blind. The students already code music in EarSketch, using tools such as screen readers and braille keyboards. They described an AI assistant that knows what they are working on and helps find problems in their code. They also wanted it to guide them step by step instead of writing the whole song.",
-      "whyItMatters": "Designing with the people who will use a tool helps catch problems early. The team plans to build the assistant and test it in real classrooms.",
+      "category": "Social Media",
+      "headline": "Britain plans to ban social media accounts for under-16s",
+      "summary": "The U.K. government announced that children under 16 would not be allowed accounts on major platforms such as Instagram, Snapchat, TikTok and YouTube. Parliament still has to approve the rules, which would start May 26. Companies would have to check users' ages and close or pause underage accounts. Messaging apps, music streaming and educational platforms would still be allowed. Critics point to Australia, where age checks have been hard to enforce.",
+      "whyItMatters": "Several countries are considering similar limits for teens. YouTube and Meta warned that a blanket ban could push kids toward unregulated sites.",
       "csp": {
-        "idea": "Creative Development",
-        "connection": "Getting feedback from diverse users during design helps a program work for more people."
+        "idea": "Impact of Computing",
+        "connection": "Age verification means a system must confirm a fact about a user, which raises questions about accuracy and personal data."
+      },
+      "sources": [
+        {
+          "name": "Associated Press via Tech Xplore",
+          "date": "2026-12-08",
+          "url": "https://techxplore.com/news/2026-12-britain-children-social-media-platforms.html"
+        }
+      ]
+    },
+    {
+      "id": "fake-legal-citation-checker",
+      "type": "news",
+      "category": "AI",
+      "headline": "Georgia Tech tool checks legal papers for AI-invented court cases",
+      "summary": "AI chatbots sometimes make up court cases, and fake citations are a growing problem in legal filings. A Georgia Tech team, including two master's student fellows, built a free tool that pulls the case citations from a document and checks whether each case is real and supports the claim. It uses IBM's open-source Mellea framework, which retries an AI model until its output meets set rules. The team tested it on 26 public court filings with fake citations.",
+      "whyItMatters": "Checking AI output against rules is a way to make it more trustworthy. The tool and its test data are free for others to use and study.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "The tool follows an instruct, verify, repair loop: it repeats until each output passes its checks."
       },
       "sources": [
         {
           "name": "Georgia Tech via Tech Xplore",
-          "date": "2026-12-04",
-          "url": "https://techxplore.com/news/2026-12-accessible-ai.html"
-        }
-      ]
-    },
-    {
-      "id": "pirelli-cyber-tire",
-      "type": "news",
-      "category": "Transportation",
-      "headline": "Tires with Bluetooth sensors can tell a car about the road",
-      "summary": "Pirelli's Cyber Tire has a small Bluetooth Low Energy sensor glued inside the tire. Depending on the model, it can report temperature, pressure, remaining tread and the forces on the tire, and it may detect ice or potholes. In an Engadget track test, a car using the tire data stopped 8.5 feet shorter from 50 mph. Pirelli plans to mass-produce the tires in Rome, Georgia, but has not announced prices.",
-      "whyItMatters": "Cars increasingly use sensor data to make safety decisions like braking. Because the sensor's battery cannot be replaced or recharged, it must last as long as the tire.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Bluetooth Low Energy is a wireless protocol built to send small amounts of data while using very little power."
-      },
-      "sources": [
-        {
-          "name": "Engadget",
           "date": "2026-12-07",
-          "url": "https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/"
+          "url": "https://techxplore.com/news/2026-12-tool-ai-hallucinated-legal-citations.html"
         }
       ]
     },
     {
-      "id": "apex-frame-generation",
+      "id": "khmer-speech-recognition",
       "type": "news",
-      "category": "Gaming",
-      "headline": "New frame-generation tool aims to rival Nvidia's DLSS on more GPUs",
-      "summary": "Frame generation uses machine learning to create extra frames between the ones a graphics card draws, so games look smoother. Apex Compute released a beta of its tool on GitHub for Nvidia, AMD, Intel and Apple chips; Nvidia's own frame generation needs RTX 40-series cards or newer. Apex claims better results than DLSS. Early reviewers found similar speed in some games but more visual glitches in some scenes.",
-      "whyItMatters": "Tools that run on more hardware could help older or cheaper computers play newer games. Frame generation works best when a game already runs at a solid frame rate.",
-      "sources": [
-        {
-          "name": "Engadget",
-          "date": "2026-12-06",
-          "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/"
-        }
-      ]
-    },
-    {
-      "id": "virtual-puddles",
-      "type": "news",
-      "category": "Data",
-      "headline": "Drones and virtual water find parking lot spots where puddles form",
-      "summary": "Researchers at Saitama University in Japan used a drone to photograph parking lots and build 3D models of the pavement. Software then fills each model with virtual water to find dips that would collect rain, and engineers check the results. On four lots, it matched expert maps better than earlier methods. At two lots, every puddle seen in photos after rain matched a detected dip. The team shared its code as open source.",
-      "whyItMatters": "Standing water wears down pavement and creates hazards. Finding low spots early can help crews fix them before damage spreads.",
+      "category": "AI & History",
+      "headline": "Student-built speech AI drafts thousands of Cambodian history interviews",
+      "summary": "BYU's Cambodian Oral History Project has more than 8,000 recorded interviews with survivors of the Khmer Rouge period from 1975 to 1979, and most were never transcribed. Four students built a speech recognition model for the Khmer language by training it on recordings matched with transcripts people had already typed. In November, it made draft transcripts for more than 5,000 interviews in 24 hours. The model is free to download.",
+      "whyItMatters": "Khmer has much less training data online than English. The project shows how a small team can build AI tools for languages that big tech often overlooks.",
       "csp": {
         "idea": "Data",
-        "connection": "Turning many drone photos into a 3D elevation model lets software measure small dips people can't see by eye."
+        "connection": "Supervised learning trains a model on examples paired with correct answers, like audio matched with typed transcripts."
       },
       "sources": [
         {
-          "name": "Saitama University via Tech Xplore",
+          "name": "Brigham Young University via Phys.org",
           "date": "2026-12-07",
-          "url": "https://techxplore.com/news/2026-12-virtual-puddles-reveal-hidden-pavement.html"
+          "url": "https://phys.org/news/2026-12-oral-history-student-speech-recognition.html"
         }
       ]
     },
     {
-      "id": "vr-bird-flock",
+      "id": "dog-personality-types",
       "type": "news",
-      "category": "Virtual Reality",
-      "headline": "VR flight test shows side vision keeps people with a flock",
-      "summary": "EPFL researchers in Switzerland had 40 people fly as birds in a VR flight simulator, steering with their arms inside a flock of 60 virtual birds. Eye tracking let the headset black out either the center or the edges of each person's view, wherever they looked. Blocking side vision, called peripheral vision, made people struggle to stay with the flock. Blocking central vision did not significantly change how well they flew.",
-      "whyItMatters": "Knowing how people follow moving groups could help design robots that move safely around people. The researchers also see links to conditions like glaucoma, which can affect side vision.",
-      "sources": [
-        {
-          "name": "Phys.org",
-          "date": "2026-12-06",
-          "url": "https://phys.org/news/2026-12-peripheral-vision-people-bird-flocks.html"
-        }
-      ]
-    },
-    {
-      "id": "liquid-metal-puf",
-      "type": "news",
-      "category": "Hardware Security",
-      "headline": "Liquid metal security tags are built to resist AI copying",
-      "summary": "A physical unclonable function, or PUF, uses tiny random differences from manufacturing as a device's fingerprint. KAIST researchers in South Korea mixed liquid metal particles into soft plastic, and an infrared camera sees each tag heat in a unique pattern that changes about every 16 seconds. Cooling adds random decoy patterns. With decoys added, seven AI models trained to predict the patterns dropped from 69.9% to 38.7% average accuracy.",
-      "whyItMatters": "Fake products and copied ID tags are real problems. A security key that keeps changing is harder for attackers to predict, even with AI.",
+      "category": "Data",
+      "headline": "Machine learning finds behavior, not breed, defines dog personality types",
+      "summary": "Researchers at the University of East London used machine learning on owner surveys about 7,807 dogs. They tested five personality types found in an earlier study, such as calm and agreeable or anxious and fearful. Even after adding breed, age, size and other background details, behavior was still the strongest factor separating the types. The researchers note that breed can still affect behavior; it just wasn't the main factor.",
+      "whyItMatters": "The researchers hope this could someday help match shelter dogs with homes, but they have not tested that yet. The data came from owners' answers, not direct observation.",
       "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Authentication checks that a person or device is who it claims to be before allowing access."
+        "idea": "Data",
+        "connection": "Ranking which features matter most helps people understand why a model groups data the way it does."
       },
       "sources": [
         {
-          "name": "KAIST via Tech Xplore",
-          "date": "2026-12-05",
-          "url": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html"
+          "name": "University of East London via Phys.org",
+          "date": "2026-12-07",
+          "url": "https://phys.org/news/2026-12-ai-analysis-behavior-distinguishes-dog.html"
         }
       ]
     },
     {
-      "id": "lab-grown-muscle-robots",
+      "id": "suno-human-involvement-label",
       "type": "news",
-      "category": "Robotics",
-      "headline": "Lab-grown muscles snap into robots like replaceable parts",
-      "summary": "Carnegie Mellon University researchers grew muscle tissue from immature muscle cells on flexible frames that let the muscle exercise as it matured. Muscle grown against more resistance produced more force. Magnets let the muscles attach to robots and be swapped out without damage, and an electric field makes them contract. The team used them to move grippers and arms with several joints.",
-      "whyItMatters": "Biohybrid robots combine living tissue with machines. Swappable muscle parts mean a damaged one can be replaced without throwing away the whole robot.",
+      "category": "Music",
+      "headline": "AI music company Suno proposes a label for human involvement",
+      "summary": "Suno is an app that makes songs from text prompts. Its CEO says songs made from a single prompt should be disclosed, while tracks made with multiple prompts could get a new label showing some human involvement. Streaming services are taking other approaches: YouTube stops paying for fully AI-made tracks, and Bandcamp bans AI music. Platforms do not have to accept Suno's label.",
+      "whyItMatters": "Listeners and musicians want to know how songs were made. It is still unclear how much human input should count when AI generates all the sound.",
       "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Modular design lets one part be replaced or upgraded without rebuilding the whole system."
+        "idea": "Creative Development",
+        "connection": "Deciding who gets credit for a work gets harder when people and AI tools both shape it."
       },
       "sources": [
         {
-          "name": "Carnegie Mellon University via Tech Xplore",
-          "date": "2026-12-04",
-          "url": "https://techxplore.com/news/2026-12-lab-grown-muscles-snap-robots.html"
+          "name": "TechCrunch",
+          "date": "2026-12-07",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+        }
+      ]
+    },
+    {
+      "id": "babylm-challenge",
+      "type": "news",
+      "category": "AI",
+      "headline": "AI still learns language far less efficiently than children",
+      "summary": "The BabyLM Challenge asks teams to train AI language models on about 100 million words, roughly what a 10-year-old has heard. This year, 44 teams competed. A researcher writes that scores on grammar rules are stuck at 2023 levels, and on harder reasoning tests the models barely beat random guessing. Ideas copied from how babies learn, such as training on simple baby talk, did not help or made models worse.",
+      "whyItMatters": "Today's big AI models need huge amounts of text and energy. Learning more from less data could make AI cheaper and help explain how people learn.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A benchmark is a shared test that lets researchers compare different models fairly."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-07",
+          "url": "https://techxplore.com/news/2026-12-human-babies-ai-language.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-lesson-plans-tech",
+      "type": "news",
+      "category": "Education",
+      "headline": "AI-written lesson plans rarely ask students to create with technology",
+      "summary": "Researchers had eight AI chatbots, including ChatGPT, Gemini and Copilot, write civics lesson plans. Only about 10% of the 3,161 learning activities mentioned any technology, and most of those were watching a video or viewing slides. Only two chatbots suggested projects where students make something, such as building a news site or a social media campaign about civil rights laws.",
+      "whyItMatters": "Many teachers now use AI to help plan lessons. The researchers say relying on it may miss chances for students to use technology in creative ways.",
+      "sources": [
+        {
+          "name": "The Conversation via Phys.org",
+          "date": "2026-12-07",
+          "url": "https://phys.org/news/2026-12-teachers-ai-lesson-rarely-meaningful.html"
         }
       ]
     }
