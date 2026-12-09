@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-09-daily",
+  "date": "2026-12-09",
+  "coverage": "Nine stories · AI and encryption, YouTube deepfakes, hospital AI logs, AI networks, video worlds, phone lens, pitching, cyborg insects, beetles",
+  "cards": [
+    {
+      "id": "anthropic-cryptography-limits",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "AI companies limit models from attacking encryption math",
+      "summary": "Encryption scrambles data so only the intended person can read it, and it depends on math problems that are very hard to solve. Anthropic and OpenAI said their AI models found weaknesses in some of those problems, but called them no immediate threat to the public. Anthropic now bans using its Claude models to create new ways to break widely used encryption. Microsoft's president also asked Congress for legal limits on the most dangerous AI abilities.",
+      "whyItMatters": "Encryption protects your passwords, messages and payments. As AI gets better at math, companies and governments are debating who should control those abilities.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Public key encryption is secure because some math problems take computers an impractically long time to solve."
+      },
+      "sources": [
+        {
+          "name": "Associated Press via Tech Xplore",
+          "date": "2026-12-09",
+          "url": "https://techxplore.com/news/2026-12-anthropic-restricts-claude-cryptography-mount.html"
+        },
+        {
+          "name": "Engadget",
+          "date": "2026-12-08",
+          "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
+        },
+        {
+          "name": "Associated Press via Tech Xplore",
+          "date": "2026-12-08",
+          "url": "https://techxplore.com/news/2026-12-microsoft-industry-ai-safety-guardrails.html"
+        }
+      ]
+    },
+    {
+      "id": "youtube-likeness-detection",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "YouTube opens deepfake face detection to anyone with an account",
+      "summary": "A deepfake is a fake video made with AI to copy a real person's face or voice. YouTube's likeness detection tool, once limited to creators, is now open to any signed-in user through its phone app. To join, you share a photo ID and record a short video of your face. YouTube then scans videos on its site for AI copies of your face, and you can review matches and ask for takedowns. It does not yet detect copied voices.",
+      "whyItMatters": "Anyone's face can be copied into a fake video, not just celebrities. The tool trades some personal data, a photo ID and face video, for protection.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Matching faces across millions of videos requires comparing patterns in data, which raises both safety and privacy questions."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-08",
+          "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/"
+        }
+      ]
+    },
+    {
+      "id": "medlog-medical-ai-monitoring",
+      "type": "news",
+      "category": "Health",
+      "headline": "Tracking hospital AI in real use reveals hidden problems",
+      "summary": "About 75% of U.S. health systems use AI models in some way. Harvard Medical School researchers created MedLog, a free system that records every interaction a medical AI tool has, and tested it in four hospitals. The logs revealed problems: one warning model raised fewer alerts as blood tests got older, and a missed-appointment predictor was less accurate during heat waves and snowstorms. The work was published in Nature.",
+      "whyItMatters": "An AI model can pass tests in the lab and still behave differently in the real world. Keeping records lets people catch mistakes before they hurt patients.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Logging every input and output creates data that can reveal patterns and errors no one expected."
+      },
+      "sources": [
+        {
+          "name": "Harvard Medical School via Medical Xpress",
+          "date": "2026-12-08",
+          "url": "https://medicalxpress.com/news/2026-12-medical-ai-real-world-reveals.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-training-network-delays",
+      "type": "news",
+      "category": "Networks",
+      "headline": "Network fixes help many GPUs train AI together faster",
+      "summary": "Big AI models are trained on many GPUs, specialized chips that share results over a network. If one GPU falls behind for a moment, the rest wait. Seoul National University researchers built a method called PRC that manages network traffic around these slowdowns, speeding training 7% to 28% over existing methods in tests. A second method, Gambit, cut data delivery delays in simulations. Both papers were accepted at a networking conference held this week.",
+      "whyItMatters": "Training AI uses huge amounts of electricity and time. Small gains in how computers share data can save a lot when multiplied across thousands of chips.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "In parallel computing, a task can finish only as fast as its slowest part allows."
+      },
+      "sources": [
+        {
+          "name": "Seoul National University via Tech Xplore",
+          "date": "2026-12-08",
+          "url": "https://techxplore.com/news/2026-12-networking-techniques-ai-center-delays.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-video-world-consistency",
+      "type": "news",
+      "category": "AI",
+      "headline": "Teaching AI video worlds not to change when the camera turns",
+      "summary": "AI video generators often forget what is off screen, so a scene can change when the camera turns away and back. Caltech researchers built two fixes. One adds a small set of extra data that tracks objects separately from camera motion. The other scores each small region of a generated 3D scene for consistency, instead of giving the whole video one score. Videos made with it stayed more consistent, though very long videos remain a challenge.",
+      "whyItMatters": "Researchers hope reliable world models could help robots and scientists test ideas in simulation. The lead researcher says the goal is not to replace filmmaking.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Breaking a big problem into smaller pieces makes it easier to find exactly where something went wrong."
+      },
+      "sources": [
+        {
+          "name": "Caltech via Tech Xplore",
+          "date": "2026-12-08",
+          "url": "https://techxplore.com/news/2026-12-ai-worlds.html"
+        }
+      ]
+    },
+    {
+      "id": "ultrasound-variable-focus-lens",
+      "type": "news",
+      "category": "Devices",
+      "headline": "Sound waves move nanoparticles to focus a lens without moving parts",
+      "summary": "Phone cameras stack several glass lenses, which is part of why camera bumps stick out. Researchers at Doshisha University in Japan filled a glass cell with fluid containing nanoparticles, tiny particles far smaller than a hair. Ultrasound vibrations move the particles and change how light bends through the fluid, letting the lens switch focus between near and far. The lab device is early research, not a product.",
+      "whyItMatters": "If the idea works outside the lab, it could replace some lens parts and make phones slimmer. It shows how physics research can lead to changes in everyday devices.",
+      "sources": [
+        {
+          "name": "American Institute of Physics via Tech Xplore",
+          "date": "2026-12-08",
+          "url": "https://techxplore.com/news/2026-12-variable-focus-lens-camera.html"
+        }
+      ]
+    },
+    {
+      "id": "baseball-pitch-machine-learning",
+      "type": "news",
+      "category": "Sports Tech",
+      "headline": "Student's machine learning model studies what makes pitchers throw strikes",
+      "summary": "Sreeya Batta, a computer science master's student at George Mason University, worked with the school's baseball team. Her machine learning model combined ball-tracking data, such as speed and spin, with players' physical performance data to predict how consistently pitchers throw strikes. Ball speed mattered most, and jump speed came second, which surprised her. Coaches wanted to know why the model made each prediction so they could adjust training.",
+      "whyItMatters": "Sports teams now collect large amounts of data on players. Batta's advice for students who want to get involved: \"Just send that email. Just talk to people.\"",
+      "csp": {
+        "idea": "Data",
+        "connection": "Finding which input features matter most turns a prediction into information people can act on."
+      },
+      "sources": [
+        {
+          "name": "George Mason University via Phys.org",
+          "date": "2026-12-08",
+          "url": "https://phys.org/news/2026-12-science-pitch.html"
+        }
+      ]
+    },
+    {
+      "id": "cyborg-cockroach-navigation",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "AI helps cyborg cockroaches find their way out of obstacle courses",
+      "summary": "Researchers in Japan and Indonesia fitted Madagascar hissing cockroaches with small wireless backpacks holding motion and distance sensors. An AI model reads the sensors to tell whether an insect is stopped, climbing or flipped over, and gives a brief electrical signal only when it needs help. In 25 lab trials each, all 25 assisted insects escaped an obstacle course, compared with 6 unassisted ones. It has not been tested outside the lab.",
+      "whyItMatters": "Collapsed buildings are dangerous for people and regular robots to search. Researchers hope insects with electronics could someday help find survivors, but rubble tests are still a future goal.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "The backpack senses, decides and acts on its own instead of relying on an outside camera, a form of onboard computing."
+      },
+      "sources": [
+        {
+          "name": "University of Osaka via Tech Xplore",
+          "date": "2026-12-08",
+          "url": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html"
+        }
+      ]
+    },
+    {
+      "id": "diving-beetle-robots",
+      "type": "news",
+      "category": "Science",
+      "headline": "Fast-diving beetles inspire small robots that slip underwater",
+      "summary": "Whirligig beetles can dive beneath the water's surface in under a tenth of a second. Cornell researchers filmed them at 4,000 frames per second and found they bend their abdomens down, acting a bit like a boat's rudder. Computer models predicted the strongest dive at a 45-degree angle, but beetles use about 30 degrees, which balances speed and drag. A 3D-printed robot eight times larger dove using the same trick.",
+      "whyItMatters": "Small water robots could someday collect water quality data. The study shows how high-speed video and computer models can help engineers learn from nature.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A computer model can predict the best answer, but real-world data may show a different trade-off works better."
+      },
+      "sources": [
+        {
+          "name": "Cornell University via Tech Xplore",
+          "date": "2026-12-08",
+          "url": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html"
+        }
+      ]
+    }
+  ]
+}
