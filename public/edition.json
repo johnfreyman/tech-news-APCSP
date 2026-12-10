@@ -1,183 +1,182 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-09-daily",
-  "date": "2026-12-09",
-  "coverage": "Nine stories · AI and encryption, YouTube deepfakes, hospital AI logs, AI networks, video worlds, phone lens, pitching, cyborg insects, beetles",
+  "editionId": "2026-12-10-daily",
+  "date": "2026-12-10",
+  "coverage": "Nine stories · AI-linked fraud attacks, ChatGPT energy, fiber sensors, video privacy, AI poll, wrist haptics, emoticons, crosswalks, robot boat",
   "cards": [
     {
-      "id": "anthropic-cryptography-limits",
+      "id": "ai-attacks-unemployment-systems",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "AI companies limit models from attacking encryption math",
-      "summary": "Encryption scrambles data so only the intended person can read it, and it depends on math problems that are very hard to solve. Anthropic and OpenAI said their AI models found weaknesses in some of those problems, but called them no immediate threat to the public. Anthropic now bans using its Claude models to create new ways to break widely used encryption. Microsoft's president also asked Congress for legal limits on the most dangerous AI abilities.",
-      "whyItMatters": "Encryption protects your passwords, messages and payments. As AI gets better at math, companies and governments are debating who should control those abilities.",
+      "headline": "Attacks linked to AI hit unemployment websites in 17 states",
+      "summary": "Unemployment insurance websites let people who lost a job apply for help and get payments. An official in an affected state told the Associated Press that attacks described as AI-driven hit these systems in at least 17 states over six days, and at least seven states took their sites offline. States saw spikes in claims filed under the names of people who had died and unusual changes to email and bank details. Officials have not explained exactly how AI was used.",
+      "whyItMatters": "Government websites hold sensitive data and money for people in hard times. Taking a site offline protects data but also blocks people who need help, a real security trade-off.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Public key encryption is secure because some math problems take computers an impractically long time to solve."
+        "connection": "Attackers can use automation to repeat fraud at a scale no single person could, so systems must detect unusual patterns."
       },
       "sources": [
         {
           "name": "Associated Press via Tech Xplore",
-          "date": "2026-12-09",
-          "url": "https://techxplore.com/news/2026-12-anthropic-restricts-claude-cryptography-mount.html"
-        },
-        {
-          "name": "Engadget",
-          "date": "2026-12-08",
-          "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
-        },
-        {
-          "name": "Associated Press via Tech Xplore",
-          "date": "2026-12-08",
-          "url": "https://techxplore.com/news/2026-12-microsoft-industry-ai-safety-guardrails.html"
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-ai-states-unemployment-portals-offline.html"
         }
       ]
     },
     {
-      "id": "youtube-likeness-detection",
-      "type": "news",
-      "category": "Privacy",
-      "headline": "YouTube opens deepfake face detection to anyone with an account",
-      "summary": "A deepfake is a fake video made with AI to copy a real person's face or voice. YouTube's likeness detection tool, once limited to creators, is now open to any signed-in user through its phone app. To join, you share a photo ID and record a short video of your face. YouTube then scans videos on its site for AI copies of your face, and you can review matches and ask for takedowns. It does not yet detect copied voices.",
-      "whyItMatters": "Anyone's face can be copied into a fake video, not just celebrities. The tool trades some personal data, a photo ID and face video, for protection.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Matching faces across millions of videos requires comparing patterns in data, which raises both safety and privacy questions."
-      },
-      "sources": [
-        {
-          "name": "Engadget",
-          "date": "2026-12-08",
-          "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/"
-        }
-      ]
-    },
-    {
-      "id": "medlog-medical-ai-monitoring",
-      "type": "news",
-      "category": "Health",
-      "headline": "Tracking hospital AI in real use reveals hidden problems",
-      "summary": "About 75% of U.S. health systems use AI models in some way. Harvard Medical School researchers created MedLog, a free system that records every interaction a medical AI tool has, and tested it in four hospitals. The logs revealed problems: one warning model raised fewer alerts as blood tests got older, and a missed-appointment predictor was less accurate during heat waves and snowstorms. The work was published in Nature.",
-      "whyItMatters": "An AI model can pass tests in the lab and still behave differently in the real world. Keeping records lets people catch mistakes before they hurt patients.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Logging every input and output creates data that can reveal patterns and errors no one expected."
-      },
-      "sources": [
-        {
-          "name": "Harvard Medical School via Medical Xpress",
-          "date": "2026-12-08",
-          "url": "https://medicalxpress.com/news/2026-12-medical-ai-real-world-reveals.html"
-        }
-      ]
-    },
-    {
-      "id": "ai-training-network-delays",
-      "type": "news",
-      "category": "Networks",
-      "headline": "Network fixes help many GPUs train AI together faster",
-      "summary": "Big AI models are trained on many GPUs, specialized chips that share results over a network. If one GPU falls behind for a moment, the rest wait. Seoul National University researchers built a method called PRC that manages network traffic around these slowdowns, speeding training 7% to 28% over existing methods in tests. A second method, Gambit, cut data delivery delays in simulations. Both papers were accepted at a networking conference held this week.",
-      "whyItMatters": "Training AI uses huge amounts of electricity and time. Small gains in how computers share data can save a lot when multiplied across thousands of chips.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "In parallel computing, a task can finish only as fast as its slowest part allows."
-      },
-      "sources": [
-        {
-          "name": "Seoul National University via Tech Xplore",
-          "date": "2026-12-08",
-          "url": "https://techxplore.com/news/2026-12-networking-techniques-ai-center-delays.html"
-        }
-      ]
-    },
-    {
-      "id": "ai-video-world-consistency",
+      "id": "chatgpt-energy-water-per-query",
       "type": "news",
       "category": "AI",
-      "headline": "Teaching AI video worlds not to change when the camera turns",
-      "summary": "AI video generators often forget what is off screen, so a scene can change when the camera turns away and back. Caltech researchers built two fixes. One adds a small set of extra data that tracks objects separately from camera motion. The other scores each small region of a generated 3D scene for consistency, instead of giving the whole video one score. Videos made with it stayed more consistent, though very long videos remain a challenge.",
-      "whyItMatters": "Researchers hope reliable world models could help robots and scientists test ideas in simulation. The lead researcher says the goal is not to replace filmmaking.",
+      "headline": "OpenAI reports how much power and water a ChatGPT question uses",
+      "summary": "OpenAI released a study saying an average ChatGPT request uses about 2.9 watt-hours of electricity, a bit more than two minutes of TV. It says the data center uses nearly 1 milliliter of water per request for cooling, plus about 11 milliliters used to generate the electricity. An independent researcher called it the most complete disclosure yet from an AI developer. Another expert noted the totals are still unknown, since AI use keeps growing fast.",
+      "whyItMatters": "Every prompt runs on real computers that need power and cooling. Small costs per question can add up across billions of questions.",
       "csp": {
-        "idea": "Algorithms and Programming",
-        "connection": "Breaking a big problem into smaller pieces makes it easier to find exactly where something went wrong."
+        "idea": "Impact of Computing",
+        "connection": "Computing has physical costs, and measuring them per request versus in total can lead to very different conclusions."
       },
       "sources": [
         {
-          "name": "Caltech via Tech Xplore",
-          "date": "2026-12-08",
-          "url": "https://techxplore.com/news/2026-12-ai-worlds.html"
+          "name": "AFP via Tech Xplore",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-openai-reveals-extent-chatgpt-electricity.html"
         }
       ]
     },
     {
-      "id": "ultrasound-variable-focus-lens",
+      "id": "fiber-optic-cables-sense-vibrations",
       "type": "news",
-      "category": "Devices",
-      "headline": "Sound waves move nanoparticles to focus a lens without moving parts",
-      "summary": "Phone cameras stack several glass lenses, which is part of why camera bumps stick out. Researchers at Doshisha University in Japan filled a glass cell with fluid containing nanoparticles, tiny particles far smaller than a hair. Ultrasound vibrations move the particles and change how light bends through the fluid, letting the lens switch focus between near and far. The lab device is early research, not a product.",
-      "whyItMatters": "If the idea works outside the lab, it could replace some lens parts and make phones slimmer. It shows how physics research can lead to changes in everyday devices.",
-      "sources": [
-        {
-          "name": "American Institute of Physics via Tech Xplore",
-          "date": "2026-12-08",
-          "url": "https://techxplore.com/news/2026-12-variable-focus-lens-camera.html"
-        }
-      ]
-    },
-    {
-      "id": "baseball-pitch-machine-learning",
-      "type": "news",
-      "category": "Sports Tech",
-      "headline": "Student's machine learning model studies what makes pitchers throw strikes",
-      "summary": "Sreeya Batta, a computer science master's student at George Mason University, worked with the school's baseball team. Her machine learning model combined ball-tracking data, such as speed and spin, with players' physical performance data to predict how consistently pitchers throw strikes. Ball speed mattered most, and jump speed came second, which surprised her. Coaches wanted to know why the model made each prediction so they could adjust training.",
-      "whyItMatters": "Sports teams now collect large amounts of data on players. Batta's advice for students who want to get involved: \"Just send that email. Just talk to people.\"",
-      "csp": {
-        "idea": "Data",
-        "connection": "Finding which input features matter most turns a prediction into information people can act on."
-      },
-      "sources": [
-        {
-          "name": "George Mason University via Phys.org",
-          "date": "2026-12-08",
-          "url": "https://phys.org/news/2026-12-science-pitch.html"
-        }
-      ]
-    },
-    {
-      "id": "cyborg-cockroach-navigation",
-      "type": "news",
-      "category": "Robotics",
-      "headline": "AI helps cyborg cockroaches find their way out of obstacle courses",
-      "summary": "Researchers in Japan and Indonesia fitted Madagascar hissing cockroaches with small wireless backpacks holding motion and distance sensors. An AI model reads the sensors to tell whether an insect is stopped, climbing or flipped over, and gives a brief electrical signal only when it needs help. In 25 lab trials each, all 25 assisted insects escaped an obstacle course, compared with 6 unassisted ones. It has not been tested outside the lab.",
-      "whyItMatters": "Collapsed buildings are dangerous for people and regular robots to search. Researchers hope insects with electronics could someday help find survivors, but rubble tests are still a future goal.",
+      "category": "Networks",
+      "headline": "Internet fiber cables double as sensors for crowds and bridges",
+      "summary": "Fiber-optic cables carry internet data as pulses of light through glass strands. Stanford engineers use existing cables as vibration sensors: when the ground shakes, the fiber stretches slightly and changes the light, and a device at one end reads where and how strongly. The team detected crowds and traffic at BTS concerts and World Cup matches. A study in Nature Communications used the method to track how six bridges responded to everyday traffic.",
+      "whyItMatters": "The same cables that bring you video could help spot a weakening bridge without installing new equipment. Reusing infrastructure can make cities safer at lower cost.",
       "csp": {
         "idea": "Computer Systems and Networks",
-        "connection": "The backpack senses, decides and acts on its own instead of relying on an outside camera, a form of onboard computing."
+        "connection": "Network hardware built to send data can also collect new data about the physical world."
       },
       "sources": [
         {
-          "name": "University of Osaka via Tech Xplore",
-          "date": "2026-12-08",
-          "url": "https://techxplore.com/news/2026-12-ai-cyborg-cockroaches-camera-tracking.html"
+          "name": "Stanford University via Tech Xplore",
+          "date": "2026-12-09",
+          "url": "https://techxplore.com/news/2026-12-fiber-optic-cables-ground-vibrations.html"
         }
       ]
     },
     {
-      "id": "diving-beetle-robots",
+      "id": "supreme-court-video-privacy-law",
       "type": "news",
-      "category": "Science",
-      "headline": "Fast-diving beetles inspire small robots that slip underwater",
-      "summary": "Whirligig beetles can dive beneath the water's surface in under a tenth of a second. Cornell researchers filmed them at 4,000 frames per second and found they bend their abdomens down, acting a bit like a boat's rudder. Computer models predicted the strongest dive at a 45-degree angle, but beetles use about 30 degrees, which balances speed and drag. A 3D-printed robot eight times larger dove using the same trick.",
-      "whyItMatters": "Small water robots could someday collect water quality data. The study shows how high-speed video and computer models can help engineers learn from nature.",
+      "category": "Privacy",
+      "headline": "Supreme Court lets a 1988 video privacy law apply online",
+      "summary": "The Video Privacy Protection Act was passed in 1988 to stop video rental stores from sharing what customers watched. A man sued Paramount, saying tracking software in videos on a sports website shared his data with Facebook. The Supreme Court ruled 9-0 that his lawsuit can go forward, rejecting the argument that the law covers only old-style rentals. The court did not decide whether the sharing actually broke the law.",
+      "whyItMatters": "Websites often track which videos you watch to target ads. This ruling means an old law may still limit how that viewing data is shared.",
       "csp": {
-        "idea": "Data",
-        "connection": "A computer model can predict the best answer, but real-world data may show a different trade-off works better."
+        "idea": "Impact of Computing",
+        "connection": "Laws written for older technology must be interpreted when the same kind of data moves online."
       },
       "sources": [
         {
-          "name": "Cornell University via Tech Xplore",
-          "date": "2026-12-08",
-          "url": "https://techxplore.com/news/2026-12-fast-beetles-robots-beneath-surface.html"
+          "name": "AFP via Tech Xplore",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-court-1980s-video-rental-privacy.html"
+        }
+      ]
+    },
+    {
+      "id": "pew-ai-views-more-negative",
+      "type": "news",
+      "category": "Society",
+      "headline": "Pew survey finds Americans grew more negative about AI",
+      "summary": "Pew Research Center surveyed 5,273 U.S. adults in October and compared answers with its 2024 survey. The share expecting AI to hurt the environment over the next 20 years rose from 25% to 52%, and for K-12 education from 34% to 51%. Adults ages 18 to 29 shifted the most: 74% now expect harm to the environment and 64% expect harm to schools. Most people also said they want more control over how AI is used in their lives.",
+      "whyItMatters": "Young adults, the group closest to your age, changed their views the most. Public opinion can shape the rules schools and governments set for AI.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Comparing the same survey questions across years and age groups reveals trends a single poll cannot."
+      },
+      "sources": [
+        {
+          "name": "Pew Research Center",
+          "date": "2026-12-09",
+          "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+        },
+        {
+          "name": "Engadget",
+          "date": "2026-12-09",
+          "url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+        }
+      ]
+    },
+    {
+      "id": "wrist-haptics-hand-sensations",
+      "type": "news",
+      "category": "Emerging Tech",
+      "headline": "Wrist vibrations make users feel touches in their palm and fingers",
+      "summary": "Haptics is technology that creates a sense of touch, like a phone buzzing. Rice University and Meta researchers tested a wrist device whose vibrations travel through bones and tendons, so 12 participants often felt sensations in their palm or fingers instead of their wrist. The effect worked best between 150 and 300 vibrations per second and varied from person to person. The team built individual computer models to predict where each person would feel it.",
+      "whyItMatters": "Virtual reality and games could someday let you feel objects without wearing a glove. It is early research, and pinpointing fingertip sensations is still unreliable.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Designing for real users means testing with people, since results varied widely from one person to another."
+      },
+      "sources": [
+        {
+          "name": "Rice University via Tech Xplore",
+          "date": "2026-12-09",
+          "url": "https://techxplore.com/news/2026-12-vibrations-wrist-localized-sensations-immersive.html"
+        }
+      ]
+    },
+    {
+      "id": "emoticon-noses-study",
+      "type": "news",
+      "category": "Digital Culture",
+      "headline": "Study finds emoticon noses barely change their meaning",
+      "summary": "Emoticons are faces built from keyboard characters, like :-) or :). University of Nottingham researchers asked 270 people ages 16 to 61 to choose and rate emoticons for happy, unhappy and sarcastic messages. Removing the nose had little effect on meaning, while changing the eyes or mouth, or mirroring the face, mattered most. Native and non-native English speakers mostly agreed, though they differed on winks and tongue-out faces.",
+      "whyItMatters": "Small symbols carry tone in texts, and readers may not interpret them the way you intended. Studies like this help explain how people communicate online.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Researchers turned people's choices and ratings into data to compare how different groups read the same characters."
+      },
+      "sources": [
+        {
+          "name": "Frontiers via Phys.org",
+          "date": "2026-12-10",
+          "url": "https://phys.org/news/2026-12-nose-science-effective-emoticons.html"
+        }
+      ]
+    },
+    {
+      "id": "blue-crosswalk-lighting-eye-tracking",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Eye-tracking tests show blue crosswalk lights help drivers see walkers",
+      "summary": "Most Wisconsin pedestrian deaths happen in low light. University of Wisconsin-Milwaukee researchers tested light-blue lights aimed at people in crosswalks, using a child-sized mannequin on a remote-control skateboard. Cameras tracked drivers' eyes, and machine learning helped detect when each driver spotted the pedestrian. Drivers noticed pedestrians about 12 meters (40 feet) sooner than with no extra lighting, A prototype now lights a crosswalk near Milwaukee.",
+      "whyItMatters": "Seeing someone a second sooner can be the difference in a crash. The study also shows how eye-tracking data can test a safety idea before it is built.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Researchers combined eye-tracking, GPS, speed and braking data to measure exactly when drivers noticed a pedestrian."
+      },
+      "sources": [
+        {
+          "name": "University of Wisconsin-Milwaukee via Tech Xplore",
+          "date": "2026-12-09",
+          "url": "https://techxplore.com/news/2026-12-civil-lab-reveals-bright-idea.html"
+        }
+      ]
+    },
+    {
+      "id": "robotic-boat-seafloor-earthquakes",
+      "type": "news",
+      "category": "Science",
+      "headline": "Small robot boat measures seafloor movement to study earthquakes",
+      "summary": "The seafloor slowly shifts as tectonic plates push together and build strain. University of Tokyo researchers built a self-driving boat under 3 meters long that locates itself by satellite and times sound signals to instruments on the seafloor. In a test off Japan, it held course, caught every signal and sent data to shore in real time. Its results matched surveys from large research ships, which are costly and visit each site only about four times a year.",
+      "whyItMatters": "Cheaper, more frequent measurements could help scientists understand where strain is building before major earthquakes. It is still a tested prototype, not a warning system.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "The boat combines satellite positioning, sound timing and real-time data links to compute positions on the seafloor."
+      },
+      "sources": [
+        {
+          "name": "University of Tokyo via Phys.org",
+          "date": "2026-12-10",
+          "url": "https://phys.org/news/2026-12-kuroshio-small-robotic-boat-tracks.html"
         }
       ]
     }
