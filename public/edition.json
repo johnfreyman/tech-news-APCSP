@@ -147,7 +147,7 @@
       "type": "news",
       "category": "Transportation",
       "headline": "Eye-tracking tests show blue crosswalk lights help drivers see walkers",
-      "summary": "Most Wisconsin pedestrian deaths happen in low light. University of Wisconsin-Milwaukee researchers tested light-blue lights aimed at people in crosswalks, using a child-sized mannequin on a remote-control skateboard. Cameras tracked drivers' eyes, and machine learning helped detect when each driver spotted the pedestrian. Drivers noticed pedestrians about 12 meters (40 feet) sooner than with no extra lighting, A prototype now lights a crosswalk near Milwaukee.",
+      "summary": "Most Wisconsin pedestrian deaths happen in low light. University of Wisconsin-Milwaukee researchers tested light-blue lights aimed at people in crosswalks, using a child-sized mannequin on a remote-control skateboard. Cameras tracked drivers' eyes, and machine learning helped detect when each driver spotted the pedestrian. Drivers spotted pedestrians about 12 meters (40 feet) farther away than with no added light. A prototype now lights a crosswalk near Milwaukee.",
       "whyItMatters": "Seeing someone a second sooner can be the difference in a crash. The study also shows how eye-tracking data can test a safety idea before it is built.",
       "csp": {
         "idea": "Data",
