@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-11-daily",
+  "date": "2026-12-11",
+  "coverage": "Nine stories · AI essay graders, chip masks, wildfire forecasts, anti-AI font, social media law, photo memories, stretchy film, soccer data, puzzles",
+  "cards": [
+    {
+      "id": "ai-essay-scorers-favor-gpt",
+      "type": "news",
+      "category": "AI",
+      "headline": "AI essay graders scored ChatGPT essays higher than student essays",
+      "summary": "Notre Dame researchers tested automated essay-scoring models on 15,437 essays by students in grades 7 to 10 and 3,023 essays written by GPT-3.5 and GPT-4 for the same prompts. Newer scorers called transformers, trained only on human essays, rated GPT-3.5 essays about 10% to 20% higher. Older scoring models did the opposite and favored human writers. The researchers think newer models prefer text resembling the internet data they and chatbots both learned from.",
+      "whyItMatters": "Software already scores some essays and tests. If a grader quietly rewards machine-like writing, students who write in their own voice could be judged unfairly.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Training data shapes what a model rewards, which can create bias that its designers never intended."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / University of Notre Dame",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-ai-watchmen-potential.html"
+        }
+      ]
+    },
+    {
+      "id": "glare-grayscale-lithography-masks",
+      "type": "news",
+      "category": "Hardware",
+      "headline": "Sandia 3D-prints chip-making masks in hours instead of months",
+      "summary": "Chips and tiny optics are patterned by shining light through a stencil called a mask. Grayscale masks let through in-between amounts of light to carve smooth 3D surfaces, but each one can cost thousands of dollars and take months to make. Sandia National Laboratories researchers instead 3D-print a pattern in resin and bake it until about 99.9% of the material burns off, leaving a carbon mask. The team says the method takes less than a day.",
+      "whyItMatters": "Faster, cheaper masks let engineers test more designs for parts like AR and VR lenses, 3D displays and lab-on-a-chip medical devices.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Every processor depends on lithography, the process that prints circuit patterns onto silicon."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / Sandia National Laboratories",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-method-grayscale-lithography-masks-months.html"
+        }
+      ]
+    },
+    {
+      "id": "wildfire-spread-forecast-model",
+      "type": "news",
+      "category": "Climate Tech",
+      "headline": "USC researcher builds a model to forecast how wildfires spread",
+      "summary": "Hurricanes get forecasts, but no free tool predicts where a wildfire will move next. USC engineer Assad Oberai describes a computer model that takes in satellite snapshots of a fire's edge, corrects its estimate and projects the fire forward, the way weather forecasts work. Satellites pass only about every 11 hours, so the team also simulates fires to create extra training data for future AI models. The model has not yet reached the team's accuracy goal.",
+      "whyItMatters": "Better forecasts could help fire crews decide where to send help and when to evacuate. Oberai's own family evacuated during the 2025 Eaton Fire.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Simulations can fill gaps when real measurements are too rare to train or test a model."
+      },
+      "sources": [
+        {
+          "name": "Phys.org / University of Southern California",
+          "date": "2026-12-10",
+          "url": "https://phys.org/news/2026-12-wildfires.html"
+        }
+      ]
+    },
+    {
+      "id": "sans-ai-anti-scraping-font",
+      "type": "news",
+      "category": "Creator Tools",
+      "headline": "Free font scrambles copied text to block AI training bots",
+      "summary": "RMIT University in Australia released Sans AI, a typeface meant to stop bots from collecting writing to train AI models, a practice called scraping. Each letter is swapped for a random hidden code that only the document's own copy of the font turns back into the right shape. People see normal text, but copied or scraped text comes out as nonsense. RMIT says it is offered as a free Chrome extension and admits it will not stop someone who feeds screenshots to an AI.",
+      "whyItMatters": "Writers, artists and students are asking who gets to use their work to train AI. This shows one technical way creators are trying to say no.",
+      "csp": {
+        "idea": "Data",
+        "connection": "What a computer stores (character codes) can differ from what a person sees (the drawn letter shapes)."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / AFP",
+          "date": "2026-12-11",
+          "url": "https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html"
+        }
+      ]
+    },
+    {
+      "id": "australia-parents-social-media-age-law",
+      "type": "news",
+      "category": "Social Media",
+      "headline": "Survey: Australia's under-16 social media law shifted parents' norms",
+      "summary": "Australia began limiting social media accounts for children under 16 about a year ago. Government eSafety data show about 42% of 10- to 15-year-olds still held a restricted account six months later, down from 49% before. A study in Pediatrics surveyed 2,008 Australian parents: about 70% said 16 or older is the right age for a first account, and more than half of parents of 10- to 15-year-olds said the law made setting limits feel more normal.",
+      "whyItMatters": "More than 60 countries are considering similar rules. Laws can change what families expect even when many kids still find ways onto apps.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Measuring a tech policy means looking at behavior and attitudes, not just whether accounts disappear."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / The Conversation",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-australia-social-media-restrictions-norms.html"
+        }
+      ]
+    },
+    {
+      "id": "phone-recaps-shape-memories",
+      "type": "news",
+      "category": "Digital Culture",
+      "headline": "Researchers ask how phone recaps and photo edits shape memories",
+      "summary": "University of Colorado Boulder researchers reviewed studies on how technology changes the way people plan, live through and remember experiences. They note that memories are rebuilt over time, so photos edited with AI, such as removing crowds, could eventually change what someone remembers. Previews on social media can also set expectations a real trip may not meet. Their review is forthcoming in the journal Current Opinion in Psychology.",
+      "whyItMatters": "Year-in-review recaps choose which moments seem important. The researchers say how you use these tools matters more than whether tech is simply good or bad.",
+      "sources": [
+        {
+          "name": "Phys.org / University of Colorado Boulder",
+          "date": "2026-12-10",
+          "url": "https://phys.org/news/2026-12-recapping-year.html"
+        }
+      ]
+    },
+    {
+      "id": "stretchy-film-wearable-electronics",
+      "type": "news",
+      "category": "Wearables",
+      "headline": "Ultrathin stretchy film connects electronics worn on skin",
+      "summary": "RIKEN researchers in Japan made a film about 300 nanometers thick, so roughly 250 layers would equal one sheet of paper. Metal nanowires inside a rubbery material carry electricity through the film while lines just 200 micrometers apart stay separated. It stretched past five times its length, kept working after 1,000 stretches and lets sweat vapor escape. It bonds at room temperature without heat or pressure, and kept connections working on a moving wrist.",
+      "whyItMatters": "Health sensors and soft robots need wiring that bends with the body. Breathable connections could make long-term medical monitoring more comfortable.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Wearable devices are only as reliable as the physical connections between their parts."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / RIKEN",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-ultrathin-enables-stretchable-breathable-wearable.html"
+        }
+      ]
+    },
+    {
+      "id": "soccer-tracking-data-gender-study",
+      "type": "news",
+      "category": "Sports Tech",
+      "headline": "Fans shown tracking dots could barely tell women's from men's soccer",
+      "summary": "German Sport University Cologne researchers showed 223 people short clips made from player-tracking data: colored dots for players and the ball on a diagram of the field. Viewers guessed whether each clip was women's or men's soccer and were right 55.1% of the time, just above the 50% expected from random guessing. Soccer experts did about as poorly, and features people expected to differ, like speed and passing, did not help. The study appeared in PLOS ONE.",
+      "whyItMatters": "Turning games into position data removes visual clues and tests assumptions directly. The authors say tactical differences may be smaller than many fans believe.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Abstracting video into coordinates keeps the movement information and removes details that could bias viewers."
+      },
+      "sources": [
+        {
+          "name": "Phys.org / German Sport University Cologne",
+          "date": "2026-12-10",
+          "url": "https://phys.org/news/2026-12-women-men-soccer-spectators-struggle.html"
+        }
+      ]
+    },
+    {
+      "id": "gchq-christmas-codebreaking-puzzles",
+      "type": "news",
+      "category": "Codebreaking",
+      "headline": "UK spy agency releases its yearly codebreaking puzzles for students",
+      "summary": "GCHQ, Britain's cyber-intelligence agency, released its annual Christmas Challenge on December 10: a holiday card with seven puzzles plus a hidden message, a cipher and Morse code. More than 1,800 British teachers signed up their students. GCHQ says the puzzles test math, codebreaking and lateral thinking, and it encourages solving them in teams. It has published them yearly since 2015, echoing the puzzle experts who cracked codes at Bletchley Park in World War II.",
+      "whyItMatters": "Codebreaking mixes math, logic and teamwork, the same skills used in cybersecurity. The puzzles are posted publicly on GCHQ's website for anyone to try.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Ciphers are algorithms, and breaking one means finding patterns that reveal how it works."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / Associated Press",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-spy-agency-gchq-brain-festive.html"
+        }
+      ]
+    }
+  ]
+}
