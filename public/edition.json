@@ -1,182 +1,173 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-10-daily",
-  "date": "2026-12-10",
-  "coverage": "Nine stories · AI-linked fraud attacks, ChatGPT energy, fiber sensors, video privacy, AI poll, wrist haptics, emoticons, crosswalks, robot boat",
+  "editionId": "2026-12-11-daily",
+  "date": "2026-12-11",
+  "coverage": "Nine stories · AI essay graders, chip masks, wildfire forecasts, anti-AI font, social media law, photo memories, stretchy film, soccer data, puzzles",
   "cards": [
     {
-      "id": "ai-attacks-unemployment-systems",
-      "type": "news",
-      "category": "Cybersecurity",
-      "headline": "Attacks linked to AI hit unemployment websites in 17 states",
-      "summary": "Unemployment insurance websites let people who lost a job apply for help and get payments. An official in an affected state told the Associated Press that attacks described as AI-driven hit these systems in at least 17 states over six days, and at least seven states took their sites offline. States saw spikes in claims filed under the names of people who had died and unusual changes to email and bank details. Officials have not explained exactly how AI was used.",
-      "whyItMatters": "Government websites hold sensitive data and money for people in hard times. Taking a site offline protects data but also blocks people who need help, a real security trade-off.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Attackers can use automation to repeat fraud at a scale no single person could, so systems must detect unusual patterns."
-      },
-      "sources": [
-        {
-          "name": "Associated Press via Tech Xplore",
-          "date": "2026-12-10",
-          "url": "https://techxplore.com/news/2026-12-ai-states-unemployment-portals-offline.html"
-        }
-      ]
-    },
-    {
-      "id": "chatgpt-energy-water-per-query",
+      "id": "ai-essay-scorers-favor-gpt",
       "type": "news",
       "category": "AI",
-      "headline": "OpenAI reports how much power and water a ChatGPT question uses",
-      "summary": "OpenAI released a study saying an average ChatGPT request uses about 2.9 watt-hours of electricity, a bit more than two minutes of TV. It says the data center uses nearly 1 milliliter of water per request for cooling, plus about 11 milliliters used to generate the electricity. An independent researcher called it the most complete disclosure yet from an AI developer. Another expert noted the totals are still unknown, since AI use keeps growing fast.",
-      "whyItMatters": "Every prompt runs on real computers that need power and cooling. Small costs per question can add up across billions of questions.",
+      "headline": "AI essay graders scored ChatGPT essays higher than student essays",
+      "summary": "Notre Dame researchers tested automated essay-scoring models on 15,437 essays by students in grades 7 to 10 and 3,023 essays written by GPT-3.5 and GPT-4 for the same prompts. Newer scorers called transformers, trained only on human essays, rated GPT-3.5 essays about 10% to 20% higher. Older scoring models did the opposite and favored human writers. The researchers think newer models prefer text resembling the internet data they and chatbots both learned from.",
+      "whyItMatters": "Software already scores some essays and tests. If a grader quietly rewards machine-like writing, students who write in their own voice could be judged unfairly.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Computing has physical costs, and measuring them per request versus in total can lead to very different conclusions."
+        "connection": "Training data shapes what a model rewards, which can create bias that its designers never intended."
       },
       "sources": [
         {
-          "name": "AFP via Tech Xplore",
+          "name": "Tech Xplore / University of Notre Dame",
           "date": "2026-12-10",
-          "url": "https://techxplore.com/news/2026-12-openai-reveals-extent-chatgpt-electricity.html"
+          "url": "https://techxplore.com/news/2026-12-ai-watchmen-potential.html"
         }
       ]
     },
     {
-      "id": "fiber-optic-cables-sense-vibrations",
+      "id": "glare-grayscale-lithography-masks",
       "type": "news",
-      "category": "Networks",
-      "headline": "Internet fiber cables double as sensors for crowds and bridges",
-      "summary": "Fiber-optic cables carry internet data as pulses of light through glass strands. Stanford engineers use existing cables as vibration sensors: when the ground shakes, the fiber stretches slightly and changes the light, and a device at one end reads where and how strongly. The team detected crowds and traffic at BTS concerts and World Cup matches. A study in Nature Communications used the method to track how six bridges responded to everyday traffic.",
-      "whyItMatters": "The same cables that bring you video could help spot a weakening bridge without installing new equipment. Reusing infrastructure can make cities safer at lower cost.",
+      "category": "Hardware",
+      "headline": "Sandia 3D-prints chip-making masks in hours instead of months",
+      "summary": "Chips and tiny optics are patterned by shining light through a stencil called a mask. Grayscale masks let through in-between amounts of light to carve smooth 3D surfaces, but each one can cost thousands of dollars and take months to make. Sandia National Laboratories researchers instead 3D-print a pattern in resin and bake it until about 99.9% of the material burns off, leaving a carbon mask. The team says the method takes less than a day.",
+      "whyItMatters": "Faster, cheaper masks let engineers test more designs for parts like AR and VR lenses, 3D displays and lab-on-a-chip medical devices.",
       "csp": {
         "idea": "Computer Systems and Networks",
-        "connection": "Network hardware built to send data can also collect new data about the physical world."
+        "connection": "Every processor depends on lithography, the process that prints circuit patterns onto silicon."
       },
       "sources": [
         {
-          "name": "Stanford University via Tech Xplore",
-          "date": "2026-12-09",
-          "url": "https://techxplore.com/news/2026-12-fiber-optic-cables-ground-vibrations.html"
-        }
-      ]
-    },
-    {
-      "id": "supreme-court-video-privacy-law",
-      "type": "news",
-      "category": "Privacy",
-      "headline": "Supreme Court lets a 1988 video privacy law apply online",
-      "summary": "The Video Privacy Protection Act was passed in 1988 to stop video rental stores from sharing what customers watched. A man sued Paramount, saying tracking software in videos on a sports website shared his data with Facebook. The Supreme Court ruled 9-0 that his lawsuit can go forward, rejecting the argument that the law covers only old-style rentals. The court did not decide whether the sharing actually broke the law.",
-      "whyItMatters": "Websites often track which videos you watch to target ads. This ruling means an old law may still limit how that viewing data is shared.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Laws written for older technology must be interpreted when the same kind of data moves online."
-      },
-      "sources": [
-        {
-          "name": "AFP via Tech Xplore",
+          "name": "Tech Xplore / Sandia National Laboratories",
           "date": "2026-12-10",
-          "url": "https://techxplore.com/news/2026-12-court-1980s-video-rental-privacy.html"
+          "url": "https://techxplore.com/news/2026-12-method-grayscale-lithography-masks-months.html"
         }
       ]
     },
     {
-      "id": "pew-ai-views-more-negative",
+      "id": "wildfire-spread-forecast-model",
       "type": "news",
-      "category": "Society",
-      "headline": "Pew survey finds Americans grew more negative about AI",
-      "summary": "Pew Research Center surveyed 5,273 U.S. adults in October and compared answers with its 2024 survey. The share expecting AI to hurt the environment over the next 20 years rose from 25% to 52%, and for K-12 education from 34% to 51%. Adults ages 18 to 29 shifted the most: 74% now expect harm to the environment and 64% expect harm to schools. Most people also said they want more control over how AI is used in their lives.",
-      "whyItMatters": "Young adults, the group closest to your age, changed their views the most. Public opinion can shape the rules schools and governments set for AI.",
+      "category": "Climate Tech",
+      "headline": "USC researcher builds a model to forecast how wildfires spread",
+      "summary": "Hurricanes get forecasts, but no free tool predicts where a wildfire will move next. USC engineer Assad Oberai describes a computer model that takes in satellite snapshots of a fire's edge, corrects its estimate and projects the fire forward, the way weather forecasts work. Satellites pass only about every 11 hours, so the team also simulates fires to create extra training data for future AI models. The model has not yet reached the team's accuracy goal.",
+      "whyItMatters": "Better forecasts could help fire crews decide where to send help and when to evacuate. Oberai's own family evacuated during the 2025 Eaton Fire.",
       "csp": {
         "idea": "Data",
-        "connection": "Comparing the same survey questions across years and age groups reveals trends a single poll cannot."
+        "connection": "Simulations can fill gaps when real measurements are too rare to train or test a model."
       },
       "sources": [
         {
-          "name": "Pew Research Center",
-          "date": "2026-12-09",
-          "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
-        },
-        {
-          "name": "Engadget",
-          "date": "2026-12-09",
-          "url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+          "name": "Phys.org / University of Southern California",
+          "date": "2026-12-10",
+          "url": "https://phys.org/news/2026-12-wildfires.html"
         }
       ]
     },
     {
-      "id": "wrist-haptics-hand-sensations",
+      "id": "sans-ai-anti-scraping-font",
       "type": "news",
-      "category": "Emerging Tech",
-      "headline": "Wrist vibrations make users feel touches in their palm and fingers",
-      "summary": "Haptics is technology that creates a sense of touch, like a phone buzzing. Rice University and Meta researchers tested a wrist device whose vibrations travel through bones and tendons, so 12 participants often felt sensations in their palm or fingers instead of their wrist. The effect worked best between 150 and 300 vibrations per second and varied from person to person. The team built individual computer models to predict where each person would feel it.",
-      "whyItMatters": "Virtual reality and games could someday let you feel objects without wearing a glove. It is early research, and pinpointing fingertip sensations is still unreliable.",
+      "category": "Creator Tools",
+      "headline": "Free font scrambles copied text to block AI training bots",
+      "summary": "RMIT University in Australia released Sans AI, a typeface meant to stop bots from collecting writing to train AI models, a practice called scraping. Each letter is swapped for a random hidden code that only the document's own copy of the font turns back into the right shape. People see normal text, but copied or scraped text comes out as nonsense. RMIT says it is offered as a free Chrome extension and admits it will not stop someone who feeds screenshots to an AI.",
+      "whyItMatters": "Writers, artists and students are asking who gets to use their work to train AI. This shows one technical way creators are trying to say no.",
       "csp": {
-        "idea": "Creative Development",
-        "connection": "Designing for real users means testing with people, since results varied widely from one person to another."
+        "idea": "Data",
+        "connection": "What a computer stores (character codes) can differ from what a person sees (the drawn letter shapes)."
       },
       "sources": [
         {
-          "name": "Rice University via Tech Xplore",
-          "date": "2026-12-09",
-          "url": "https://techxplore.com/news/2026-12-vibrations-wrist-localized-sensations-immersive.html"
+          "name": "Tech Xplore / AFP",
+          "date": "2026-12-11",
+          "url": "https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html"
         }
       ]
     },
     {
-      "id": "emoticon-noses-study",
+      "id": "australia-parents-social-media-age-law",
+      "type": "news",
+      "category": "Social Media",
+      "headline": "Survey: Australia's under-16 social media law shifted parents' norms",
+      "summary": "Australia began limiting social media accounts for children under 16 about a year ago. Government eSafety data show about 42% of 10- to 15-year-olds still held a restricted account six months later, down from 49% before. A study in Pediatrics surveyed 2,008 Australian parents: about 70% said 16 or older is the right age for a first account, and more than half of parents of 10- to 15-year-olds said the law made setting limits feel more normal.",
+      "whyItMatters": "More than 60 countries are considering similar rules. Laws can change what families expect even when many kids still find ways onto apps.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Measuring a tech policy means looking at behavior and attitudes, not just whether accounts disappear."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / The Conversation",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-australia-social-media-restrictions-norms.html"
+        }
+      ]
+    },
+    {
+      "id": "phone-recaps-shape-memories",
       "type": "news",
       "category": "Digital Culture",
-      "headline": "Study finds emoticon noses barely change their meaning",
-      "summary": "Emoticons are faces built from keyboard characters, like :-) or :). University of Nottingham researchers asked 270 people ages 16 to 61 to choose and rate emoticons for happy, unhappy and sarcastic messages. Removing the nose had little effect on meaning, while changing the eyes or mouth, or mirroring the face, mattered most. Native and non-native English speakers mostly agreed, though they differed on winks and tongue-out faces.",
-      "whyItMatters": "Small symbols carry tone in texts, and readers may not interpret them the way you intended. Studies like this help explain how people communicate online.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Researchers turned people's choices and ratings into data to compare how different groups read the same characters."
-      },
+      "headline": "Researchers ask how phone recaps and photo edits shape memories",
+      "summary": "University of Colorado Boulder researchers reviewed studies on how technology changes the way people plan, live through and remember experiences. They note that memories are rebuilt over time, so photos edited with AI, such as removing crowds, could eventually change what someone remembers. Previews on social media can also set expectations a real trip may not meet. Their review is forthcoming in the journal Current Opinion in Psychology.",
+      "whyItMatters": "Year-in-review recaps choose which moments seem important. The researchers say how you use these tools matters more than whether tech is simply good or bad.",
       "sources": [
         {
-          "name": "Frontiers via Phys.org",
+          "name": "Phys.org / University of Colorado Boulder",
           "date": "2026-12-10",
-          "url": "https://phys.org/news/2026-12-nose-science-effective-emoticons.html"
+          "url": "https://phys.org/news/2026-12-recapping-year.html"
         }
       ]
     },
     {
-      "id": "blue-crosswalk-lighting-eye-tracking",
+      "id": "stretchy-film-wearable-electronics",
       "type": "news",
-      "category": "Transportation",
-      "headline": "Eye-tracking tests show blue crosswalk lights help drivers see walkers",
-      "summary": "Most Wisconsin pedestrian deaths happen in low light. University of Wisconsin-Milwaukee researchers tested light-blue lights aimed at people in crosswalks, using a child-sized mannequin on a remote-control skateboard. Cameras tracked drivers' eyes, and machine learning helped detect when each driver spotted the pedestrian. Drivers spotted pedestrians about 12 meters (40 feet) farther away than with no added light. A prototype now lights a crosswalk near Milwaukee.",
-      "whyItMatters": "Seeing someone a second sooner can be the difference in a crash. The study also shows how eye-tracking data can test a safety idea before it is built.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Researchers combined eye-tracking, GPS, speed and braking data to measure exactly when drivers noticed a pedestrian."
-      },
-      "sources": [
-        {
-          "name": "University of Wisconsin-Milwaukee via Tech Xplore",
-          "date": "2026-12-09",
-          "url": "https://techxplore.com/news/2026-12-civil-lab-reveals-bright-idea.html"
-        }
-      ]
-    },
-    {
-      "id": "robotic-boat-seafloor-earthquakes",
-      "type": "news",
-      "category": "Science",
-      "headline": "Small robot boat measures seafloor movement to study earthquakes",
-      "summary": "The seafloor slowly shifts as tectonic plates push together and build strain. University of Tokyo researchers built a self-driving boat under 3 meters long that locates itself by satellite and times sound signals to instruments on the seafloor. In a test off Japan, it held course, caught every signal and sent data to shore in real time. Its results matched surveys from large research ships, which are costly and visit each site only about four times a year.",
-      "whyItMatters": "Cheaper, more frequent measurements could help scientists understand where strain is building before major earthquakes. It is still a tested prototype, not a warning system.",
+      "category": "Wearables",
+      "headline": "Ultrathin stretchy film connects electronics worn on skin",
+      "summary": "RIKEN researchers in Japan made a film about 300 nanometers thick, so roughly 250 layers would equal one sheet of paper. Metal nanowires inside a rubbery material carry electricity through the film while lines just 200 micrometers apart stay separated. It kept working when stretched more than 500% and after 1,000 stretches, and it lets water vapor escape. It bonds at room temperature without heat or pressure, and kept connections working on a moving wrist.",
+      "whyItMatters": "Health sensors and soft robots need wiring that bends with the body. Breathable connections could make long-term medical monitoring more comfortable.",
       "csp": {
         "idea": "Computer Systems and Networks",
-        "connection": "The boat combines satellite positioning, sound timing and real-time data links to compute positions on the seafloor."
+        "connection": "Wearable devices are only as reliable as the physical connections between their parts."
       },
       "sources": [
         {
-          "name": "University of Tokyo via Phys.org",
+          "name": "Tech Xplore / RIKEN",
           "date": "2026-12-10",
-          "url": "https://phys.org/news/2026-12-kuroshio-small-robotic-boat-tracks.html"
+          "url": "https://techxplore.com/news/2026-12-ultrathin-enables-stretchable-breathable-wearable.html"
+        }
+      ]
+    },
+    {
+      "id": "soccer-tracking-data-gender-study",
+      "type": "news",
+      "category": "Sports Tech",
+      "headline": "Fans shown tracking dots could barely tell women's from men's soccer",
+      "summary": "German Sport University Cologne researchers showed 223 people short clips made from player-tracking data: colored dots for players and the ball on a diagram of the field. Viewers guessed whether each clip was women's or men's soccer and were right 55.1% of the time, just above the 50% expected from random guessing. Soccer experts did about as poorly, and features people expected to differ, like speed and passing, did not help. The study appeared in PLOS ONE.",
+      "whyItMatters": "Turning games into position data removes visual clues and tests assumptions directly. The authors say tactical differences may be smaller than many fans believe.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Abstracting video into coordinates keeps the movement information and removes details that could bias viewers."
+      },
+      "sources": [
+        {
+          "name": "Phys.org / German Sport University Cologne",
+          "date": "2026-12-10",
+          "url": "https://phys.org/news/2026-12-women-men-soccer-spectators-struggle.html"
+        }
+      ]
+    },
+    {
+      "id": "gchq-christmas-codebreaking-puzzles",
+      "type": "news",
+      "category": "Codebreaking",
+      "headline": "UK spy agency releases its yearly codebreaking puzzles for students",
+      "summary": "GCHQ, Britain's cyber-intelligence agency, released its annual Christmas Challenge on December 10: a holiday card with seven puzzles plus a hidden message, a cipher and Morse code. More than 1,800 British teachers signed up their students. GCHQ says the puzzles test math, codebreaking and lateral thinking, and it encourages solving them in teams. It has published them yearly since 2015, echoing the puzzle experts who cracked codes at Bletchley Park in World War II.",
+      "whyItMatters": "Codebreaking mixes math, logic and teamwork, the same skills used in cybersecurity. The puzzles are posted publicly on GCHQ's website for anyone to try.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Ciphers are algorithms, and breaking one means finding patterns that reveal how it works."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / Associated Press",
+          "date": "2026-12-10",
+          "url": "https://techxplore.com/news/2026-12-spy-agency-gchq-brain-festive.html"
         }
       ]
     }
