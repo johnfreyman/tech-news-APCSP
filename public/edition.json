@@ -119,7 +119,7 @@
       "type": "news",
       "category": "Wearables",
       "headline": "Ultrathin stretchy film connects electronics worn on skin",
-      "summary": "RIKEN researchers in Japan made a film about 300 nanometers thick, so roughly 250 layers would equal one sheet of paper. Metal nanowires inside a rubbery material carry electricity through the film while lines just 200 micrometers apart stay separated. It stretched past five times its length, kept working after 1,000 stretches and lets sweat vapor escape. It bonds at room temperature without heat or pressure, and kept connections working on a moving wrist.",
+      "summary": "RIKEN researchers in Japan made a film about 300 nanometers thick, so roughly 250 layers would equal one sheet of paper. Metal nanowires inside a rubbery material carry electricity through the film while lines just 200 micrometers apart stay separated. It kept working when stretched more than 500% and after 1,000 stretches, and it lets water vapor escape. It bonds at room temperature without heat or pressure, and kept connections working on a moving wrist.",
       "whyItMatters": "Health sensors and soft robots need wiring that bends with the body. Breathable connections could make long-term medical monitoring more comfortable.",
       "csp": {
         "idea": "Computer Systems and Networks",
