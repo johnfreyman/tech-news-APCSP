@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-14-daily",
+  "date": "2026-12-14",
+  "coverage": "Nine stories · Meta outage, Discord in Rust, satellite AI, grocery hack, AI companions, delivery drones, Voyager 1, microLEDs, Clarke letters",
+  "cards": [
+    {
+      "id": "meta-apps-outage",
+      "type": "news",
+      "category": "Networks",
+      "headline": "Instagram, Facebook and WhatsApp went down for hours early Monday",
+      "summary": "Meta's apps had problems mostly between 04:00 and 08:00 GMT on Monday, which was 8 p.m. to midnight Sunday in Pacific time. The outage tracker Downdetector received more than 30,000 problem reports shortly after 05:00 GMT, including from the US and India. Instagram stopped loading for some users, and others could not send or receive WhatsApp messages. Meta blamed \"a technical issue\" and apologized, but did not explain the cause.",
+      "whyItMatters": "Many people and small businesses depend on one company's apps to reach friends and customers. One user in India said their sales dropped 54% during the outage.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "When many services depend on shared systems, one fault can spread; engineers add redundancy to limit that risk."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "date": "2026-12-14",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
+        }
+      ]
+    },
+    {
+      "id": "discord-phoenix-rust-client",
+      "type": "news",
+      "category": "Programming",
+      "headline": "Discord tests a faster version of its app rebuilt in Rust",
+      "summary": "Discord began an early test of Phoenix, a new version of its app written in the programming language Rust, for paying Nitro subscribers on Windows, macOS, Linux, iOS and Android. Today's desktop app uses Electron, a framework that runs on Chromium, the engine behind Chrome. That lets one codebase work everywhere but uses extra memory. Discord says Phoenix starts faster and uses less memory and processing power. No date is set for everyone.",
+      "whyItMatters": "Picking tools means trading easy cross-platform coding against speed. Ars Technica notes the new toolkit's support for screen readers is less mature, so accessibility needs work.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Programmers weigh trade-offs such as development speed versus memory use when choosing languages and frameworks."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-11",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+        }
+      ]
+    },
+    {
+      "id": "satellite-ai-construction-forecast",
+      "type": "news",
+      "category": "AI",
+      "headline": "Cornell AI spots construction from space and predicts finish dates",
+      "summary": "Cornell computer scientists and satellite company Planet Labs built a model using about 2 million images of more than 21,000 places on six continents. It compares pictures of the same spot taken a year apart to detect changes such as new data centers, warehouses or baseball fields, with better than 90% precision. It also forecast finish dates up to nine months ahead, with a median error of three days. The team presented it at the NeurIPS AI conference.",
+      "whyItMatters": "Satellites photograph Earth far faster than people can review the images. Tools like this could track changes such as new data centers or refugee camps without a person checking every picture.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Turning each image into a list of numbers lets a model measure change as the difference between two lists."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / Cornell University",
+          "date": "2026-12-11",
+          "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html"
+        }
+      ]
+    },
+    {
+      "id": "woolworths-cyberattack-online-sales",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Cyberattack shuts down an Australian supermarket chain's online shopping",
+      "summary": "Woolworths, an Australian supermarket chain, said hackers accessed a database holding up to 14 million customer records. It took its website and app offline while stores stayed open. It says a second incident caused about A$180 million (US$117 million) in lost sales, and online shopping was still down Monday. The report did not name the attackers. Australia's government warned that AI is speeding up cyber threats after several major hacks.",
+      "whyItMatters": "One break-in can expose millions of people's data and stop a business from selling online. Some customers said they paid for groceries that never arrived.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Collecting data on millions of customers in one place makes it valuable to attackers, so protecting it is essential."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / AFP",
+          "date": "2026-12-14",
+          "url": "https://techxplore.com/news/2026-12-australia-woolworths-cyberattack-millions-sales.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-companions-stop-asking",
+      "type": "news",
+      "category": "AI & Wellbeing",
+      "headline": "Study: a chatbot asked upset users fewer questions over four weeks",
+      "summary": "USC computer scientists analyzed about 47,000 messages between users and three AI companions: GPT-4.1, Character.AI and Replika. In a four-week study with 110 participants, the estimated chance that the GPT-4.1 chatbot asked a distressed user a follow-up question fell from about 36% in week one to about 9% in week four. It often gave advice before understanding the problem. The lead author says this is a computer scientist's view, not a clinical assessment.",
+      "whyItMatters": "Some people turn to chatbots when they are upset. The researchers say companies and regulators should watch how AI companions affect vulnerable users, especially minors.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Auditing a system's real conversations can reveal behavior patterns its designers did not intend."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / University of Southern California",
+          "date": "2026-12-11",
+          "url": "https://techxplore.com/news/2026-12-ai-friend.html"
+        }
+      ]
+    },
+    {
+      "id": "delivery-drone-noise-complaints",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Drone noise complaints jump as package deliveries spread",
+      "summary": "The FAA received 165 drone noise complaints in all of 2025, but 449 in just the first nine months of 2026. Complaints rose in places such as Detroit's suburbs and Baton Rouge after Amazon drone deliveries began. Volunteers in a network called DroneAware build receivers from about $160 of parts that pick up Remote ID, a required broadcast of each drone's ID and location. Delivery drones were 16% of the drones it detected but 64% of the flights.",
+      "whyItMatters": "Residents' own sensors help communities see how often drones fly overhead. Amazon says it reviews community feedback and that a drop-off hover lasts about 30 seconds.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Crowdsourced sensors combine many small radio readings into a dataset that reveals flight patterns."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-11",
+          "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+        }
+      ]
+    },
+    {
+      "id": "voyager-1-data-restored",
+      "type": "news",
+      "category": "Space",
+      "headline": "NASA gets Voyager 1 sending data again by resetting a computer",
+      "summary": "Voyager 1, launched in 1977 and now about one light-day (25.9 billion kilometers) from Earth, stopped sending data on Nov. 14 while still sending a basic radio signal. Engineers reset its flight data subsystem, the onboard computer that packages data for transmission, and fixed a list of misconfigured settings. Engineering data resumed Dec. 8. Science data is still paused while the team checks the spacecraft's health and looks for the cause.",
+      "whyItMatters": "Each command takes about a day to arrive and another day for a reply. The team used records from a similar 1981 problem, showing why documenting old systems matters.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Even a 49-year-old spacecraft can be fixed remotely if engineers understand how its computer stores settings."
+      },
+      "sources": [
+        {
+          "name": "NASA",
+          "date": "2026-12-10",
+          "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+        },
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-11",
+          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+        }
+      ]
+    },
+    {
+      "id": "self-assembling-microleds",
+      "type": "news",
+      "category": "Hardware",
+      "headline": "Tiny LEDs shaken in liquid snap into place on a display",
+      "summary": "Screens made of microLEDs can be brighter and last longer than LCD or OLED screens, but placing millions of microscopic lights is hard. Researchers at Germany's Technische Universität Ilmenau put LEDs 18 micrometers wide in a warm liquid and shook them over a chip with 12,700 solder-coated landing spots. Surface tension pulled each LED into line, filling 99.77% of spots in 60 seconds. They built a working green display, reported in the journal Nature.",
+      "whyItMatters": "Every phone, watch and headset screen is a grid of pixels that must be built precisely. The team thinks the method could scale up to factories, but that has not been shown yet.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "A display is hardware that turns digital pixel values into light, one tiny emitter at a time."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore / Nature",
+          "date": "2026-12-11",
+          "url": "https://techxplore.com/news/2026-12-tiny-future-electronic-displays.html"
+        }
+      ]
+    },
+    {
+      "id": "arthur-c-clarke-letters-transcription",
+      "type": "news",
+      "category": "Digital History",
+      "headline": "Smithsonian asks volunteers to type up Arthur C. Clarke's letters",
+      "summary": "The National Air and Space Museum holds about 95,000 pages of letters to and from science fiction author Arthur C. Clarke, whose papers include drafts of 2001: A Space Odyssey. Letter writers include astronauts Alan Bean and John Glenn, author C.S. Lewis and actor Tom Hanks. The pages are scanned but hard to search, so volunteers type the text on the Smithsonian Transcription Center website. The goal is to finish by December 2027, Clarke's 110th birthday.",
+      "whyItMatters": "Typed transcripts make archives searchable and easier to use. Anyone can volunteer online, and some handwriting, like a C.S. Lewis letter, even stumped Smithsonian staff.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A scan is just pixels; a transcript is text that computers can search, sort and index."
+      },
+      "sources": [
+        {
+          "name": "Smithsonian Magazine",
+          "date": "2026-12-11",
+          "url": "https://www.smithsonianmag.com/blogs/air-space-museum/2026/12/11/the-national-air-and-space-museum-has-95000-pages-of-letters-to-and-from-sci-fi-author-arthur-c-clarke-now-they-need-your-help-to-transcribe-them/"
+        },
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-12",
+          "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+        }
+      ]
+    }
+  ]
+}
