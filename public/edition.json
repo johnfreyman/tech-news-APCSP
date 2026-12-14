@@ -105,7 +105,7 @@
       "category": "Transportation",
       "headline": "Drone noise complaints jump as package deliveries spread",
       "summary": "The FAA received 165 drone noise complaints in all of 2025, but 449 in just the first nine months of 2026. Complaints rose in places such as Detroit's suburbs and Baton Rouge after Amazon drone deliveries began. Volunteers in a network called DroneAware build receivers from about $160 of parts that pick up Remote ID, a required broadcast of each drone's ID and location. Delivery drones were 16% of the drones it detected but 64% of the flights.",
-      "whyItMatters": "Residents' own sensors help communities see how often drones fly overhead. Amazon says it adjusts some routes after complaints and that a drop-off hover lasts about 30 seconds.",
+      "whyItMatters": "Residents' own sensors help communities see how often drones fly overhead. Amazon says it reviews community feedback and that a drop-off hover lasts about 30 seconds.",
       "csp": {
         "idea": "Data",
         "connection": "Crowdsourced sensors combine many small radio readings into a dataset that reveals flight patterns."
