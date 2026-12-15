@@ -28,7 +28,7 @@
       "type": "news",
       "category": "AI",
       "headline": "AI agents passing messages along changed their meaning, study finds",
-      "summary": "Researchers from the University of South Carolina and Michigan ran a game of \"telephone\" for AI: chatbot agents passed messages to one another in six different team setups. They ran 420 message chains and scored 2,581 outputs. How the agents were arranged mattered more than how advanced the AI model was. In some chains, an estimate turned into a stated fact even though the agents were told to keep the meaning. The study appeared in Scientific Reports.",
+      "summary": "A University of South Carolina professor and a Michigan researcher ran a game of \"telephone\" for AI: chatbot agents passed messages to one another in six different team setups. They ran 420 message chains and scored 2,581 outputs. How the agents were arranged mattered more than how advanced the AI model was. In some chains, an estimate turned into a stated fact even though the agents were told to keep the meaning. The study appeared in Scientific Reports.",
       "whyItMatters": "More apps now hand tasks from one AI agent to another. Small changes can pile up along the way, so it is worth checking a final answer against the original source.",
       "csp": {
         "idea": "Computer Systems and Networks",
