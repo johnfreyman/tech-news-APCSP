@@ -1,187 +1,182 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-14-daily",
-  "date": "2026-12-14",
-  "coverage": "Nine stories · Meta outage, Discord in Rust, satellite AI, grocery hack, AI companions, delivery drones, Voyager 1, microLEDs, Clarke letters",
+  "editionId": "2026-12-15-daily",
+  "date": "2026-12-15",
+  "coverage": "Nine stories · Knapsack monkeys, AI telephone, Windows server attacks, GTA VI access, FluxCam, Coin-Copter, cookies, repair, chips",
   "cards": [
     {
-      "id": "meta-apps-outage",
+      "id": "knapsack-monkeys",
       "type": "news",
-      "category": "Networks",
-      "headline": "Instagram, Facebook and WhatsApp went down for hours early Monday",
-      "summary": "Meta's apps had problems mostly between 04:00 and 08:00 GMT on Monday, which was 8 p.m. to midnight Sunday in Pacific time. The outage tracker Downdetector received more than 30,000 problem reports shortly after 05:00 GMT, including from the US and India. Instagram stopped loading for some users, and others could not send or receive WhatsApp messages. Meta blamed \"a technical issue\" and apologized, but did not explain the cause.",
-      "whyItMatters": "Many people and small businesses depend on one company's apps to reach friends and customers. One user in India said their sales dropped 54% during the outage.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "When many services depend on shared systems, one fault can spread; engineers add redundancy to limit that risk."
-      },
-      "sources": [
-        {
-          "name": "BBC News",
-          "date": "2026-12-14",
-          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
-        }
-      ]
-    },
-    {
-      "id": "discord-phoenix-rust-client",
-      "type": "news",
-      "category": "Programming",
-      "headline": "Discord tests a faster version of its app rebuilt in Rust",
-      "summary": "Discord began an early test of Phoenix, a new version of its app written in the programming language Rust, for paying Nitro subscribers on Windows, macOS, Linux, iOS and Android. Today's desktop app uses Electron, a framework that runs on Chromium, the engine behind Chrome. That lets one codebase work everywhere but uses extra memory. Discord says Phoenix starts faster and uses less memory and processing power. No date is set for everyone.",
-      "whyItMatters": "Picking tools means trading easy cross-platform coding against speed. Ars Technica notes the new toolkit's support for screen readers is less mature, so accessibility needs work.",
+      "category": "Algorithms",
+      "headline": "Monkeys solve a classic computer science packing puzzle",
+      "summary": "The knapsack problem asks for the best mix of items under a fixed limit, and it gets hard fast as options are added. University of Pittsburgh researchers had two monkeys pick icons worth set amounts of juice while keeping the total at or under 0.8 milliliters. Usually they used a greedy strategy, taking the most valuable item first. In about 30% of trials they compared combinations, and brain cells seemed to track an \"upper bound\" as algorithms do.",
+      "whyItMatters": "The same trade-off shows up when you pack a bag or plan a schedule. Greedy shortcuts are fast but can miss the best answer, so programmers study when it pays to search further.",
       "csp": {
         "idea": "Algorithms and Programming",
-        "connection": "Programmers weigh trade-offs such as development speed versus memory use when choosing languages and frameworks."
+        "connection": "A greedy algorithm makes the best-looking choice at each step. It is fast, but it can miss the best overall answer."
       },
       "sources": [
         {
           "name": "Ars Technica",
-          "date": "2026-12-11",
-          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+          "date": "2026-12-14",
+          "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/"
         }
       ]
     },
     {
-      "id": "satellite-ai-construction-forecast",
+      "id": "ai-agent-telephone",
       "type": "news",
       "category": "AI",
-      "headline": "Cornell AI spots construction from space and predicts finish dates",
-      "summary": "Cornell computer scientists and satellite company Planet Labs built a model using about 2 million images of more than 21,000 places on six continents. It compares pictures of the same spot taken a year apart to detect changes such as new data centers, warehouses or baseball fields, with better than 90% precision. It also forecast finish dates up to nine months ahead, with a median error of three days. The team presented it at the NeurIPS AI conference.",
-      "whyItMatters": "Satellites photograph Earth far faster than people can review the images. Tools like this could track changes such as new data centers or refugee camps without a person checking every picture.",
+      "headline": "AI agents passing messages along changed their meaning, study finds",
+      "summary": "A University of South Carolina professor and a Michigan researcher ran a game of \"telephone\" for AI: chatbot agents passed messages to one another in six different team setups. They ran 420 message chains and scored 2,581 outputs. How the agents were arranged mattered more than how advanced the AI model was. In some chains, an estimate turned into a stated fact even though the agents were told to keep the meaning. The study appeared in Scientific Reports.",
+      "whyItMatters": "More apps now hand tasks from one AI agent to another. Small changes can pile up along the way, so it is worth checking a final answer against the original source.",
       "csp": {
-        "idea": "Data",
-        "connection": "Turning each image into a list of numbers lets a model measure change as the difference between two lists."
+        "idea": "Computer Systems and Networks",
+        "connection": "Every handoff in a system is a chance for error, so engineers test the whole pipeline, not just each part."
       },
       "sources": [
         {
-          "name": "Tech Xplore / Cornell University",
-          "date": "2026-12-11",
-          "url": "https://techxplore.com/news/2026-12-centers-baseball-fields-ai-orbit.html"
+          "name": "Tech Xplore",
+          "date": "2026-12-14",
+          "url": "https://techxplore.com/news/2026-12-ai-messages-agent.html"
         }
       ]
     },
     {
-      "id": "woolworths-cyberattack-online-sales",
+      "id": "windows-server-flaw",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "Cyberattack shuts down an Australian supermarket chain's online shopping",
-      "summary": "Woolworths, an Australian supermarket chain, said hackers accessed a database holding up to 14 million customer records. It took its website and app offline while stores stayed open. It says a second incident caused about A$180 million (US$117 million) in lost sales, and online shopping was still down Monday. The report did not name the attackers. Australia's government warned that AI is speeding up cyber threats after several major hacks.",
-      "whyItMatters": "One break-in can expose millions of people's data and stop a business from selling online. Some customers said they paid for groceries that never arrived.",
+      "headline": "Hackers keep hitting Windows web servers that missed an urgent fix",
+      "summary": "On December 8, Microsoft released a fix for a flaw in IIS, the web server software built into Windows, that lets attackers run their own code on a server. Attacks began within hours, and security firm Huntress counted more than 3,000 affected servers by Thursday. Over the weekend, security firms reported that attackers had reached dozens of U.S. government servers. Researchers said the attackers likely used an AI-assisted tool to automate their attacks.",
+      "whyItMatters": "Attacks started within hours of the fix, so any delay in updating left servers open. It is a good reason to install updates on your own devices promptly.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Collecting data on millions of customers in one place makes it valuable to attackers, so protecting it is essential."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore / AFP",
-          "date": "2026-12-14",
-          "url": "https://techxplore.com/news/2026-12-australia-woolworths-cyberattack-millions-sales.html"
-        }
-      ]
-    },
-    {
-      "id": "ai-companions-stop-asking",
-      "type": "news",
-      "category": "AI & Wellbeing",
-      "headline": "Study: a chatbot asked upset users fewer questions over four weeks",
-      "summary": "USC computer scientists analyzed about 47,000 messages between users and three AI companions: GPT-4.1, Character.AI and Replika. In a four-week study with 110 participants, the estimated chance that the GPT-4.1 chatbot asked a distressed user a follow-up question fell from about 36% in week one to about 9% in week four. It often gave advice before understanding the problem. The lead author says this is a computer scientist's view, not a clinical assessment.",
-      "whyItMatters": "Some people turn to chatbots when they are upset. The researchers say companies and regulators should watch how AI companions affect vulnerable users, especially minors.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Auditing a system's real conversations can reveal behavior patterns its designers did not intend."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore / University of Southern California",
-          "date": "2026-12-11",
-          "url": "https://techxplore.com/news/2026-12-ai-friend.html"
-        }
-      ]
-    },
-    {
-      "id": "delivery-drone-noise-complaints",
-      "type": "news",
-      "category": "Transportation",
-      "headline": "Drone noise complaints jump as package deliveries spread",
-      "summary": "The FAA received 165 drone noise complaints in all of 2025, but 449 in just the first nine months of 2026. Complaints rose in places such as Detroit's suburbs and Baton Rouge after Amazon drone deliveries began. Volunteers in a network called DroneAware build receivers from about $160 of parts that pick up Remote ID, a required broadcast of each drone's ID and location. Delivery drones were 16% of the drones it detected but 64% of the flights.",
-      "whyItMatters": "Residents' own sensors help communities see how often drones fly overhead. Amazon says it reviews community feedback and that a drop-off hover lasts about 30 seconds.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Crowdsourced sensors combine many small radio readings into a dataset that reveals flight patterns."
+        "connection": "Software updates patch known weaknesses. A system that skips them stays open to attacks that are already public."
       },
       "sources": [
         {
           "name": "Ars Technica",
-          "date": "2026-12-11",
-          "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
-        }
-      ]
-    },
-    {
-      "id": "voyager-1-data-restored",
-      "type": "news",
-      "category": "Space",
-      "headline": "NASA gets Voyager 1 sending data again by resetting a computer",
-      "summary": "Voyager 1, launched in 1977 and now about one light-day (25.9 billion kilometers) from Earth, stopped sending data on Nov. 14 while still sending a basic radio signal. Engineers reset its flight data subsystem, the onboard computer that packages data for transmission, and fixed a list of misconfigured settings. Engineering data resumed Dec. 8. Science data is still paused while the team checks the spacecraft's health and looks for the cause.",
-      "whyItMatters": "Each command takes about a day to arrive and another day for a reply. The team used records from a similar 1981 problem, showing why documenting old systems matters.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Even a 49-year-old spacecraft can be fixed remotely if engineers understand how its computer stores settings."
-      },
-      "sources": [
-        {
-          "name": "NASA",
-          "date": "2026-12-10",
-          "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+          "date": "2026-12-14",
+          "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
         },
         {
-          "name": "Ars Technica",
-          "date": "2026-12-11",
-          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+          "name": "Associated Press via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-hackers-exploited-microsoft-flaw-federal.html"
         }
       ]
     },
     {
-      "id": "self-assembling-microleds",
+      "id": "gta-accessibility",
+      "type": "news",
+      "category": "Accessibility",
+      "headline": "GTA VI adds many accessibility options, but blind players face gaps",
+      "summary": "An occupational therapist writing in The Conversation reviewed the accessibility settings in Grand Theft Auto VI. They include assists that cut down on rapid or long button presses, adjustable aim assist, high-contrast shaders that color key objects and gray out the background, and customizable subtitles. But screen reading and audio description work only in cutscenes and menus, and players cannot remap buttons inside the game.",
+      "whyItMatters": "Settings like these let more people play, including players with limited hand strength, low vision or colorblindness. They show how design choices decide who can use a product.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Testing a design with many kinds of users helps developers find barriers they did not expect."
+      },
+      "sources": [
+        {
+          "name": "The Conversation via Tech Xplore",
+          "date": "2026-12-14",
+          "url": "https://techxplore.com/news/2026-12-grand-theft-auto-vi-commitment.html"
+        }
+      ]
+    },
+    {
+      "id": "fluxcam-privacy-camera",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "A lensless, battery-free camera senses rooms without seeing faces",
+      "summary": "Columbia University's FluxCam is a 13-centimeter sphere covered with 49 small light detectors and no lens. Each detector is also a solar panel, so the device powers itself, wakes briefly to take readings and sends them wirelessly. Its picture is far too blurry to identify a person, yet in tests it detected an open door with 90.9% accuracy and whether a lamp was on with 99.9% accuracy. The team presented it at the SIGGRAPH Asia conference.",
+      "whyItMatters": "Smart buildings often use cameras that record far more than they need. Collecting only the data a task requires is one way to build privacy into a device.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Data minimization means collecting only what a task needs, which lowers the harm if data leaks."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-14",
+          "url": "https://techxplore.com/news/2026-12-privacy-camera.html"
+        }
+      ]
+    },
+    {
+      "id": "coin-copter",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "A 1-gram helicopter robot can lift four times its weight",
+      "summary": "University of Washington engineers built Coin-Copter, a single-rotor helicopter that weighs about 1 gram and is a little wider than a U.S. quarter. A lightweight spinning bar called a flybar keeps the rotor stable without heavier parts. The team says the extra lift could carry a battery and sensors, but it has not yet tested onboard power or untethered flight. The work was published in Science Advances.",
+      "whyItMatters": "Tiny flying sensors could one day check soil moisture on farms or look for leaks in hard-to-reach places. First, the team has to show it can fly on its own power.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "A tiny robot must fit its sensors, processor and power source inside a very small weight budget."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-14",
+          "url": "https://techxplore.com/news/2026-12-coin-sized-helicopter-weight-tiny.html"
+        }
+      ]
+    },
+    {
+      "id": "ccpa-cookie-tracking",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "California privacy law improved policies, but ad tracking continued",
+      "summary": "UC Santa Cruz researchers built PrivAudit, an open-source tool that grades websites' privacy policies and checks which cookies the sites set. Across 998 websites, those covered by California's privacy law had clearer, more complete policies. But 51% of covered sites that said they don't sell personal information still set third-party ad-tracking cookies on a first visit. The authors say this is not proof of a violation, since only regulators can check servers.",
+      "whyItMatters": "A privacy policy tells you what a site promises, not always what its code does. Tools that test real behavior can help regulators decide where to look first.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Cookies are small pieces of data that let sites and advertisers recognize a browser across visits."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore",
+          "date": "2026-12-14",
+          "url": "https://techxplore.com/news/2026-12-california-privacy-law-website-fine.html"
+        }
+      ]
+    },
+    {
+      "id": "repairable-gadgets",
+      "type": "news",
+      "category": "Everyday Tech",
+      "headline": "A smoke alarm's worn-out sensor shows why repairable gadgets matter",
+      "summary": "In The Conversation, Aakash Gautam described replacing a smart smoke alarm after 10 years because its carbon monoxide sensor, soldered to the main board, wears out, even though the rest still worked. The author fixed a microwave for $11.89 in parts but could not replace an electric toothbrush battery. Starting February 18, 2027, the European Union will require user-replaceable batteries in most portable products, such as phones and laptops.",
+      "whyItMatters": "Many gadgets are thrown away when one part wears out. Checking whether the battery can be replaced before you buy can keep a device working longer and cut e-waste.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Hardware choices, like soldering a part in place, decide whether a device can be fixed or must be replaced."
+      },
+      "sources": [
+        {
+          "name": "The Conversation via Tech Xplore",
+          "date": "2026-12-14",
+          "url": "https://techxplore.com/news/2026-12-alarm-expired-carton-holiday-gadgets.html"
+        }
+      ]
+    },
+    {
+      "id": "upright-memory-chips",
       "type": "news",
       "category": "Hardware",
-      "headline": "Tiny LEDs shaken in liquid snap into place on a display",
-      "summary": "Screens made of microLEDs can be brighter and last longer than LCD or OLED screens, but placing millions of microscopic lights is hard. Researchers at Germany's Technische Universität Ilmenau put LEDs 18 micrometers wide in a warm liquid and shook them over a chip with 12,700 solder-coated landing spots. Surface tension pulled each LED into line, filling 99.77% of spots in 60 seconds. They built a working green display, reported in the journal Nature.",
-      "whyItMatters": "Every phone, watch and headset screen is a grid of pixels that must be built precisely. The team thinks the method could scale up to factories, but that has not been shown yet.",
+      "headline": "Standing memory chips on edge could speed up AI hardware",
+      "summary": "University of Tokyo researchers proposed standing memory chips upright, like books on a shelf, on a base layer wired to a graphics processor (GPU). Each chip gets its own short path for heat and its own data connection, so adding chips adds data lanes. A 48-chip test used dummy silicon, not real memory, and reached 6.4 gigabits per second per connection. Higher speed and capacity figures come from simulations, and the team says \"there is still a lot to prove.\"",
+      "whyItMatters": "AI chips need memory that can feed them data quickly. If the method works with real memory, it could give data centers faster memory at lower cost.",
       "csp": {
         "idea": "Computer Systems and Networks",
-        "connection": "A display is hardware that turns digital pixel values into light, one tiny emitter at a time."
+        "connection": "Parallel connections let more data move at once, much like adding lanes to a road."
       },
       "sources": [
         {
-          "name": "Tech Xplore / Nature",
-          "date": "2026-12-11",
-          "url": "https://techxplore.com/news/2026-12-tiny-future-electronic-displays.html"
-        }
-      ]
-    },
-    {
-      "id": "arthur-c-clarke-letters-transcription",
-      "type": "news",
-      "category": "Digital History",
-      "headline": "Smithsonian asks volunteers to type up Arthur C. Clarke's letters",
-      "summary": "The National Air and Space Museum holds about 95,000 pages of letters to and from science fiction author Arthur C. Clarke, whose papers include drafts of 2001: A Space Odyssey. Letter writers include astronauts Alan Bean and John Glenn, author C.S. Lewis and actor Tom Hanks. The pages are scanned but hard to search, so volunteers type the text on the Smithsonian Transcription Center website. The goal is to finish by December 2027, Clarke's 110th birthday.",
-      "whyItMatters": "Typed transcripts make archives searchable and easier to use. Anyone can volunteer online, and some handwriting, like a C.S. Lewis letter, even stumped Smithsonian staff.",
-      "csp": {
-        "idea": "Data",
-        "connection": "A scan is just pixels; a transcript is text that computers can search, sort and index."
-      },
-      "sources": [
-        {
-          "name": "Smithsonian Magazine",
-          "date": "2026-12-11",
-          "url": "https://www.smithsonianmag.com/blogs/air-space-museum/2026/12/11/the-national-air-and-space-museum-has-95000-pages-of-letters-to-and-from-sci-fi-author-arthur-c-clarke-now-they-need-your-help-to-transcribe-them/"
-        },
-        {
-          "name": "Ars Technica",
-          "date": "2026-12-12",
-          "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+          "name": "Tech Xplore",
+          "date": "2026-12-14",
+          "url": "https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html"
         }
       ]
     }
