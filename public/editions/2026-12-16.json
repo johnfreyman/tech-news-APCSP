@@ -96,7 +96,7 @@
       "category": "Accessibility",
       "headline": "Indoor navigation app guides blind users through buildings",
       "summary": "GPS works poorly inside buildings, which makes finding a room hard for people who are blind or have low vision. Lehigh University's MABLE app uses AI to build indoor maps and gives spoken turn-by-turn directions. An exploration mode describes nearby places as a user walks. Members of a local support group for blind and visually impaired people have tested it, and a 50-person focus group will add feedback. The app is on Apple's App Store and still in early testing.",
-      "whyItMatters": "Building the app with its future users shows how testing with real people improves a design. One tester said it helped him find a doorway he needed.",
+      "whyItMatters": "Building the app with its future users shows how testing with real people improves a design. One tester said it guided them to a doorway they needed.",
       "csp": {
         "idea": "Creative Development",
         "connection": "Gathering feedback from users with different needs helps developers find problems and improve a program in each version."
@@ -152,7 +152,7 @@
       "type": "news",
       "category": "Climate Tech",
       "headline": "Liquid metal and light pull gold from old computer chips",
-      "summary": "Old electronics contain thin coatings of gold, silver, platinum and palladium. University of Sydney engineers dissolved those coatings into liquid gallium, a low-toxicity metal that melts just above room temperature, from scrap such as CPUs, connectors and solar panels. A light-driven reaction in water then separated the metals, with purities of 95% to 99.8%. The gallium is reused. These were lab tests, and the team has formed a company to test larger scales.",
+      "summary": "Old electronics contain thin coatings of gold, silver, platinum and palladium. University of Sydney engineers used liquid gallium, a low-toxicity metal that melts just above room temperature, to capture those metals from scrap such as CPUs, connectors and solar panels. A light-driven reaction in water then separated the metals, with purities of 95% to 99.8%. The gallium is reused. These were lab tests, and the team has formed a company to test larger scales.",
       "whyItMatters": "Less than a quarter of the world's e-waste is formally collected and recycled. Safer recovery methods could make old phones and laptops worth recycling.",
       "csp": {
         "idea": "Impact of Computing",
