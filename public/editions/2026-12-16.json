@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-16-daily",
+  "date": "2026-12-16",
+  "coverage": "Nine stories · Laser hearing, grocery cyberattack, WhatsApp AI agents, terahertz links, indoor navigation, soft sensor, animation, e-waste, VR sound",
+  "cards": [
+    {
+      "id": "camera-hears-sound",
+      "type": "news",
+      "category": "Data",
+      "headline": "A laser camera recovers music from tiny vibrations in objects",
+      "summary": "Sound makes nearby objects vibrate very slightly. Weizmann Institute of Science researchers shined laser light on about 100 points on objects such as a drum, a laptop and an exercise ball, then filmed how the pattern shifted. An algorithm modeled how each object vibrates and used that to rebuild short pieces of music played quietly about 1.5 meters away. It worked better on rigid objects than soft ones. The work was presented at the CVPR computer vision conference.",
+      "whyItMatters": "Combining many noisy measurements the right way can reveal hidden information. The researchers also say privacy concerns about this kind of sensing must be taken seriously.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Simply averaging the 100 points gave worse results than one point. A model of how the data was produced worked better."
+      },
+      "sources": [
+        {
+          "name": "Weizmann Institute via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-eyes-cameras-recover-tiny-vibrations.html"
+        }
+      ]
+    },
+    {
+      "id": "woolworths-cyberattack",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Cyberattack on Australian grocer leaves Christmas fruit unpicked",
+      "summary": "Woolworths, Australia's biggest supermarket chain, shut down online shopping after a cyberattack around December 8. Its highly automated distribution centers, warehouses that supply stores, could not take in normal deliveries. Cherry, mango and strawberry growers report fruit left unpicked or unsold before Christmas, and some suppliers went a week without payment. Woolworths is using manual workarounds, and online shopping will not return until 2027.",
+      "whyItMatters": "Computer systems now control how food moves from farms to stores. When those systems go down, the effects reach far beyond one company's website.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Automation makes systems fast, but organizations also need backup plans for when software fails."
+      },
+      "sources": [
+        {
+          "name": "AFP via Tech Xplore",
+          "date": "2026-12-16",
+          "url": "https://techxplore.com/news/2026-12-australia-christmas-harvest-chaos-supermarket.html"
+        },
+        {
+          "name": "FreshPlaza",
+          "date": "2026-12-14",
+          "url": "https://www.freshplaza.com/asia/article/9902161/woolworths-order-suspensions-force-australian-growers-to-cut-prices/"
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-ai-agents",
+      "type": "news",
+      "category": "AI",
+      "headline": "UK orders Meta to keep rival AI agents on WhatsApp",
+      "summary": "An AI agent is a program that can do tasks for a user, such as booking a trip. Britain's Competition and Markets Authority is investigating whether Meta is unfairly blocking other companies' AI agents from WhatsApp while promoting its own agent, Muse. On December 14 it ordered Meta to let rival agents keep working on WhatsApp on the same terms as before while the investigation continues. Meta says there is no reason for the regulator to step in.",
+      "whyItMatters": "Which apps you can use inside a messaging platform depends on rules set by the company that owns it. Regulators are now deciding how open those platforms must be to competitors.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Platform owners control which outside programs can connect, which affects user choice and competition."
+      },
+      "sources": [
+        {
+          "name": "UK Competition and Markets Authority",
+          "date": "2026-12-14",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        },
+        {
+          "name": "AFP via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-uk-meta-rival-ai-agents.html"
+        }
+      ]
+    },
+    {
+      "id": "terahertz-6g-link",
+      "type": "news",
+      "category": "Networks",
+      "headline": "Wireless link sends 256 gigabits per second across 56 meters",
+      "summary": "German researchers tested wireless links at terahertz frequencies, far higher than today's Wi-Fi or 5G. Using chips from the Fraunhofer IAF institute, a Karlsruhe Institute of Technology team sent data at a gross rate of 256 gigabits per second over 56 meters. A separate University of Stuttgart link at 300 gigahertz ran over 100 meters and stayed stable in rain, fog and snow. These are research demonstrations, not products.",
+      "whyItMatters": "Future 6G networks could use links like these to connect cell towers where laying fiber-optic cable is hard. \"Gross\" rate counts all bits sent, so real usable speed would be lower.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Bandwidth is how much data a connection can carry per second. Higher frequencies can carry more but reach shorter distances."
+      },
+      "sources": [
+        {
+          "name": "Fraunhofer IAF via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-wireless-link-future-6g-networks.html"
+        }
+      ]
+    },
+    {
+      "id": "mable-indoor-navigation",
+      "type": "news",
+      "category": "Accessibility",
+      "headline": "Indoor navigation app guides blind users through buildings",
+      "summary": "GPS works poorly inside buildings, which makes finding a room hard for people who are blind or have low vision. Lehigh University's MABLE app uses AI to build indoor maps and gives spoken turn-by-turn directions. An exploration mode describes nearby places as a user walks. Members of a local support group for blind and visually impaired people have tested it, and a 50-person focus group will add feedback. The app is on Apple's App Store and still in early testing.",
+      "whyItMatters": "Building the app with its future users shows how testing with real people improves a design. One tester said it guided them to a doorway they needed.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Gathering feedback from users with different needs helps developers find problems and improve a program in each version."
+      },
+      "sources": [
+        {
+          "name": "Lehigh University via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-indoor-app-spaces-accessible.html"
+        }
+      ]
+    },
+    {
+      "id": "soft-stiffness-sensor",
+      "type": "news",
+      "category": "Health Tech",
+      "headline": "A tiny wearable sensor gently pinches skin to measure firmness",
+      "summary": "University of Tokyo researchers built a 1-centimeter soft sensor that pinches a surface the way a doctor might, to judge how firm it is. A metal coil contracts when warmed by a small electric pulse, and a stretchy liquid-metal sensor measures how far it moved. With a wireless module, it showed a volunteer's arm muscle firmness on a smartphone in real time and tracked a tomato softening over five days. Clinical studies are still needed before medical use.",
+      "whyItMatters": "Changes in tissue firmness can signal health problems, so a wearable sensor could one day track healing at home. It is an early prototype, tested on very few people so far.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "The device turns a physical property into numbers and sends them wirelessly to a phone app."
+      },
+      "sources": [
+        {
+          "name": "University of Tokyo via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-soft-robotic-sensor-muscle-tense.html"
+        }
+      ]
+    },
+    {
+      "id": "unimate-animation",
+      "type": "news",
+      "category": "Creative Tech",
+      "headline": "Princeton tool animates almost any 3D character from a text prompt",
+      "summary": "Animating a 3D character usually means building a digital skeleton, called a rig, and posing it frame by frame, which can take weeks. Princeton researchers built UniMate, which takes a 3D character model and a text prompt such as \"a robot waving its arms\" and produces an editable, rigged animation. They say it handles unusual body shapes, not just humans and animals, making about 200 frames in two seconds. It was presented at SIGGRAPH Asia.",
+      "whyItMatters": "Animators could test ideas or fill crowd scenes faster. The lead researcher says highly expressive main characters will likely still be animated by hand.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "The output stays editable, so a person can adjust the AI's work instead of starting over."
+      },
+      "sources": [
+        {
+          "name": "Princeton University via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-character-tool.html"
+        }
+      ]
+    },
+    {
+      "id": "ewaste-gold-recovery",
+      "type": "news",
+      "category": "Climate Tech",
+      "headline": "Liquid metal and light pull gold from old computer chips",
+      "summary": "Old electronics contain thin coatings of gold, silver, platinum and palladium. University of Sydney engineers used liquid gallium, a low-toxicity metal that melts just above room temperature, to capture those metals from scrap such as CPUs, connectors and solar panels. A light-driven reaction in water then separated the metals, with purities of 95% to 99.8%. The gallium is reused. These were lab tests, and the team has formed a company to test larger scales.",
+      "whyItMatters": "Less than a quarter of the world's e-waste is formally collected and recycled. Safer recovery methods could make old phones and laptops worth recycling.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Building computers uses rare materials, so recycling is part of computing's environmental impact."
+      },
+      "sources": [
+        {
+          "name": "University of Sydney via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-precious-metals-liquid-metal.html"
+        }
+      ]
+    },
+    {
+      "id": "vr-sound-location",
+      "type": "news",
+      "category": "Emerging Interfaces",
+      "headline": "In VR, what you see shifts where you hear sound",
+      "summary": "Carnegie Mellon undergraduate Ryan Zhang studied the ventriloquist effect, where people hear a sound as coming from a nearby object they can see. People in VR headsets reported where sounds came from as the gap between sound and object changed. The object kept pulling the sound's perceived location even when the two were clearly apart. People could tell left from right, but not above from below. The results are preliminary, and a follow-up study is underway.",
+      "whyItMatters": "Designers of VR games and training simulators need sound to match what users see. This research began as a summer project by an undergraduate studying computer science and music technology.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Testing how real people perceive a program can reveal problems that code alone does not show."
+      },
+      "sources": [
+        {
+          "name": "Carnegie Mellon University via Tech Xplore",
+          "date": "2026-12-15",
+          "url": "https://techxplore.com/news/2026-12-reveals-clues-vision-virtual-reality.html"
+        }
+      ]
+    }
+  ]
+}
