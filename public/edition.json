@@ -33,7 +33,7 @@
       "type": "news",
       "category": "Social Media",
       "headline": "Instagram and Facebook start sending U.S. teens break reminders",
-      "summary": "Meta has started showing U.S. teens ages 13 to 17 a reminder to take a break after 15 minutes of continuous use, and again when daily use reaches 60 and 90 minutes. Teens or parents can also switch to a feed that only shows posts from accounts they follow, in time order. In February, Meta plans a default two-hour daily limit across both apps and overnight lockouts except for messaging. The changes come from a settlement with U.S. states.",
+      "summary": "Meta has started showing U.S. teens ages 13 to 17 a reminder to take a break after 15 minutes of continuous use, and again when daily use reaches 60 and 90 minutes. Teens or parents can also switch to a time-ordered feed limited to contacts and accounts they follow. In February, Meta plans a default two-hour daily limit across both apps and overnight lockouts except for messaging. The changes come from a settlement with U.S. states.",
       "whyItMatters": "These settings change how the apps you may use every day are designed. Meta says teens who hit a limit may just switch to TikTok or YouTube, so it wants those apps to follow the same rules.",
       "csp": {
         "idea": "Algorithms and Programming",
@@ -147,7 +147,7 @@
       "type": "news",
       "category": "Space",
       "headline": "NASA spacecraft studies Earth as if it were a distant planet",
-      "summary": "On its way to the asteroid Apophis, NASA's OSIRIS-APEX spacecraft looked back at Earth from about 10 million miles away. Its instruments measured sunlight glinting off Earth's oceans. Researchers compared that light with close-up Earth images to link the signals to real oceans and clouds. The study, in the journal Nature, will help scientists interpret future telescope data, where distant planets appear as single dots of light.",
+      "summary": "On its way to the asteroid Apophis, NASA's OSIRIS-APEX spacecraft looked back at Earth, starting about 10 million miles away. Its instruments measured sunlight glinting off Earth's oceans. Researchers compared that light with close-up Earth images to link the signals to real oceans and clouds. The study, in the journal Nature, will help scientists interpret future telescope data, where distant planets appear as single dots of light.",
       "whyItMatters": "Ocean glint could be one sign that a faraway planet has water. Using our own planet as a test case helps scientists check their data models against an answer they already know.",
       "csp": {
         "idea": "Data",
