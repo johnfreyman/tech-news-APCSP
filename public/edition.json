@@ -1,187 +1,182 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-16-daily",
-  "date": "2026-12-16",
-  "coverage": "Nine stories · Laser hearing, grocery cyberattack, WhatsApp AI agents, terahertz links, indoor navigation, soft sensor, animation, e-waste, VR sound",
+  "editionId": "2026-12-17-daily",
+  "date": "2026-12-17",
+  "coverage": "Nine stories · School AI opt-out, teen app limits, smart-glasses AI, data center power, DNA-style chip, drones, ancient epic, Earth glint, skating",
   "cards": [
     {
-      "id": "camera-hears-sound",
+      "id": "google-schools-ai-optout",
       "type": "news",
-      "category": "Data",
-      "headline": "A laser camera recovers music from tiny vibrations in objects",
-      "summary": "Sound makes nearby objects vibrate very slightly. Weizmann Institute of Science researchers shined laser light on about 100 points on objects such as a drum, a laptop and an exercise ball, then filmed how the pattern shifted. An algorithm modeled how each object vibrates and used that to rebuild short pieces of music played quietly about 1.5 meters away. It worked better on rigid objects than soft ones. The work was presented at the CVPR computer vision conference.",
-      "whyItMatters": "Combining many noisy measurements the right way can reveal hidden information. The researchers also say privacy concerns about this kind of sensing must be taken seriously.",
+      "category": "Education Tech",
+      "headline": "Google to pay $1 billion and let schools turn off AI in Search",
+      "summary": "The Federal Trade Commission (FTC) says Google turned on its Gemini AI chatbot by default for children under 13 without proper notice to parents and schools, and added Gemini features to Search that they could not turn off. Google agreed to pay a $1 billion penalty, which the FTC calls a record for a children's privacy case. In the coming months, schools and parents will be able to choose a Search version without AI features. A judge still has to approve the order.",
+      "whyItMatters": "Many students use school Google accounts. The settlement means schools, not just tech companies, can decide whether AI tools are built into the search engine students use.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Laws like the Children's Online Privacy Protection Act set rules for how software may collect and use data from kids."
+      },
+      "sources": [
+        {
+          "name": "Federal Trade Commission",
+          "date": "2026-12-16",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        },
+        {
+          "name": "AP via Tech Xplore",
+          "date": "2026-12-16",
+          "url": "https://techxplore.com/news/2026-12-google-schools-tool-opt-ai.html"
+        }
+      ]
+    },
+    {
+      "id": "meta-teen-limits",
+      "type": "news",
+      "category": "Social Media",
+      "headline": "Instagram and Facebook start sending U.S. teens break reminders",
+      "summary": "Meta has started showing U.S. teens ages 13 to 17 a reminder to take a break after 15 minutes of continuous use, and again when daily use reaches 60 and 90 minutes. Teens or parents can also switch to a time-ordered feed limited to contacts and accounts they follow. In February, Meta plans a default two-hour daily limit across both apps and overnight lockouts except for messaging. The changes come from a settlement with U.S. states.",
+      "whyItMatters": "These settings change how the apps you may use every day are designed. Meta says teens who hit a limit may just switch to TikTok or YouTube, so it wants those apps to follow the same rules.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "A time-ordered feed is a simple sorting rule, while a recommendation feed uses an algorithm that predicts what will keep you watching."
+      },
+      "sources": [
+        {
+          "name": "AFP via Tech Xplore",
+          "date": "2026-12-17",
+          "url": "https://techxplore.com/news/2026-12-facebook-instagram-features-aimed-limiting.html"
+        }
+      ]
+    },
+    {
+      "id": "smart-glasses-ai-guesses",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "AI guessed personal details from everyday smart-glasses video",
+      "summary": "University of Glasgow researchers had 12 people record their daily lives with Meta smart glasses for up to 48 hours. Three open-source AI models then guessed each person's age, job, location and personality from the footage. Participants rated 1,080 guesses. The most accurate guesses often felt the most intrusive, yet some participants said they would share more data for more useful help. The models ran on the university's own servers.",
+      "whyItMatters": "Video from wearable cameras can reveal much more than what it shows directly. The researchers also warn that AI can sound confident and humanlike even when its reasoning is simple, so people may trust it too much.",
       "csp": {
         "idea": "Data",
-        "connection": "Simply averaging the 100 points gave worse results than one point. A model of how the data was produced worked better."
+        "connection": "Combining many small clues in data, like a logo or a room, can let a program infer private information nobody typed in."
       },
       "sources": [
         {
-          "name": "Weizmann Institute via Tech Xplore",
-          "date": "2026-12-15",
-          "url": "https://techxplore.com/news/2026-12-eyes-cameras-recover-tiny-vibrations.html"
-        }
-      ]
-    },
-    {
-      "id": "woolworths-cyberattack",
-      "type": "news",
-      "category": "Cybersecurity",
-      "headline": "Cyberattack on Australian grocer leaves Christmas fruit unpicked",
-      "summary": "Woolworths, Australia's biggest supermarket chain, shut down online shopping after a cyberattack around December 8. Its highly automated distribution centers, warehouses that supply stores, could not take in normal deliveries. Cherry, mango and strawberry growers report fruit left unpicked or unsold before Christmas, and some suppliers went a week without payment. Woolworths is using manual workarounds, and online shopping will not return until 2027.",
-      "whyItMatters": "Computer systems now control how food moves from farms to stores. When those systems go down, the effects reach far beyond one company's website.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Automation makes systems fast, but organizations also need backup plans for when software fails."
-      },
-      "sources": [
-        {
-          "name": "AFP via Tech Xplore",
+          "name": "University of Glasgow via Tech Xplore",
           "date": "2026-12-16",
-          "url": "https://techxplore.com/news/2026-12-australia-christmas-harvest-chaos-supermarket.html"
-        },
-        {
-          "name": "FreshPlaza",
-          "date": "2026-12-14",
-          "url": "https://www.freshplaza.com/asia/article/9902161/woolworths-order-suspensions-force-australian-growers-to-cut-prices/"
+          "url": "https://techxplore.com/news/2026-12-ai-analysis-smart-glasses-video.html"
         }
       ]
     },
     {
-      "id": "whatsapp-ai-agents",
+      "id": "pjm-data-center-power",
       "type": "news",
-      "category": "AI",
-      "headline": "UK orders Meta to keep rival AI agents on WhatsApp",
-      "summary": "An AI agent is a program that can do tasks for a user, such as booking a trip. Britain's Competition and Markets Authority is investigating whether Meta is unfairly blocking other companies' AI agents from WhatsApp while promoting its own agent, Muse. On December 14 it ordered Meta to let rival agents keep working on WhatsApp on the same terms as before while the investigation continues. Meta says there is no reason for the regulator to step in.",
-      "whyItMatters": "Which apps you can use inside a messaging platform depends on rules set by the company that owns it. Regulators are now deciding how open those platforms must be to competitors.",
+      "category": "Computing & Energy",
+      "headline": "Grid operator may cut power to data centers on hot summer days",
+      "summary": "PJM runs the largest U.S. electric grid, serving 65 million people from the mid-Atlantic to Illinois. It said it may have to cut power to data centers next summer to avoid rolling blackouts for homes around Washington, D.C. Northern Virginia is the world's largest data center market. PJM says it would first buy emergency power and ask big users to cut back. Its leaders say new power plants and transmission lines are the real solution.",
+      "whyItMatters": "Every app, search and AI chat runs on servers in data centers that use large amounts of electricity. That demand is now affecting power supplies and bills for families nearby.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Platform owners control which outside programs can connect, which affects user choice and competition."
+        "connection": "Computing has physical costs: data centers need electricity, cooling and land, and those costs affect whole communities."
       },
       "sources": [
         {
-          "name": "UK Competition and Markets Authority",
-          "date": "2026-12-14",
-          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
-        },
-        {
-          "name": "AFP via Tech Xplore",
-          "date": "2026-12-15",
-          "url": "https://techxplore.com/news/2026-12-uk-meta-rival-ai-agents.html"
+          "name": "AP via Tech Xplore",
+          "date": "2026-12-17",
+          "url": "https://techxplore.com/news/2026-12-power-centers-outages-summer-grid.html"
         }
       ]
     },
     {
-      "id": "terahertz-6g-link",
+      "id": "electronic-dna-chip",
       "type": "news",
-      "category": "Networks",
-      "headline": "Wireless link sends 256 gigabits per second across 56 meters",
-      "summary": "German researchers tested wireless links at terahertz frequencies, far higher than today's Wi-Fi or 5G. Using chips from the Fraunhofer IAF institute, a Karlsruhe Institute of Technology team sent data at a gross rate of 256 gigabits per second over 56 meters. A separate University of Stuttgart link at 300 gigahertz ran over 100 meters and stayed stable in rain, fog and snow. These are research demonstrations, not products.",
-      "whyItMatters": "Future 6G networks could use links like these to connect cell towers where laying fiber-optic cable is hard. \"Gross\" rate counts all bits sent, so real usable speed would be lower.",
+      "category": "Hardware",
+      "headline": "Chip stores data in four states, like DNA's four letters",
+      "summary": "Ordinary computers store everything as bits with two states, 0 and 1. DNA stores genetic information with four chemical letters: A, T, G and C. Hong Kong University of Science and Technology researchers built a chip of tiny transistors that can represent four electronic states, borrowing that idea. In lab tests published in the journal Science, it encoded data with 100% accuracy and was used to compress and encrypt signals recorded from nerves.",
+      "whyItMatters": "More states per unit means more information in the same space. This is early lab research, and the team says it hopes to explore medical and AI uses in the future.",
       "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Bandwidth is how much data a connection can carry per second. Higher frequencies can carry more but reach shorter distances."
+        "idea": "Data",
+        "connection": "One two-state bit holds two values. One four-state unit holds four values, the same as two bits."
       },
       "sources": [
         {
-          "name": "Fraunhofer IAF via Tech Xplore",
-          "date": "2026-12-15",
-          "url": "https://techxplore.com/news/2026-12-wireless-link-future-6g-networks.html"
+          "name": "HKUST via Tech Xplore",
+          "date": "2026-12-16",
+          "url": "https://techxplore.com/news/2026-12-electronic-dna-hardware-platform-base.html"
         }
       ]
     },
     {
-      "id": "mable-indoor-navigation",
+      "id": "drone-wind-routes",
       "type": "news",
-      "category": "Accessibility",
-      "headline": "Indoor navigation app guides blind users through buildings",
-      "summary": "GPS works poorly inside buildings, which makes finding a room hard for people who are blind or have low vision. Lehigh University's MABLE app uses AI to build indoor maps and gives spoken turn-by-turn directions. An exploration mode describes nearby places as a user walks. Members of a local support group for blind and visually impaired people have tested it, and a 50-person focus group will add feedback. The app is on Apple's App Store and still in early testing.",
-      "whyItMatters": "Building the app with its future users shows how testing with real people improves a design. One tester said it guided them to a doorway they needed.",
+      "category": "Robotics",
+      "headline": "AI predicts city winds so delivery drones can save energy",
+      "summary": "Wind swirling around buildings can drain a drone's battery. University of Tennessee, Knoxville researchers built GeoWind2Plan, a neural network that predicts average winds along a city flight path in about 3 seconds, versus roughly 8 hours for a detailed simulation. A route planner then uses the wind map to pick a path and speed. In simulated headwind flights, routes used 12.7% less energy per kilometer. Real-world wind tests are still being prepared.",
+      "whyItMatters": "Drones for deliveries and emergency response could fly farther on one charge. The shortest path is not always the cheapest one when wind is involved.",
       "csp": {
-        "idea": "Creative Development",
-        "connection": "Gathering feedback from users with different needs helps developers find problems and improve a program in each version."
+        "idea": "Algorithms and Programming",
+        "connection": "An AI model trained on simulations gives a fast approximate answer, trading some precision for a huge speedup."
       },
       "sources": [
         {
-          "name": "Lehigh University via Tech Xplore",
-          "date": "2026-12-15",
-          "url": "https://techxplore.com/news/2026-12-indoor-app-spaces-accessible.html"
+          "name": "University of Tennessee via Tech Xplore",
+          "date": "2026-12-16",
+          "url": "https://techxplore.com/news/2026-12-drones-energy-efficient-urban-routes.html"
         }
       ]
     },
     {
-      "id": "soft-stiffness-sensor",
+      "id": "erra-epic-ai-fragments",
       "type": "news",
-      "category": "Health Tech",
-      "headline": "A tiny wearable sensor gently pinches skin to measure firmness",
-      "summary": "University of Tokyo researchers built a 1-centimeter soft sensor that pinches a surface the way a doctor might, to judge how firm it is. A metal coil contracts when warmed by a small electric pulse, and a stretchy liquid-metal sensor measures how far it moved. With a wireless module, it showed a volunteer's arm muscle firmness on a smartphone in real time and tracked a tomato softening over five days. Clinical studies are still needed before medical use.",
-      "whyItMatters": "Changes in tissue firmness can signal health problems, so a wearable sensor could one day track healing at home. It is an early prototype, tested on very few people so far.",
+      "category": "Digital History",
+      "headline": "AI matching helps recover 120 lost lines of an ancient epic",
+      "summary": "The Erra Epic is a Babylonian poem about the god of war, written on clay tablets in cuneiform, the wedge-shaped script of ancient Mesopotamia. Researchers from LMU Munich and the University of Baghdad studied large tablets kept for decades in the Iraq National Museum. They also used the Electronic Babylonian Library, a database whose AI matches broken fragments from collections worldwide. About 90% of the text can now be read, including about 120 new lines.",
+      "whyItMatters": "Digitizing scattered pieces lets computers find matches no single person could spot across museums. The lead researcher calls it the biggest expansion of the text in about 100 years.",
       "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "The device turns a physical property into numbers and sends them wirelessly to a phone app."
+        "idea": "Data",
+        "connection": "Putting fragments into one searchable database makes it possible for algorithms to compare thousands of pieces at once."
       },
       "sources": [
         {
-          "name": "University of Tokyo via Tech Xplore",
-          "date": "2026-12-15",
-          "url": "https://techxplore.com/news/2026-12-soft-robotic-sensor-muscle-tense.html"
+          "name": "LMU Munich via Phys.org",
+          "date": "2026-12-16",
+          "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html"
         }
       ]
     },
     {
-      "id": "unimate-animation",
+      "id": "earth-ocean-glint",
       "type": "news",
-      "category": "Creative Tech",
-      "headline": "Princeton tool animates almost any 3D character from a text prompt",
-      "summary": "Animating a 3D character usually means building a digital skeleton, called a rig, and posing it frame by frame, which can take weeks. Princeton researchers built UniMate, which takes a 3D character model and a text prompt such as \"a robot waving its arms\" and produces an editable, rigged animation. They say it handles unusual body shapes, not just humans and animals, making about 200 frames in two seconds. It was presented at SIGGRAPH Asia.",
-      "whyItMatters": "Animators could test ideas or fill crowd scenes faster. The lead researcher says highly expressive main characters will likely still be animated by hand.",
+      "category": "Space",
+      "headline": "NASA spacecraft studies Earth as if it were a distant planet",
+      "summary": "On its way to the asteroid Apophis, NASA's OSIRIS-APEX spacecraft looked back at Earth, starting about 10 million miles away. Its instruments measured sunlight glinting off Earth's oceans. Researchers compared that light with close-up Earth images to link the signals to real oceans and clouds. The study, in the journal Nature, will help scientists interpret future telescope data, where distant planets appear as single dots of light.",
+      "whyItMatters": "Ocean glint could be one sign that a faraway planet has water. Using our own planet as a test case helps scientists check their data models against an answer they already know.",
       "csp": {
-        "idea": "Creative Development",
-        "connection": "The output stays editable, so a person can adjust the AI's work instead of starting over."
+        "idea": "Data",
+        "connection": "Testing a model on data where the right answer is known helps show whether it can be trusted on new data."
       },
       "sources": [
         {
-          "name": "Princeton University via Tech Xplore",
-          "date": "2026-12-15",
-          "url": "https://techxplore.com/news/2026-12-character-tool.html"
+          "name": "University of Arizona via Phys.org",
+          "date": "2026-12-16",
+          "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html"
         }
       ]
     },
     {
-      "id": "ewaste-gold-recovery",
+      "id": "skating-blade-sounds",
       "type": "news",
-      "category": "Climate Tech",
-      "headline": "Liquid metal and light pull gold from old computer chips",
-      "summary": "Old electronics contain thin coatings of gold, silver, platinum and palladium. University of Sydney engineers used liquid gallium, a low-toxicity metal that melts just above room temperature, to capture those metals from scrap such as CPUs, connectors and solar panels. A light-driven reaction in water then separated the metals, with purities of 95% to 99.8%. The gallium is reused. These were lab tests, and the team has formed a company to test larger scales.",
-      "whyItMatters": "Less than a quarter of the world's e-waste is formally collected and recycled. Safer recovery methods could make old phones and laptops worth recycling.",
+      "category": "Sports Tech",
+      "headline": "Ice sensors listen to skate blades to help score figure skating",
+      "summary": "Figure skating judges score jumps and spins by eye. Stephen Murray, an MIT graduate student and synchronized skating world silver medalist, placed fiber-optic sensors on the ice to record the vibrations skate blades make as they glide and land. He wants to learn whether those signals can reveal a change of blade edge, the number of spins or jump height. His early results, shown this week at an Acoustical Society of America meeting, include no accuracy figures yet.",
+      "whyItMatters": "Sensors could add objective data to a sport scored largely by human judgment. Turning sound into reliable scores will need much more testing first.",
       "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Building computers uses rare materials, so recycling is part of computing's environmental impact."
+        "idea": "Data",
+        "connection": "Sensors turn physical events, like a blade hitting ice, into data a program can analyze for patterns."
       },
       "sources": [
         {
-          "name": "University of Sydney via Tech Xplore",
-          "date": "2026-12-15",
-          "url": "https://techxplore.com/news/2026-12-precious-metals-liquid-metal.html"
-        }
-      ]
-    },
-    {
-      "id": "vr-sound-location",
-      "type": "news",
-      "category": "Emerging Interfaces",
-      "headline": "In VR, what you see shifts where you hear sound",
-      "summary": "Carnegie Mellon undergraduate Ryan Zhang studied the ventriloquist effect, where people hear a sound as coming from a nearby object they can see. People in VR headsets reported where sounds came from as the gap between sound and object changed. The object kept pulling the sound's perceived location even when the two were clearly apart. People could tell left from right, but not above from below. The results are preliminary, and a follow-up study is underway.",
-      "whyItMatters": "Designers of VR games and training simulators need sound to match what users see. This research began as a summer project by an undergraduate studying computer science and music technology.",
-      "csp": {
-        "idea": "Creative Development",
-        "connection": "Testing how real people perceive a program can reveal problems that code alone does not show."
-      },
-      "sources": [
-        {
-          "name": "Carnegie Mellon University via Tech Xplore",
-          "date": "2026-12-15",
-          "url": "https://techxplore.com/news/2026-12-reveals-clues-vision-virtual-reality.html"
+          "name": "Acoustical Society of America via Phys.org",
+          "date": "2026-12-16",
+          "url": "https://phys.org/news/2026-12-acoustics-subjectivity-figure-skating.html"
         }
       ]
     }
