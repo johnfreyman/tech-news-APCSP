@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-18-daily",
+  "date": "2026-12-18",
+  "coverage": "Nine stories · TikTok fine, Google sign-in wall, TV test code, Rust Xbox app, on-device AI, AI news sources, car fonts, Twitch, asteroids",
+  "cards": [
+    {
+      "id": "tiktok-eu-addictive-design",
+      "type": "news",
+      "category": "Social Media",
+      "headline": "EU fines TikTok $2 billion over its 'addictive design'",
+      "summary": "The European Commission fined TikTok $2 billion under the Digital Services Act, an EU law requiring big platforms to assess and reduce risks to users. Regulators say infinite scroll, autoplay and the personalized feed make it hard to log off, and TikTok did not properly assess those risks. TikTok must disable infinite scroll in the EU, add screen-time breaks and block minors from scrolling at night. TikTok calls the decision political and plans to appeal.",
+      "whyItMatters": "The EU says 15 percent of minors spend more than four hours a day on TikTok. The ruling treats app design choices, not just posted content, as something a company can be held responsible for.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Design features such as autoplay are programming decisions that can have effects on users' sleep and attention."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-17",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+        }
+      ]
+    },
+    {
+      "id": "google-search-signin-wall",
+      "type": "news",
+      "category": "Internet",
+      "headline": "Google asks signed-out desktop users to sign in past page three",
+      "summary": "Some people searching Google on a desktop computer without signing in now see a prompt after the first three pages of results, about 30 links: \"Sign in to verify you're a human and see more results.\" Mobile search appears unchanged, and it is not clear whether every country is affected. Google did not address the limit directly but said it regularly takes steps to protect its services from spam and abuse. Tools that track rankings past 30 results were disrupted.",
+      "whyItMatters": "Signing in links your searches to your account. Reporters suggest the limit may be aimed at automated programs, such as AI companies' scrapers, that copy large numbers of results.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Websites try to tell humans from automated programs (bots) that send many requests, and each method has trade-offs for real users."
+      },
+      "sources": [
+        {
+          "name": "Search Engine Roundtable",
+          "date": "2026-12-16",
+          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+        },
+        {
+          "name": "Engadget",
+          "date": "2026-12-17",
+          "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/"
+        }
+      ]
+    },
+    {
+      "id": "lg-tv-test-pattern",
+      "type": "news",
+      "category": "Hardware",
+      "headline": "Reviewers find TV code that spots their test pattern",
+      "summary": "Review site RTINGS found its name in some TVs' firmware, the built-in software that runs a device. On an LG G6, a feature that smooths jerky 25-frames-per-second video worked on RTINGS' test pattern, a white square on black, but not on real shows; a very dark gray background made the improvement disappear. LG says the code names came from development work, not test-only features, and a December 1 update fixed real content. RTINGS has changed its tests.",
+      "whyItMatters": "Benchmarks only help shoppers if devices behave the same in real life. RTINGS said Samsung's similar code actually fixed the problem, showing why testers check results with real-world content too.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "A program that checks for one exact input pattern can pass a test without solving the general problem."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-16",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
+        }
+      ]
+    },
+    {
+      "id": "xbox-app-rust",
+      "type": "news",
+      "category": "Programming",
+      "headline": "Microsoft rewrites its Xbox PC app in the Rust language",
+      "summary": "Microsoft released a test version of its Windows Xbox app rebuilt in Rust, a programming language designed to be fast and prevent many memory errors. Only Xbox Insider testers can use it so far. Microsoft claims up to 60 percent faster loading and up to 70 percent less memory. In Ars Technica's tests on a handheld gaming PC, it started about 80 percent faster and used over 80 percent less memory, partly because it no longer runs built-in web-browser components.",
+      "whyItMatters": "Choosing a programming language and app design can change how fast software feels, especially on devices with limited memory like handheld game systems.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Measuring startup time and memory use before and after a change is how developers test whether code is more efficient."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-17",
+          "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+        }
+      ]
+    },
+    {
+      "id": "mit-lars-small-devices",
+      "type": "news",
+      "category": "AI",
+      "headline": "MIT method helps small devices train AI with less memory",
+      "summary": "Training an AI language model on a phone or watch can run out of memory because it stores many in-between calculations. Researchers at MIT and Harvard created LARS, which condenses those calculations into a smaller summary. In tests it used about 77 percent of the memory of leading methods on graphics chips and about 53 percent on regular processors. It also saved memory on a Raspberry Pi. It was slightly less accurate than a common method on detailed questions.",
+      "whyItMatters": "Training AI on your own device means data like heart-rate readings could stay on the device instead of being sent to the cloud.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Summarizing data into a smaller form saves memory but can lose some detail, a trade-off similar to lossy compression."
+      },
+      "sources": [
+        {
+          "name": "MIT News",
+          "date": "2026-12-17",
+          "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+        }
+      ]
+    },
+    {
+      "id": "ai-journalism-sources",
+      "type": "news",
+      "category": "AI and Media",
+      "headline": "Study: AI-assisted news stories cite fewer sources",
+      "summary": "Researchers from the University of British Columbia and the Chinese University of Hong Kong studied over 1 million South Korean news articles and ran an experiment with 150 U.S. participants. Articles written with help from large language models were published 7.6 percent faster but had 6 percent fewer visible sources. In the experiment, people using AI opened fewer source links than people using Google search. The paper is forthcoming in a research journal.",
+      "whyItMatters": "When you use AI for research, it is easy to skip checking where information comes from. Opening and citing original sources still matters.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "AI tools can speed up work while changing how people find and verify information."
+      },
+      "sources": [
+        {
+          "name": "Phys.org",
+          "date": "2026-12-18",
+          "url": "https://phys.org/news/2026-12-ai-journalism-sources-appealing-articles.html"
+        }
+      ]
+    },
+    {
+      "id": "car-screen-typeface",
+      "type": "news",
+      "category": "Design and Safety",
+      "headline": "Font choice on car screens may affect drivers, study suggests",
+      "summary": "In a simulator study by the University of Central Florida's Readability Consortium and font company Monotype, 30 drivers read words on an infotainment screen while driving at 65 mph. Compared with Neue Frutiger, the Eurostile font slowed responses by 18 percent and led to 4 percent more errors, even though both meet the international standard for car displays. Busy multi-panel screens were harder to use than simple text screens. The sample was small.",
+      "whyItMatters": "Small design choices in user interfaces, like letters that are easy to tell apart, can affect safety when people glance at screens while doing something else.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Testing an interface with real users shows whether a design works, not just whether it meets a checklist."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-17",
+          "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/"
+        }
+      ]
+    },
+    {
+      "id": "twitch-chat-patterns",
+      "type": "news",
+      "category": "Digital Culture",
+      "headline": "Some Twitch chats follow patterns like stream-of-consciousness novels",
+      "summary": "Physicists in Poland treated Twitch chat logs as data by counting the words in each message, with emotes counted as words. Using statistical methods that look for repeating patterns at many time scales, they found some chats had structures similar to stream-of-consciousness writing, such as James Joyce's novels. Preliminary results suggest only a small share of chats do this. The authors say the similarity is structural and does not mean the chat has any awareness.",
+      "whyItMatters": "Even fast, messy chat streams can be studied with data analysis to reveal how groups of people interact online.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Turning messages into numbers, like word counts over time, lets programs find patterns in large datasets."
+      },
+      "sources": [
+        {
+          "name": "Phys.org",
+          "date": "2026-12-17",
+          "url": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html"
+        }
+      ]
+    },
+    {
+      "id": "asteroid-orbits-ai",
+      "type": "news",
+      "category": "Space",
+      "headline": "AI method estimates asteroid orbits from brief sightings",
+      "summary": "When telescopes spot a new near-Earth asteroid, the first observations may cover only a short arc of its path, too little to pin down its orbit. Researchers at the Shanghai Astronomical Observatory combined an optimization search with a physics-informed neural network to produce starting orbit estimates. Tested on real data from the discovery night of several asteroids, the estimates helped predict where the asteroids would be the next day.",
+      "whyItMatters": "Quickly predicting where a new asteroid will be lets astronomers find it again and check whether it could come close to Earth.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "The method mixes a search algorithm with a model that follows the laws of physics to work from very little data."
+      },
+      "sources": [
+        {
+          "name": "Phys.org",
+          "date": "2026-12-17",
+          "url": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html"
+        }
+      ]
+    }
+  ]
+}
