@@ -1,182 +1,182 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-17-daily",
-  "date": "2026-12-17",
-  "coverage": "Nine stories · School AI opt-out, teen app limits, smart-glasses AI, data center power, DNA-style chip, drones, ancient epic, Earth glint, skating",
+  "editionId": "2026-12-18-daily",
+  "date": "2026-12-18",
+  "coverage": "Nine stories · TikTok fine, Google sign-in wall, TV test code, Rust Xbox app, on-device AI, AI news sources, car fonts, Twitch, asteroids",
   "cards": [
     {
-      "id": "google-schools-ai-optout",
-      "type": "news",
-      "category": "Education Tech",
-      "headline": "Google to pay $1 billion and let schools turn off AI in Search",
-      "summary": "The Federal Trade Commission (FTC) says Google turned on its Gemini AI chatbot by default for children under 13 without proper notice to parents and schools, and added Gemini features to Search that they could not turn off. Google agreed to pay a $1 billion penalty, which the FTC calls a record for a children's privacy case. In the coming months, schools and parents will be able to choose a Search version without AI features. A judge still has to approve the order.",
-      "whyItMatters": "Many students use school Google accounts. The settlement means schools, not just tech companies, can decide whether AI tools are built into the search engine students use.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Laws like the Children's Online Privacy Protection Act set rules for how software may collect and use data from kids."
-      },
-      "sources": [
-        {
-          "name": "Federal Trade Commission",
-          "date": "2026-12-16",
-          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
-        },
-        {
-          "name": "AP via Tech Xplore",
-          "date": "2026-12-16",
-          "url": "https://techxplore.com/news/2026-12-google-schools-tool-opt-ai.html"
-        }
-      ]
-    },
-    {
-      "id": "meta-teen-limits",
+      "id": "tiktok-eu-addictive-design",
       "type": "news",
       "category": "Social Media",
-      "headline": "Instagram and Facebook start sending U.S. teens break reminders",
-      "summary": "Meta has started showing U.S. teens ages 13 to 17 a reminder to take a break after 15 minutes of continuous use, and again when daily use reaches 60 and 90 minutes. Teens or parents can also switch to a time-ordered feed limited to contacts and accounts they follow. In February, Meta plans a default two-hour daily limit across both apps and overnight lockouts except for messaging. The changes come from a settlement with U.S. states.",
-      "whyItMatters": "These settings change how the apps you may use every day are designed. Meta says teens who hit a limit may just switch to TikTok or YouTube, so it wants those apps to follow the same rules.",
-      "csp": {
-        "idea": "Algorithms and Programming",
-        "connection": "A time-ordered feed is a simple sorting rule, while a recommendation feed uses an algorithm that predicts what will keep you watching."
-      },
-      "sources": [
-        {
-          "name": "AFP via Tech Xplore",
-          "date": "2026-12-17",
-          "url": "https://techxplore.com/news/2026-12-facebook-instagram-features-aimed-limiting.html"
-        }
-      ]
-    },
-    {
-      "id": "smart-glasses-ai-guesses",
-      "type": "news",
-      "category": "Privacy",
-      "headline": "AI guessed personal details from everyday smart-glasses video",
-      "summary": "University of Glasgow researchers had 12 people record their daily lives with Meta smart glasses for up to 48 hours. Three open-source AI models then guessed each person's age, job, location and personality from the footage. Participants rated 1,080 guesses. The most accurate guesses often felt the most intrusive, yet some participants said they would share more data for more useful help. The models ran on the university's own servers.",
-      "whyItMatters": "Video from wearable cameras can reveal much more than what it shows directly. The researchers also warn that AI can sound confident and humanlike even when its reasoning is simple, so people may trust it too much.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Combining many small clues in data, like a logo or a room, can let a program infer private information nobody typed in."
-      },
-      "sources": [
-        {
-          "name": "University of Glasgow via Tech Xplore",
-          "date": "2026-12-16",
-          "url": "https://techxplore.com/news/2026-12-ai-analysis-smart-glasses-video.html"
-        }
-      ]
-    },
-    {
-      "id": "pjm-data-center-power",
-      "type": "news",
-      "category": "Computing & Energy",
-      "headline": "Grid operator may cut power to data centers on hot summer days",
-      "summary": "PJM runs the largest U.S. electric grid, serving 65 million people from the mid-Atlantic to Illinois. It said it may have to cut power to data centers next summer to avoid rolling blackouts for homes around Washington, D.C. Northern Virginia is the world's largest data center market. PJM says it would first buy emergency power and ask big users to cut back. Its leaders say new power plants and transmission lines are the real solution.",
-      "whyItMatters": "Every app, search and AI chat runs on servers in data centers that use large amounts of electricity. That demand is now affecting power supplies and bills for families nearby.",
+      "headline": "EU fines TikTok $2 billion over its 'addictive design'",
+      "summary": "The European Commission fined TikTok $2 billion under the Digital Services Act, an EU law requiring big platforms to assess and reduce risks to users. Regulators say infinite scroll, autoplay and the personalized feed make it hard to log off, and TikTok did not properly assess those risks. TikTok must disable infinite scroll in the EU, add screen-time breaks and block minors from scrolling at night. TikTok calls the decision political and plans to appeal.",
+      "whyItMatters": "The EU says 15 percent of minors spend more than four hours a day on TikTok. The ruling treats app design choices, not just posted content, as something a company can be held responsible for.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Computing has physical costs: data centers need electricity, cooling and land, and those costs affect whole communities."
+        "connection": "Design features such as autoplay are programming decisions that can have effects on users' sleep and attention."
       },
       "sources": [
         {
-          "name": "AP via Tech Xplore",
+          "name": "Ars Technica",
           "date": "2026-12-17",
-          "url": "https://techxplore.com/news/2026-12-power-centers-outages-summer-grid.html"
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
         }
       ]
     },
     {
-      "id": "electronic-dna-chip",
+      "id": "google-search-signin-wall",
+      "type": "news",
+      "category": "Internet",
+      "headline": "Google asks signed-out desktop users to sign in past page three",
+      "summary": "Some people searching Google on a desktop computer without signing in now see a prompt after the first three pages of results, about 30 links: \"Sign in to verify you're a human and see more results.\" Mobile search appears unchanged, and it is not clear whether every country is affected. Google did not address the limit directly but said it regularly takes steps to protect its services from spam and abuse. Tools that track rankings past 30 results were disrupted.",
+      "whyItMatters": "Signing in links your searches to your account. Reporters suggest the limit may be aimed at automated programs, such as AI companies' scrapers, that copy large numbers of results.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Websites try to tell humans from automated programs (bots) that send many requests, and each method has trade-offs for real users."
+      },
+      "sources": [
+        {
+          "name": "Search Engine Roundtable",
+          "date": "2026-12-16",
+          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+        },
+        {
+          "name": "Engadget",
+          "date": "2026-12-17",
+          "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/"
+        }
+      ]
+    },
+    {
+      "id": "lg-tv-test-pattern",
       "type": "news",
       "category": "Hardware",
-      "headline": "Chip stores data in four states, like DNA's four letters",
-      "summary": "Ordinary computers store everything as bits with two states, 0 and 1. DNA stores genetic information with four chemical letters: A, T, G and C. Hong Kong University of Science and Technology researchers built a chip of tiny transistors that can represent four electronic states, borrowing that idea. In lab tests published in the journal Science, it encoded data with 100% accuracy and was used to compress and encrypt signals recorded from nerves.",
-      "whyItMatters": "More states per unit means more information in the same space. This is early lab research, and the team says it hopes to explore medical and AI uses in the future.",
-      "csp": {
-        "idea": "Data",
-        "connection": "One two-state bit holds two values. One four-state unit holds four values, the same as two bits."
-      },
-      "sources": [
-        {
-          "name": "HKUST via Tech Xplore",
-          "date": "2026-12-16",
-          "url": "https://techxplore.com/news/2026-12-electronic-dna-hardware-platform-base.html"
-        }
-      ]
-    },
-    {
-      "id": "drone-wind-routes",
-      "type": "news",
-      "category": "Robotics",
-      "headline": "AI predicts city winds so delivery drones can save energy",
-      "summary": "Wind swirling around buildings can drain a drone's battery. University of Tennessee, Knoxville researchers built GeoWind2Plan, a neural network that predicts average winds along a city flight path in about 3 seconds, versus roughly 8 hours for a detailed simulation. A route planner then uses the wind map to pick a path and speed. In simulated headwind flights, routes used 12.7% less energy per kilometer. Real-world wind tests are still being prepared.",
-      "whyItMatters": "Drones for deliveries and emergency response could fly farther on one charge. The shortest path is not always the cheapest one when wind is involved.",
+      "headline": "Reviewers find TV code that spots their test pattern",
+      "summary": "Review site RTINGS found its name in some TVs' firmware, the built-in software that runs a device. On an LG G6, a feature that smooths jerky 25-frames-per-second video worked on RTINGS' test pattern, a white square on black, but not on real shows; a very dark gray background made the improvement disappear. LG says the code names came from development work, not test-only features, and a December 1 update fixed real content. RTINGS has changed its tests.",
+      "whyItMatters": "Benchmarks only help shoppers if devices behave the same in real life. RTINGS said Samsung's similar code actually fixed the problem, showing why testers check results with real-world content too.",
       "csp": {
         "idea": "Algorithms and Programming",
-        "connection": "An AI model trained on simulations gives a fast approximate answer, trading some precision for a huge speedup."
+        "connection": "A program that checks for one exact input pattern can pass a test without solving the general problem."
       },
       "sources": [
         {
-          "name": "University of Tennessee via Tech Xplore",
+          "name": "Ars Technica",
           "date": "2026-12-16",
-          "url": "https://techxplore.com/news/2026-12-drones-energy-efficient-urban-routes.html"
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
         }
       ]
     },
     {
-      "id": "erra-epic-ai-fragments",
+      "id": "xbox-app-rust",
       "type": "news",
-      "category": "Digital History",
-      "headline": "AI matching helps recover 120 lost lines of an ancient epic",
-      "summary": "The Erra Epic is a Babylonian poem about the god of war, written on clay tablets in cuneiform, the wedge-shaped script of ancient Mesopotamia. Researchers from LMU Munich and the University of Baghdad studied large tablets kept for decades in the Iraq National Museum. They also used the Electronic Babylonian Library, a database whose AI matches broken fragments from collections worldwide. About 90% of the text can now be read, including about 120 new lines.",
-      "whyItMatters": "Digitizing scattered pieces lets computers find matches no single person could spot across museums. The lead researcher calls it the biggest expansion of the text in about 100 years.",
+      "category": "Programming",
+      "headline": "Microsoft rewrites its Xbox PC app in the Rust language",
+      "summary": "Microsoft released a test version of its Windows Xbox app rebuilt in Rust, a programming language designed to be fast and prevent many memory errors. Only Xbox Insider testers can use it so far. Microsoft claims up to 60 percent faster loading and up to 70 percent less memory. In Ars Technica's tests on a handheld gaming PC, it started about 80 percent faster and used over 80 percent less memory, partly because it no longer runs built-in web-browser components.",
+      "whyItMatters": "Choosing a programming language and app design can change how fast software feels, especially on devices with limited memory like handheld game systems.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Measuring startup time and memory use before and after a change is how developers test whether code is more efficient."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-17",
+          "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
+        }
+      ]
+    },
+    {
+      "id": "mit-lars-small-devices",
+      "type": "news",
+      "category": "AI",
+      "headline": "MIT method helps small devices train AI with less memory",
+      "summary": "Training an AI language model on a phone or watch can run out of memory because the model stores many in-between calculations. Researchers at MIT and Harvard created LARS, which condenses those calculations into a smaller summary. In tests it used about 77 percent of the memory of leading methods on graphics chips and about 53 percent on regular processors, including on a Raspberry Pi. It was slightly less accurate than a common method on detailed questions.",
+      "whyItMatters": "Training AI on your own device means data like heart-rate readings could stay on the device instead of being sent to the cloud.",
       "csp": {
         "idea": "Data",
-        "connection": "Putting fragments into one searchable database makes it possible for algorithms to compare thousands of pieces at once."
+        "connection": "Summarizing data into a smaller form saves memory but can lose some detail, a trade-off similar to lossy compression."
       },
       "sources": [
         {
-          "name": "LMU Munich via Phys.org",
-          "date": "2026-12-16",
-          "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html"
+          "name": "MIT News",
+          "date": "2026-12-17",
+          "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
         }
       ]
     },
     {
-      "id": "earth-ocean-glint",
+      "id": "ai-journalism-sources",
+      "type": "news",
+      "category": "AI and Media",
+      "headline": "Study: AI-assisted news stories cite fewer sources",
+      "summary": "Researchers from the University of British Columbia and the Chinese University of Hong Kong studied over 1 million South Korean news articles and ran an experiment with 150 U.S. participants. Articles written with help from large language models were published 7.6 percent faster but had 6 percent fewer visible sources. In the experiment, people using AI opened fewer source links than people using Google search. The paper is forthcoming in a research journal.",
+      "whyItMatters": "When you use AI for research, it is easy to skip checking where information comes from. Opening and citing original sources still matters.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "AI tools can speed up work while changing how people find and verify information."
+      },
+      "sources": [
+        {
+          "name": "Phys.org",
+          "date": "2026-12-18",
+          "url": "https://phys.org/news/2026-12-ai-journalism-sources-appealing-articles.html"
+        }
+      ]
+    },
+    {
+      "id": "car-screen-typeface",
+      "type": "news",
+      "category": "Design and Safety",
+      "headline": "Font choice on car screens may affect drivers, study suggests",
+      "summary": "In a simulator study by the University of Central Florida's Readability Consortium and font company Monotype, 30 drivers read words on an infotainment screen while driving at 65 mph. Compared with Neue Frutiger, the Eurostile font slowed responses by 18 percent and led to 4 percent more errors, even though both meet the international standard for car displays. Busy multi-panel screens were harder to use than simple text screens. The sample was small.",
+      "whyItMatters": "Small design choices in user interfaces, like letters that are easy to tell apart, can affect safety when people glance at screens while doing something else.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Testing an interface with real users shows whether a design works, not just whether it meets a checklist."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-17",
+          "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/"
+        }
+      ]
+    },
+    {
+      "id": "twitch-chat-patterns",
+      "type": "news",
+      "category": "Digital Culture",
+      "headline": "Some Twitch chats follow patterns like stream-of-consciousness novels",
+      "summary": "Physicists in Poland treated Twitch chat logs as data by counting the words in each message, with emotes counted as words. Using statistical methods that look for repeating patterns at many time scales, they found some chats had structures similar to stream-of-consciousness writing, such as James Joyce's novels. Preliminary results suggest only a small share of chats do this. The authors say the similarity is structural and does not mean the chat has any awareness.",
+      "whyItMatters": "Even fast, messy chat streams can be studied with data analysis to reveal how groups of people interact online.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Turning messages into numbers, like word counts over time, lets programs find patterns in large datasets."
+      },
+      "sources": [
+        {
+          "name": "Phys.org",
+          "date": "2026-12-17",
+          "url": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html"
+        }
+      ]
+    },
+    {
+      "id": "asteroid-orbits-ai",
       "type": "news",
       "category": "Space",
-      "headline": "NASA spacecraft studies Earth as if it were a distant planet",
-      "summary": "On its way to the asteroid Apophis, NASA's OSIRIS-APEX spacecraft looked back at Earth, starting about 10 million miles away. Its instruments measured sunlight glinting off Earth's oceans. Researchers compared that light with close-up Earth images to link the signals to real oceans and clouds. The study, in the journal Nature, will help scientists interpret future telescope data, where distant planets appear as single dots of light.",
-      "whyItMatters": "Ocean glint could be one sign that a faraway planet has water. Using our own planet as a test case helps scientists check their data models against an answer they already know.",
+      "headline": "AI method estimates asteroid orbits from brief sightings",
+      "summary": "When telescopes spot a new near-Earth asteroid, the first observations may cover only a short arc of its path, too little to pin down its orbit. Researchers at the Shanghai Astronomical Observatory combined an optimization search with a physics-informed neural network to produce starting orbit estimates. Tested on real data from the discovery night of several asteroids, the estimates helped predict where the asteroids would be the next day.",
+      "whyItMatters": "Quickly predicting where a new asteroid will be lets astronomers find it again and check whether it could come close to Earth.",
       "csp": {
-        "idea": "Data",
-        "connection": "Testing a model on data where the right answer is known helps show whether it can be trusted on new data."
+        "idea": "Algorithms and Programming",
+        "connection": "The method mixes a search algorithm with a model that follows the laws of physics to work from very little data."
       },
       "sources": [
         {
-          "name": "University of Arizona via Phys.org",
-          "date": "2026-12-16",
-          "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html"
-        }
-      ]
-    },
-    {
-      "id": "skating-blade-sounds",
-      "type": "news",
-      "category": "Sports Tech",
-      "headline": "Ice sensors listen to skate blades to help score figure skating",
-      "summary": "Figure skating judges score jumps and spins by eye. Stephen Murray, an MIT graduate student and synchronized skating world silver medalist, placed fiber-optic sensors on the ice to record the vibrations skate blades make as they glide and land. He wants to learn whether those signals can reveal a change of blade edge, the number of spins or jump height. His early results, shown this week at an Acoustical Society of America meeting, include no accuracy figures yet.",
-      "whyItMatters": "Sensors could add objective data to a sport scored largely by human judgment. Turning sound into reliable scores will need much more testing first.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Sensors turn physical events, like a blade hitting ice, into data a program can analyze for patterns."
-      },
-      "sources": [
-        {
-          "name": "Acoustical Society of America via Phys.org",
-          "date": "2026-12-16",
-          "url": "https://phys.org/news/2026-12-acoustics-subjectivity-figure-skating.html"
+          "name": "Phys.org",
+          "date": "2026-12-17",
+          "url": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html"
         }
       ]
     }
