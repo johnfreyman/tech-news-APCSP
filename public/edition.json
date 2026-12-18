@@ -90,7 +90,7 @@
       "type": "news",
       "category": "AI",
       "headline": "MIT method helps small devices train AI with less memory",
-      "summary": "Training an AI language model on a phone or watch can run out of memory because the model stores many in-between calculations. Researchers at MIT and Harvard created LARS, which condenses those calculations into a smaller summary. In tests it used about 77 percent of the memory of leading methods on graphics chips and about 53 percent on regular processors, including on a Raspberry Pi. It was slightly less accurate than a common method on detailed questions.",
+      "summary": "Training an AI language model on a phone or watch can run out of memory because the model stores many in-between calculations. Researchers at MIT and Harvard created LARS, which condenses those calculations into a smaller summary. In tests it used about 77 percent of the memory of leading methods on graphics chips and about 53 percent on regular processors. It also saved memory on a Raspberry Pi. It was slightly less accurate than a common method on detailed questions.",
       "whyItMatters": "Training AI on your own device means data like heart-rate readings could stay on the device instead of being sent to the cloud.",
       "csp": {
         "idea": "Data",
