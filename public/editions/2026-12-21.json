@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-21-daily",
+  "date": "2026-12-21",
+  "coverage": "Nine stories · AI hacking tools, chip export bill, low-power AI chip, anti-scraping font, robotic thumb, self-driving cars, train crowds, quakes, Gaia",
+  "cards": [
+    {
+      "id": "ai-hacking-frameworks",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Cyber agencies warn about AI tools that automate hacking steps",
+      "summary": "Security agencies say criminals are using \"agentic offensive frameworks,\" AI systems first built to help defenders test networks. They do not invent new attacks; they use AI to run existing hacking software through several stages without a person checking each step. Canada's cyber centre says one tool, ARTEX, makes up 46 percent of the AI hacking systems it has detected. The FBI says some ARTEX-assisted hacks took just a few hours.",
+      "whyItMatters": "Experts say the basics still block many of these attacks: keep software updated and turn on two-step login for your accounts.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "The same automation that helps defenders test systems can be misused by attackers, a classic dual-use problem."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (AFP)",
+          "date": "2026-12-21",
+          "url": "https://techxplore.com/news/2026-12-ai-powered-hacking-kits-supercharge.html"
+        }
+      ]
+    },
+    {
+      "id": "senate-chip-export-bill",
+      "type": "news",
+      "category": "Hardware",
+      "headline": "Senate passes bill to tighten exports of advanced AI chips",
+      "summary": "The U.S. Senate unanimously passed the Export Controls Modernization Act, which would require chipmakers to track where their advanced chips end up, to help stop smuggling. It would also give Congress more oversight of AI chip exports and push allies to limit sales of chipmaking equipment to China and other \"countries of concern.\" It becomes law only if the House also passes it.",
+      "whyItMatters": "The powerful chips that train AI are now treated like strategic resources, and tracking where hardware goes is a computing problem in itself.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Laws about who can buy computing hardware shape who can build and run large AI systems."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-21",
+          "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
+        }
+      ]
+    },
+    {
+      "id": "neuromorphic-language-model",
+      "type": "news",
+      "category": "AI",
+      "headline": "Brain-inspired chip runs a language model on 2.5 watts",
+      "summary": "Researchers at UC Santa Cruz ran a language model on Intel's Loihi 2, a neuromorphic chip, meaning one designed to work more like a brain. Their model skips matrix multiplication, the huge number of multiplications most AI models do for every word. The team reports about 100 words per second at 2.5 watts, roughly a nightlight's power, and over 96 percent less energy than similar models on graphics chips. These figures come from the researchers.",
+      "whyItMatters": "AI uses a lot of electricity. Designs that need far less power could let AI run on phones and small devices instead of in big data centers.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Matching software to specialized hardware can change how much energy a computation needs."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (UC Santa Cruz)",
+          "date": "2026-12-18",
+          "url": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html"
+        }
+      ]
+    },
+    {
+      "id": "sans-ai-font",
+      "type": "news",
+      "category": "Creator Tools",
+      "headline": "New font aims to scramble text for AI scrapers, not readers",
+      "summary": "RMIT University and agency TBWA released Sans AI, a free Chrome extension for writers who want to keep their work from being copied by AI scrapers, programs that collect text from the web. It swaps each character for a random hidden code; the font draws the right letters, so people see normal text, but copied raw text comes out scrambled. It can break screen readers and translation tools, and RMIT calls it an intervention, not a solution.",
+      "whyItMatters": "What you see on screen and what a computer stores can be different. That gap can protect writing but can also shut out people who use assistive technology.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Text is stored as numeric character codes; a font only decides how each code is drawn."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (The Conversation)",
+          "date": "2026-12-19",
+          "url": "https://techxplore.com/news/2026-12-machineresistant-font-confounds-ai-crawlers.html"
+        }
+      ]
+    },
+    {
+      "id": "robotic-third-thumb",
+      "type": "news",
+      "category": "Health and Robotics",
+      "headline": "Brain quickly learns to sense through an extra robotic thumb",
+      "summary": "University of Cambridge researchers tested the Third Thumb, a robotic thumb worn on the hand and controlled by pressure sensors under the big toes. In tests with more than 100 people, beginners could judge squishiness and texture through it almost right away, even though it has no touch sensors. After a week of training, brain scans showed the brain treating the thumb more like a real finger. The study appears in Nature Communications.",
+      "whyItMatters": "The results could help designers build prosthetic limbs and brain-computer interfaces that feel more natural to the people using them.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "The device turns input from foot sensors into motor output, a simple input-process-output system."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (University of Cambridge)",
+          "date": "2026-12-21",
+          "url": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html"
+        }
+      ]
+    },
+    {
+      "id": "drivers-near-self-driving-cars",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Review: some drivers take more risks around self-driving cars",
+      "summary": "Researchers at Sweden's Örebro University reviewed 37 earlier studies on how people drive near self-driving cars. Two patterns appeared: drivers struggle to predict the cars or trust them too much, and some cut in front because they expect the cautious car to brake. Other studies found no change or safer driving. The authors say this does not mean self-driving cars will cause more crashes, and their model still needs testing on real traffic data.",
+      "whyItMatters": "Self-driving software must handle human drivers who change their behavior because a robot is nearby, not just follow traffic rules.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "When people know an algorithm behaves cautiously, they may change their own behavior to take advantage of it."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (Örebro University)",
+          "date": "2026-12-18",
+          "url": "https://techxplore.com/news/2026-12-cars-prompt-drivers-greater-road.html"
+        }
+      ]
+    },
+    {
+      "id": "train-platform-waiting",
+      "type": "news",
+      "category": "Data Science",
+      "headline": "Sensors and statistics reveal where people wait on a train platform",
+      "summary": "Researchers at Eindhoven University of Technology used overhead sensors to record anonymous positions of people waiting on a station platform for 60 days. They studied 2,629 snapshots taken just before trains arrived, treating each person as a point. Models borrowed from physics separated two effects: attraction to things like a bench or information board, and people keeping distance from strangers. The models worked better as platforms got more crowded.",
+      "whyItMatters": "Data on where crowds gather can help design safer, less crowded stations, and it shows everyday behavior can be studied with data.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Representing each person as an anonymous point lets a program find patterns while leaving out identifying details."
+      },
+      "sources": [
+        {
+          "name": "Phys.org",
+          "date": "2026-12-21",
+          "url": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html"
+        }
+      ]
+    },
+    {
+      "id": "puerto-rico-earthquakes-ml",
+      "type": "news",
+      "category": "Science",
+      "headline": "Machine learning finds thousands of missed earthquakes near Puerto Rico",
+      "summary": "Southern Methodist University researchers analyzed a year of data from seafloor and land seismometers around Puerto Rico. Their tool, Pick Aggregator, runs several machine learning models side by side and keeps only quake signals that at least two models detect. The catalog lists 8,025 earthquakes, compared with 3,719 in a 2024 U.S. Geological Survey catalog for about the same period. Many of the new ones are small.",
+      "whyItMatters": "A fuller map of earthquakes can improve earthquake and tsunami hazard estimates for the people who live in Puerto Rico.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Requiring two models to agree is a simple way to reduce false alarms when combining several imperfect tools."
+      },
+      "sources": [
+        {
+          "name": "Phys.org",
+          "date": "2026-12-20",
+          "url": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html"
+        }
+      ]
+    },
+    {
+      "id": "gaia-exoplanet-candidates",
+      "type": "news",
+      "category": "Space",
+      "headline": "Gaia data release adds about 4,000 possible planets",
+      "summary": "The Gaia space telescope's fourth data release maps about 2 billion stars and includes about 4,000 new exoplanet candidates, planets outside our solar system that still need confirming. Most were found by measuring tiny wobbles in a star's position caused by a companion's gravity; about 362 were found from dips in starlight. Almost all wobble candidates are bigger than Jupiter, and some may be too massive to count as planets.",
+      "whyItMatters": "Searching billions of measurements for tiny patterns is a data problem, and these candidates give astronomers a list to check with other telescopes.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Gaia's sparse, irregular measurements still revealed patterns when analyzed across a huge dataset."
+      },
+      "sources": [
+        {
+          "name": "Phys.org (The Conversation)",
+          "date": "2026-12-20",
+          "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html"
+        }
+      ]
+    }
+  ]
+}
