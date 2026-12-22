@@ -1,177 +1,183 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-21-daily",
-  "date": "2026-12-21",
-  "coverage": "Nine stories · AI hacking tools, chip export bill, low-power AI chip, anti-scraping font, robotic thumb, self-driving cars, train crowds, quakes, Gaia",
+  "editionId": "2026-12-22-daily",
+  "date": "2026-12-22",
+  "coverage": "Nine stories · Starship, AI scam-baiters, iPhone patch, Tidal AI ban, Epic AI rule, muscle sensor, flood AI, GPS-free navigation, quantum-safe codes",
   "cards": [
     {
-      "id": "ai-hacking-frameworks",
+      "id": "starship-flight-16-booster-catch",
       "type": "news",
-      "category": "Cybersecurity",
-      "headline": "Cyber agencies warn about AI tools that automate hacking steps",
-      "summary": "Security agencies say criminals are using \"agentic offensive frameworks,\" AI systems first built to help defenders test networks. They do not invent new attacks; they use AI to run existing hacking software through several stages without a person checking each step. Canada's cyber centre says one tool, ARTEX, makes up 46 percent of the AI hacking systems it has detected. The FBI says some ARTEX-assisted hacks took just a few hours.",
-      "whyItMatters": "Experts say the basics still block many of these attacks: keep software updated and turn on two-step login for your accounts.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "The same automation that helps defenders test systems can be misused by attackers, a classic dual-use problem."
-      },
+      "category": "Space",
+      "headline": "SpaceX catches Starship booster on flight 16; ship catch still ahead",
+      "summary": "SpaceX launched its 16th Starship test flight from Texas on Monday, December 21. Minutes later, the launch tower's mechanical arms caught the returning Super Heavy booster, which was lost in the Gulf of Mexico on the previous flight. The upper stage reached orbit and released 24 Starlink internet satellites. SpaceX plans to try catching that ship on Tuesday, only if all systems look good. As of this edition, that catch had not happened.",
+      "whyItMatters": "NASA is paying SpaceX for a version of Starship to land astronauts on the Moon, so each test matters for Artemis. SpaceX says catching both stages would be the first full recovery of an orbital rocket.",
       "sources": [
         {
-          "name": "Tech Xplore (AFP)",
+          "name": "Phys.org (AP)",
+          "date": "2026-12-22",
+          "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html"
+        },
+        {
+          "name": "Engadget",
           "date": "2026-12-21",
-          "url": "https://techxplore.com/news/2026-12-ai-powered-hacking-kits-supercharge.html"
+          "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
         }
       ]
     },
     {
-      "id": "senate-chip-export-bill",
+      "id": "ai-scam-baiting-agents",
       "type": "news",
-      "category": "Hardware",
-      "headline": "Senate passes bill to tighten exports of advanced AI chips",
-      "summary": "The U.S. Senate unanimously passed the Export Controls Modernization Act, which would require chipmakers to track where their advanced chips end up, to help stop smuggling. It would also give Congress more oversight of AI chip exports and push allies to limit sales of chipmaking equipment to China and other \"countries of concern.\" It becomes law only if the House also passes it.",
-      "whyItMatters": "The powerful chips that train AI are now treated like strategic resources, and tracking where hardware goes is a computing problem in itself.",
+      "category": "Cybersecurity",
+      "headline": "AI 'scam-baiting' chatbots expose scammers' tricks and accounts",
+      "summary": "The Associated Press and fraud-prevention company ForenSwiss built three human-supervised AI chatbots posing as an 82-year-old, a retired principal and an Army veteran, then let suspected scammers contact them. Over nine months, more than 100 apparent scammers approached the veteran persona alone. The project surfaced 51 crypto wallet addresses and 144 Telegram accounts, and Meta blocked several accounts. The bots were not allowed to pay anyone.",
+      "whyItMatters": "The scams followed patterns: friendly chats, then urgent stories, then requests for crypto or gift cards. Knowing that pattern can help you protect yourself and your family.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Laws about who can buy computing hardware shape who can build and run large AI systems."
+        "connection": "One company says it runs about 500,000 scam-baiting AI agents; automation lets defenders work at the same scale as attackers."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (AP)",
+          "date": "2026-12-21",
+          "url": "https://techxplore.com/news/2026-12-dorothy-karen-travis-ai-agents.html"
+        }
+      ]
+    },
+    {
+      "id": "apple-ios-27-3-1-security-fix",
+      "type": "news",
+      "category": "Privacy and Security",
+      "headline": "Apple patches iPhone flaw possibly used in targeted attacks",
+      "summary": "Apple released iOS and iPadOS 27.3.1 on December 21 for iPhone 11 and later. The main fix is in MobileBackup, the backup feature, where a specially crafted database file could let an attacker run their own code. Apple says it is aware of a report that the flaw may have been exploited in an \"extremely sophisticated attack\" against specific people on versions before iOS 27.3. Other fixes address traffic interception and IP address leaks.",
+      "whyItMatters": "Attacks this targeted are rare for ordinary users, but a fix only protects devices that install it. Turning on automatic updates is one of the simplest security habits.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Software updates patch vulnerabilities: mistakes in code that attackers can use to make a system do something it was never designed to do."
+      },
+      "sources": [
+        {
+          "name": "Apple Support",
+          "date": "2026-12-21",
+          "url": "https://support.apple.com/en-us/150281"
+        },
+        {
+          "name": "Engadget",
+          "date": "2026-12-21",
+          "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/"
+        }
+      ]
+    },
+    {
+      "id": "tidal-ai-music-ban",
+      "type": "news",
+      "category": "Music and Streaming",
+      "headline": "Tidal removes fully AI-generated songs from its music service",
+      "summary": "Since December 9, streaming service Tidal has banned fully AI-generated tracks and expects to remove about 29 million songs already in its catalog. Tidal says 43 percent of tracks delivered over a recent three-month period were entirely AI-made, and 96 percent of identified AI tracks got no streams. It still allows AI-assisted music and finds AI songs with audio detection plus distributor information. Deezer labels AI tracks instead of banning them.",
+      "whyItMatters": "Telling AI-made from human-made music is hard. Tidal admits a musician who uses their own voice with an AI tool could still be flagged, so detection errors can affect real artists.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Generative AI made songs cheap to produce at huge scale, forcing platforms to choose between labeling, filtering or banning them."
+      },
+      "sources": [
+        {
+          "name": "Phys.org (The Conversation)",
+          "date": "2026-12-21",
+          "url": "https://phys.org/news/2026-12-streaming-platforms-tidal-ai-music.html"
+        }
+      ]
+    },
+    {
+      "id": "epic-games-ai-training-terms",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "Epic Games bans using its games' content to train AI",
+      "summary": "Epic Games updated its terms of service so players may not use code or content taken from its games, such as Fortnite, to train generative AI programs. The rule does not cover Unreal Engine or the Epic Games Store. CEO Tim Sweeney says Fortnite mixes Epic's work with outside brands' and creators' content, while Epic's public engine code can still be used. The terms take effect January 21, and it is unclear how Epic will enforce them.",
+      "whyItMatters": "Training data is valuable, and companies are deciding who may use what they make. The new terms also make a parent or guardian responsible for everything done on a minor's account, including purchases.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Terms of service are one way creators try to control how their content and data are used, including as AI training data."
       },
       "sources": [
         {
           "name": "Engadget",
           "date": "2026-12-21",
-          "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
+          "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/"
         }
       ]
     },
     {
-      "id": "neuromorphic-language-model",
+      "id": "wearable-muscle-sensor-eim",
       "type": "news",
-      "category": "AI",
-      "headline": "Brain-inspired chip runs a language model on 2.5 watts",
-      "summary": "Researchers at UC Santa Cruz ran a language model on Intel's Loihi 2, a neuromorphic chip, meaning one designed to work more like a brain. Their model skips matrix multiplication, the huge number of multiplications most AI models do for every word. The team reports about 100 words per second at 2.5 watts, roughly a nightlight's power, and over 96 percent less energy than similar models on graphics chips. These figures come from the researchers.",
-      "whyItMatters": "AI uses a lot of electricity. Designs that need far less power could let AI run on phones and small devices instead of in big data centers.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Matching software to specialized hardware can change how much energy a computation needs."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (UC Santa Cruz)",
-          "date": "2026-12-18",
-          "url": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html"
-        }
-      ]
-    },
-    {
-      "id": "sans-ai-font",
-      "type": "news",
-      "category": "Creator Tools",
-      "headline": "New font aims to scramble text for AI scrapers, not readers",
-      "summary": "RMIT University and agency TBWA released Sans AI, a free Chrome extension for writers who want to keep their work from being copied by AI scrapers, programs that collect text from the web. It swaps each character for a random hidden code; the font draws the right letters, so people see normal text, but copied raw text comes out scrambled. It can break screen readers and translation tools, and RMIT calls it an intervention, not a solution.",
-      "whyItMatters": "What you see on screen and what a computer stores can be different. That gap can protect writing but can also shut out people who use assistive technology.",
+      "category": "Health and Wearables",
+      "headline": "Wearable sensor tracks what calf muscles are doing while walking",
+      "summary": "Georgia Tech researchers tested electrical impedance myography, which sends a very small electric current through muscle and measures how the tissue responds. They placed a custom sensor on the calves of 10 healthy adults and compared its readings with ultrasound images and force measurements. The signal tracked muscle fiber length and activation, not how hard the muscle pulled, including over each stride on a treadmill. The study appears in Science Robotics.",
+      "whyItMatters": "Low-cost, low-power muscle sensors could help exoskeletons and prosthetic limbs respond to the wearer's body. Faster versions are still needed for real-time everyday use.",
       "csp": {
         "idea": "Data",
-        "connection": "Text is stored as numeric character codes; a font only decides how each code is drawn."
+        "connection": "The team checked a new, cheaper sensor against ultrasound, a trusted measurement, to learn what its data actually represents."
       },
       "sources": [
         {
-          "name": "Tech Xplore (The Conversation)",
-          "date": "2026-12-19",
-          "url": "https://techxplore.com/news/2026-12-machineresistant-font-confounds-ai-crawlers.html"
-        }
-      ]
-    },
-    {
-      "id": "robotic-third-thumb",
-      "type": "news",
-      "category": "Health and Robotics",
-      "headline": "Brain quickly learns to sense through an extra robotic thumb",
-      "summary": "University of Cambridge researchers tested the Third Thumb, a robotic thumb worn on the hand and controlled by pressure sensors under the big toes. In tests with more than 100 people, beginners could judge squishiness and texture through it almost right away, even though it has no touch sensors. After a week of training, brain scans showed the brain treating the thumb more like a real finger. The study appears in Nature Communications.",
-      "whyItMatters": "The results could help designers build prosthetic limbs and brain-computer interfaces that feel more natural to the people using them.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "The device turns input from foot sensors into motor output, a simple input-process-output system."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (University of Cambridge)",
+          "name": "Tech Xplore (Georgia Tech)",
           "date": "2026-12-21",
-          "url": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html"
+          "url": "https://techxplore.com/news/2026-12-wearable-sensor-muscles-hard.html"
         }
       ]
     },
     {
-      "id": "drivers-near-self-driving-cars",
-      "type": "news",
-      "category": "Transportation",
-      "headline": "Review: some drivers take more risks around self-driving cars",
-      "summary": "Researchers at Sweden's Örebro University reviewed 37 earlier studies on how people drive near self-driving cars. Two patterns appeared: drivers struggle to predict the cars or trust them too much, and some cut in front because they expect the cautious car to brake. Other studies found no change or safer driving. The authors say this does not mean self-driving cars will cause more crashes, and their model still needs testing on real traffic data.",
-      "whyItMatters": "Self-driving software must handle human drivers who change their behavior because a robot is nearby, not just follow traffic rules.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "When people know an algorithm behaves cautiously, they may change their own behavior to take advantage of it."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (Örebro University)",
-          "date": "2026-12-18",
-          "url": "https://techxplore.com/news/2026-12-cars-prompt-drivers-greater-road.html"
-        }
-      ]
-    },
-    {
-      "id": "train-platform-waiting",
+      "id": "bayflood-dashcam-flooding",
       "type": "news",
       "category": "Data Science",
-      "headline": "Sensors and statistics reveal where people wait on a train platform",
-      "summary": "Researchers at Eindhoven University of Technology used overhead sensors to record anonymous positions of people waiting on a station platform for 60 days. They studied 2,629 snapshots taken just before trains arrived, treating each person as a point. Models borrowed from physics separated two effects: attraction to things like a bench or information board, and people keeping distance from strangers. The models worked better as platforms got more crowded.",
-      "whyItMatters": "Data on where crowds gather can help design safer, less crowded stations, and it shows everyday behavior can be studied with data.",
+      "headline": "AI scans dashcam photos to find flooding that sensors missed",
+      "summary": "Cornell researchers built BayFlood, which uses an AI model to flag dashcam images showing water deeper than about 1 foot, then combines those flags with statistics and other flood data. They tested it on over 1.4 million images from New York City and San Francisco-area storms. For one 2023 New York storm, it found high-flood areas home to about 100,000 people with no flood sensors, 311 flood reports or predicted flooding. The study is in Nature Communications.",
+      "whyItMatters": "Higher-income areas filed more flood reports to the city's 311 line even with similar flooding, so relying on reports alone can overlook neighborhoods. The authors note dashcam data also raises privacy concerns.",
       "csp": {
         "idea": "Data",
-        "connection": "Representing each person as an anonymous point lets a program find patterns while leaving out identifying details."
+        "connection": "Data collected only when people choose to report something can be biased; combining several data sources helps fill the gaps."
       },
       "sources": [
         {
-          "name": "Phys.org",
+          "name": "Phys.org (Cornell University)",
           "date": "2026-12-21",
-          "url": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html"
+          "url": "https://phys.org/news/2026-12-ai-dashcam-footage-overlooked-york.html"
         }
       ]
     },
     {
-      "id": "puerto-rico-earthquakes-ml",
+      "id": "quantum-magnetic-navigation",
       "type": "news",
-      "category": "Science",
-      "headline": "Machine learning finds thousands of missed earthquakes near Puerto Rico",
-      "summary": "Southern Methodist University researchers analyzed a year of data from seafloor and land seismometers around Puerto Rico. Their tool, Pick Aggregator, runs several machine learning models side by side and keeps only quake signals that at least two models detect. The catalog lists 8,025 earthquakes, compared with 3,719 in a 2024 U.S. Geological Survey catalog for about the same period. Many of the new ones are small.",
-      "whyItMatters": "A fuller map of earthquakes can improve earthquake and tsunami hazard estimates for the people who live in Puerto Rico.",
+      "category": "Hardware",
+      "headline": "Diamond quantum sensor could help aircraft navigate without GPS",
+      "summary": "MIT Lincoln Laboratory built a sensor from specially engineered diamond that measures both the strength and direction of Earth's magnetic field. A navigation system compares those readings with a stored magnetic map to estimate position, with no GPS signal needed. In 2022 flight tests, it worked where field strength barely changes and was about twice as accurate as strength-only sensors in typical areas. It is still being integrated into aircraft.",
+      "whyItMatters": "GPS signals can be jammed or blocked; in 2022, GPS disruptions at the Dallas and Denver airports each lasted more than a day. A backup that needs no outside signal could make travel more reliable.",
       "csp": {
         "idea": "Algorithms and Programming",
-        "connection": "Requiring two models to agree is a simple way to reduce false alarms when combining several imperfect tools."
+        "connection": "Finding position by matching readings to a stored map is a search problem: find the map location that best fits the data."
       },
       "sources": [
         {
-          "name": "Phys.org",
-          "date": "2026-12-20",
-          "url": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html"
+          "name": "Tech Xplore (MIT Lincoln Laboratory)",
+          "date": "2026-12-21",
+          "url": "https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html"
         }
       ]
     },
     {
-      "id": "gaia-exoplanet-candidates",
-      "type": "news",
-      "category": "Space",
-      "headline": "Gaia data release adds about 4,000 possible planets",
-      "summary": "The Gaia space telescope's fourth data release maps about 2 billion stars and includes about 4,000 new exoplanet candidates, planets outside our solar system that still need confirming. Most were found by measuring tiny wobbles in a star's position caused by a companion's gravity; about 362 were found from dips in starlight. Almost all wobble candidates are bigger than Jupiter, and some may be too massive to count as planets.",
-      "whyItMatters": "Searching billions of measurements for tiny patterns is a data problem, and these candidates give astronomers a list to check with other telescopes.",
+      "id": "csp-post-quantum-encryption",
+      "type": "concept",
+      "category": "CSP in the Wild",
+      "headline": "Why experts want encryption ready for quantum computers",
+      "summary": "Much of today's internet encryption relies on math problems, like factoring huge numbers, that a large quantum computer could solve efficiently. Post-quantum cryptography uses different problems, such as finding nearby points in lattices with hundreds of dimensions, that are believed hard even for quantum computers. On December 2, the NSA advised switching now, partly because attackers can save encrypted data today and try to decrypt it later.",
+      "whyItMatters": "University of Michigan computer scientist Chris Peikert says a significant share of internet traffic already uses these methods, and there is no current sign they will be broken.",
       "csp": {
-        "idea": "Data",
-        "connection": "Gaia's sparse, irregular measurements still revealed patterns when analyzed across a huge dataset."
+        "idea": "Impact of Computing",
+        "connection": "Encryption keeps data private only as long as the math behind it stays too hard for any available computer to solve."
       },
       "sources": [
         {
-          "name": "Phys.org (The Conversation)",
-          "date": "2026-12-20",
-          "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html"
+          "name": "Tech Xplore (University of Michigan)",
+          "date": "2026-12-21",
+          "url": "https://techxplore.com/news/2026-12-fuss-quantum-cryptography.html"
         }
       ]
     }
