@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-24-daily",
+  "date": "2026-12-24",
+  "coverage": "Nine stories · Roblox settlement, Cybercab, battery noodle, recovery app, robot touch, encryption test, corners, Curiosity, Turing",
+  "cards": [
+    {
+      "id": "roblox-texas-settlement",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "Roblox agrees to stronger child-safety rules in $75 million settlement",
+      "summary": "Roblox will pay Texas $75 million to settle a lawsuit the state's attorney general filed in November 2025, accusing the platform of exposing children to harmful content and adults seeking to exploit them. According to Reuters, as cited by Engadget, Roblox must improve age checks, limit communication between kids and adults, set default screen-time limits for children under 13 and expand parental controls. The report does not say whether Roblox admitted wrongdoing.",
+      "whyItMatters": "Many students use Roblox. Rules like these show how laws and lawsuits can change the default settings of the apps people use every day.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Age checks and default settings are design choices that balance user safety, privacy and convenience."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-24",
+          "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
+        }
+      ]
+    },
+    {
+      "id": "tesla-cybercab-first-customer",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Tesla delivers its first self-driving Cybercab to a private owner",
+      "summary": "Tesla delivered its first Cybercab, a car with no steering wheel or pedals, to an outside customer: the founder of a Tesla owners club in Austin, Texas. The owner posted video of the car driving itself to his house; Elon Musk wrote that \"it delivered itself.\" The car costs $29,990 plus a $299-a-month autonomy subscription. It works only inside Tesla's geofenced robotaxi zones in parts of Texas and Tampa, and it must drive to a Tesla Supercharger site to charge.",
+      "whyItMatters": "Self-driving software is moving from company test fleets to individual owners. Its limits, such as operating only in approved zones, show how much the technology still depends on its surroundings.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "A geofence is a virtual boundary set by location data; software allows the car to drive only inside it."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-24",
+          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
+        }
+      ]
+    },
+    {
+      "id": "edible-battery-noodle",
+      "type": "news",
+      "category": "Health Technology",
+      "headline": "Swallowable 'noodle' battery powers medical devices in animal tests",
+      "summary": "Fudan University researchers in China made a bendable battery about 5 cm long and 1 mm thick from zinc and gold particles in a gel of gelatin and alginate, a seaweed-based material. After it is swallowed, magnets help it attach to a device in the digestive tract, and it makes electricity from body fluids for about 24 hours before breaking down. It powered test pacemakers in rats and gut devices in pigs. It has not been tested in people. The study is in Science.",
+      "whyItMatters": "Medical implants often need surgery to replace dead batteries. A swallow-to-recharge design could avoid that, though the researchers say long-term safety studies are still needed.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Every computing device, including ones inside the body, needs a reliable power source; energy limits shape what a device can do."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (Fudan University study)",
+          "date": "2026-12-23",
+          "url": "https://techxplore.com/news/2026-12-swallowing-edible-battery-noodle-day.html"
+        }
+      ]
+    },
+    {
+      "id": "surgerypal-teen-recovery-app",
+      "type": "news",
+      "category": "Health and Apps",
+      "headline": "Seattle-led trial finds free app helps teens recover after spine surgery",
+      "summary": "Seattle Children's Research Institute tested SurgeryPal, a phone app that teaches skills for handling pain, stress and sleep. In a trial of 430 teens aged 12 to 18 having spinal fusion surgery for scoliosis, those who had online education before surgery and used the app afterward had less pain interfering with school and activities. At three months, 3% in that group had chronic pain, compared with 10% who got online education only. The study is in the journal Pain.",
+      "whyItMatters": "A well-designed app can extend care from the hospital to home. The app is free and stores no personal information, but so far it is available only in English.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A randomized trial compares groups assigned by chance, so differences in outcomes can be linked to the app rather than to who chose it."
+      },
+      "sources": [
+        {
+          "name": "Medical Xpress (Seattle Children's)",
+          "date": "2026-12-23",
+          "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
+        }
+      ]
+    },
+    {
+      "id": "moireskin-robot-fingertips",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "Inflatable robot fingertips feel a strawberry without crushing it",
+      "summary": "University of Michigan researchers built MoiréSkin, an air-filled robot fingertip with two striped see-through layers and a camera inside. Pressing it bends the wavy moiré patterns the stripes create, and software turns those changes into force readings. The team reports sensing forces as small as 3.78 millinewtons. In demonstrations, a gripper held a strawberry gently and tightened its grip on a glass as it filled with water.",
+      "whyItMatters": "Robots still struggle with soft or delicate objects. A sense of touch could help future robots in kitchens, farms or hospitals, though these were early lab demonstrations.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A camera turns touch into images, and software converts changes in the stripe patterns into numbers for force and position."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (University of Michigan)",
+          "date": "2026-12-23",
+          "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html"
+        }
+      ]
+    },
+    {
+      "id": "post-quantum-masking-backfires",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Chip test finds a security defense made an encryption attack easier",
+      "summary": "Post-quantum cryptography is encryption designed to resist future quantum computers. Researchers at DGIST in South Korea tested HQC, an algorithm chosen by the U.S. standards agency NIST, on a small chip. Secret key information leaked through tiny changes in the chip's power use. A protective technique proposed in 2025 made their attack succeed consistently, compared with almost never without it. The test used one chip platform.",
+      "whyItMatters": "Strong math is not enough: how encryption runs on real hardware matters too. Finding weaknesses now helps fix them before the new standards are widely used.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Security testing looks for unintended ways information can leak, including physical signals like power use, not just the code itself."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (DGIST)",
+          "date": "2026-12-22",
+          "url": "https://techxplore.com/news/2026-12-defense-generation-encryption-easier-chip.html"
+        }
+      ]
+    },
+    {
+      "id": "soccer-corner-kick-data",
+      "type": "news",
+      "category": "Sports Technology",
+      "headline": "Data from 3,238 corner kicks reveals three soccer danger zones",
+      "summary": "A researcher at Bulgaria's National Sports Academy coded 13 details, such as the ball's curve and where it was first touched, for 3,238 corners from English and Bulgarian top-league matches. Overall, 11.2% led to a goal or shot on target. Deliveries into three zones did best, at 17.4% to 24.1%. Simple corners beat set plays: success fell from 11.7% with no setup passes to 6% with three or more. The study is in PLOS One.",
+      "whyItMatters": "Coaches can use data instead of guesswork to plan set plays. The study shows patterns, not proof that a tactic causes goals.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Turning video into coded categories creates a dataset that can be searched for patterns, but correlation does not prove causation."
+      },
+      "sources": [
+        {
+          "name": "Phys.org (PLOS One study)",
+          "date": "2026-12-23",
+          "url": "https://phys.org/news/2026-12-soccer-players-corner-danger-zones.html"
+        }
+      ]
+    },
+    {
+      "id": "curiosity-longest-mars-mission",
+      "type": "news",
+      "category": "Space",
+      "headline": "NASA's Curiosity becomes the longest-operating Mars surface mission",
+      "summary": "On December 23, NASA's Curiosity rover reached its 5,112th Martian day, one more than the Opportunity rover, according to NASA. Curiosity landed in Gale Crater in 2012 and has climbed about 1 kilometer up Mount Sharp. To mark the milestone, it took its first selfie in five years, stitched together on Earth mostly from 57 arm-camera images. Engineers limited the arm's movements to reduce wear on its aging brakes.",
+      "whyItMatters": "Keeping a 14-year-old robot working millions of kilometers away takes careful planning by engineers on Earth, who must work around worn parts they can never repair.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A panorama is built by combining many smaller digital images into one, a common technique in image processing."
+      },
+      "sources": [
+        {
+          "name": "Phys.org (NASA)",
+          "date": "2026-12-23",
+          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html"
+        }
+      ]
+    },
+    {
+      "id": "turing-patterns-gel",
+      "type": "news",
+      "category": "Science and CS History",
+      "headline": "Chemists build Alan Turing's 1952 pattern theory into a gel",
+      "summary": "In 1952, computing pioneer Alan Turing proposed that two chemicals, one that boosts its own production and a faster-spreading one that blocks it, could create stripes and spots like a tiger's. Weizmann Institute chemists in Israel designed molecules that form these dots, stripes and nets in a soft gel. Math models built with Hungarian collaborators predicted how to change the patterns. The work so far is flat, not 3D. The study is in Nature Communications.",
+      "whyItMatters": "Turing is famous for ideas behind modern computers, but his math also explains patterns in nature. Simple rules repeated over and over can create complex designs.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Simple rules applied repeatedly can produce complex results, which is why scientists test such ideas with computer simulations."
+      },
+      "sources": [
+        {
+          "name": "Phys.org (Weizmann Institute)",
+          "date": "2026-12-23",
+          "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html"
+        }
+      ]
+    }
+  ]
+}

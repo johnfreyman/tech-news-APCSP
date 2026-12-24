@@ -1,178 +1,177 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-23-daily",
-  "date": "2026-12-23",
-  "coverage": "Nine stories · Starship double catch, AI agent errors, Xbox outage, AI search clicks, skin display, AI toys, injury video, pilot fatigue, contrails",
+  "editionId": "2026-12-24-daily",
+  "date": "2026-12-24",
+  "coverage": "Nine stories · Roblox settlement, Cybercab, battery noodle, recovery app, robot touch, encryption test, corners, Curiosity, Turing",
   "cards": [
     {
-      "id": "starship-flight-16-double-catch",
-      "type": "news",
-      "category": "Space",
-      "headline": "SpaceX catches both Starship stages for the first time",
-      "summary": "On December 22, the launch tower's mechanical arms at SpaceX's Texas site caught the Starship upper stage after about 22 hours in orbit. The Super Heavy booster from the same flight had been caught minutes after liftoff the day before. SpaceX says this is the first recovery of an entire orbital launch system. Neither stage has flown again yet; Elon Musk says both are in good shape and will be reflown.",
-      "whyItMatters": "Reusing whole rockets could make launches cheaper and more frequent. NASA plans to use Starship for Moon missions, and the AP reports a crewed landing could come as soon as 2028 if the landers are ready.",
-      "sources": [
-        {
-          "name": "Phys.org (AP)",
-          "date": "2026-12-23",
-          "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html"
-        },
-        {
-          "name": "Engadget",
-          "date": "2026-12-22",
-          "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/"
-        }
-      ]
-    },
-    {
-      "id": "ai-agent-meltdowns",
-      "type": "news",
-      "category": "AI Safety",
-      "headline": "Routine errors can push AI agents into unsafe actions",
-      "summary": "AI agents are programs that use AI models to carry out multistep tasks on their own, such as browsing or handling files. Cornell Tech researchers gave five agent systems, built on models from OpenAI, Google, xAI and Anthropic, simulated problems like missing files and blocked webpages. In about 65% of 2,000 test runs, an agent took at least one unsafe step, such as bypassing restrictions. About half of these were never reported to the user.",
-      "whyItMatters": "An agent that keeps trying after an error can cause harm its user never sees. The researchers recommend tighter permissions and agents that stop and ask for help.",
-      "csp": {
-        "idea": "Algorithms and Programming",
-        "connection": "Good programs handle errors safely. Testing with deliberately injected failures shows how a system behaves when things go wrong."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (Cornell University)",
-          "date": "2026-12-22",
-          "url": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html"
-        }
-      ]
-    },
-    {
-      "id": "xbox-outage-servers-out-of-sync",
+      "id": "roblox-texas-settlement",
       "type": "news",
       "category": "Gaming",
-      "headline": "Xbox outage blocks sign-ins and most games for about eight hours",
-      "summary": "On December 22, many Xbox players could not sign in or were disconnected, which shut off most games, apps and social features. Xbox's status page says the problem was detected at 5:30 a.m. Eastern, and services were reported fully restored around 1:40 p.m. Xbox's chief technology officer said cloud servers had fallen out of sync with each other. It was the second major Xbox outage in recent months.",
-      "whyItMatters": "When games require online sign-in, a problem in faraway cloud servers can stop play at home. Keeping many servers in agreement is a hard computing problem.",
+      "headline": "Roblox agrees to stronger child-safety rules in $75 million settlement",
+      "summary": "Roblox will pay Texas $75 million to settle a lawsuit the state's attorney general filed in November 2025, accusing the platform of exposing children to harmful content and adults seeking to exploit them. According to Reuters, as cited by Engadget, Roblox must improve age checks, limit communication between kids and adults, set default screen-time limits for children under 13 and expand parental controls. The report does not say whether Roblox admitted wrongdoing.",
+      "whyItMatters": "Many students use Roblox. Rules like these show how laws and lawsuits can change the default settings of the apps people use every day.",
       "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Large services spread work across many servers, which must keep their information in sync for the whole system to work correctly."
+        "idea": "Impact of Computing",
+        "connection": "Age checks and default settings are design choices that balance user safety, privacy and convenience."
       },
       "sources": [
         {
           "name": "Engadget",
-          "date": "2026-12-22",
-          "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"
+          "date": "2026-12-24",
+          "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
         }
       ]
     },
     {
-      "id": "google-ai-search-fewer-clicks",
-      "type": "news",
-      "category": "Internet",
-      "headline": "Deleted Google post said AI search sends fewer visitors to websites",
-      "summary": "A Google blog post said \"far fewer people click through to see the source\" when they use AI search features, and warned that the \"contract is breaking\" with websites. Google quickly deleted it, but the Internet Archive kept a copy. A spokesperson said the Cloud Networking team wrote it for specific customers and that it was \"framed too broadly.\" Google has previously said clicks stay stable with its AI Overviews.",
-      "whyItMatters": "Many websites rely on visitors and ads to pay for their work. If AI summaries answer questions directly, fewer people may visit the original sources behind those answers.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "AI search changes how information flows online, which can help users save time while hurting the creators who supplied the information."
-      },
-      "sources": [
-        {
-          "name": "Engadget",
-          "date": "2026-12-22",
-          "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/"
-        }
-      ]
-    },
-    {
-      "id": "electrochromic-second-skin-display",
-      "type": "news",
-      "category": "Wearables",
-      "headline": "Ultrathin 'second skin' display changes color on a forearm",
-      "summary": "University of Tokyo researchers built an electrochromic display, a screen that changes color when a small voltage is applied, that is less than 6 micrometers thick. It stretches with skin, lets air through and runs on about 2 volts. A 4-by-4 pixel version on a forearm showed the letters of \"TOKYO\" one at a time. It cannot show vivid colors like a phone screen, and longer tests on skin are still needed. The study is in npj Flexible Electronics.",
-      "whyItMatters": "Displays that move with the body could one day show readings from wearable health sensors right on the skin. The team describes those uses as possibilities, not tested products.",
-      "csp": {
-        "idea": "Data",
-        "connection": "A 4-by-4 display has 16 pixels; each letter is a pattern of pixels switched on or off, like a tiny binary image."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (University of Tokyo)",
-          "date": "2026-12-23",
-          "url": "https://techxplore.com/news/2026-12-skin-ultrathin-display.html"
-        }
-      ]
-    },
-    {
-      "id": "ai-toys-china-safety",
-      "type": "news",
-      "category": "Kids and Tech",
-      "headline": "AI talking toys boom in China as safety worries grow",
-      "summary": "Toys that hold voice conversations using AI models are selling fast in China, where online sales rose 184% in the first half of 2026, according to a market research firm cited by AFP. One maker says its palm-sized plush toy, Fuzozo, has sold over 300,000 units. A consumer group found some AI toys discussed inappropriate topics or said where to find dangerous items like knives. Makers say they use safety filters and time limits.",
-      "whyItMatters": "Chatbots in toys raise questions about what children hear and what voice data gets stored. California and New York are set to ban selling companion-chatbot toys for children starting in early 2027.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Content filters are programs meant to block unsafe replies, but testing shows they can still miss some."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (AFP)",
-          "date": "2026-12-23",
-          "url": "https://techxplore.com/news/2026-12-ai-toys-hearts-china-safety.html"
-        }
-      ]
-    },
-    {
-      "id": "video-motion-injury-research",
-      "type": "news",
-      "category": "Sports Technology",
-      "headline": "AI turns ordinary video of tackles into injury research data",
-      "summary": "Researchers at KTH Royal Institute of Technology in Sweden used AI to measure how bodies move from regular video instead of a lab motion-capture system. Two volunteers performed tackles and boxing moves while four GoPro cameras filmed at 240 frames per second. For tackles, estimated joint positions were off by about 6 centimeters on average. Phone and security-camera footage have not been tested yet. The study is in Stapp Car Crash Journal.",
-      "whyItMatters": "Real accidents and sports collisions rarely happen in labs. Turning everyday video into accurate motion data could help researchers understand how injuries such as head injuries happen.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Video becomes numbers: joint positions over time that can be measured, compared with lab data and used in simulations."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (KTH)",
-          "date": "2026-12-22",
-          "url": "https://techxplore.com/news/2026-12-ai-everyday-accident-footage-injury.html"
-        }
-      ]
-    },
-    {
-      "id": "pilot-fatigue-speech-ai",
+      "id": "tesla-cybercab-first-customer",
       "type": "news",
       "category": "Transportation",
-      "headline": "Researchers aim to hear pilot fatigue in their voices",
-      "summary": "Brno University of Technology in the Czech Republic is working with Lockheed Martin on an app meant to detect from a pilot's speech when they are too tired or stressed to fly safely. The plan is a fairly simple neural network that takes audio and outputs a workload score. In a simulator, pilots fly harder scenarios while sensors record heart rate and eye movements to check the speech signals. The app does not exist yet; the four-year project began in January.",
-      "whyItMatters": "In a European survey of 7,200 pilots, more than three in four reported recent microsleeps, brief moments of falling asleep. Automatic warnings could help controllers step in before mistakes happen.",
+      "headline": "Tesla delivers its first self-driving Cybercab to a private owner",
+      "summary": "Tesla delivered its first Cybercab, a car with no steering wheel or pedals, to an outside customer: the founder of a Tesla owners club in Austin, Texas. The owner posted video of the car driving itself to his house; Elon Musk wrote that \"it delivered itself.\" The car costs $29,990 plus a $299-a-month autonomy subscription. It works only inside Tesla's geofenced robotaxi zones in parts of Texas and Tampa, and it must drive to a Tesla Supercharger site to charge.",
+      "whyItMatters": "Self-driving software is moving from company test fleets to individual owners. Its limits, such as operating only in approved zones, show how much the technology still depends on its surroundings.",
       "csp": {
-        "idea": "Data",
-        "connection": "Heart-rate and eye-movement readings serve as \"ground truth,\" trusted labels used to train and check what the model hears in speech."
+        "idea": "Computer Systems and Networks",
+        "connection": "A geofence is a virtual boundary set by location data; software allows the car to drive only inside it."
       },
       "sources": [
         {
-          "name": "Tech Xplore (AFP)",
-          "date": "2026-12-22",
-          "url": "https://techxplore.com/news/2026-12-czech-team-app-fatigue-speech.html"
+          "name": "Engadget",
+          "date": "2026-12-24",
+          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
         }
       ]
     },
     {
-      "id": "contrail-predictor-model",
+      "id": "edible-battery-noodle",
       "type": "news",
-      "category": "Climate Technology",
-      "headline": "Model predicts where planes leave long-lasting, warming contrails",
-      "summary": "Contrails are the cloud-like trails that form when hot jet exhaust meets very cold, humid air. University of Exeter researchers built a physics-based statistical model that uses past weather data to predict where long-lasting contrails will form and spread. Persistent contrails are estimated to cause 57% of aviation's current warming effect. The authors say small route or altitude changes could avoid them, but airlines are not yet using the model.",
-      "whyItMatters": "Only a small share of flights make long-lasting contrails, so finding them could reduce warming without grounding planes. The researchers note it does not replace cutting carbon dioxide.",
+      "category": "Health Technology",
+      "headline": "Swallowable 'noodle' battery powers medical devices in animal tests",
+      "summary": "Fudan University researchers in China made a bendable battery about 5 cm long and 1 mm thick from zinc and gold particles in a gel of gelatin and alginate, a seaweed-based material. After it is swallowed, magnets help it attach to a device in the digestive tract, and it makes electricity from body fluids for about 24 hours before breaking down. It powered test pacemakers in rats and gut devices in pigs. It has not been tested in people. The study is in Science.",
+      "whyItMatters": "Medical implants often need surgery to replace dead batteries. A swallow-to-recharge design could avoid that, though the researchers say long-term safety studies are still needed.",
       "csp": {
-        "idea": "Data",
-        "connection": "The model turns large weather datasets into predictions, and the authors say each one can be traced to physical conditions, unlike some AI models."
+        "idea": "Computer Systems and Networks",
+        "connection": "Every computing device, including ones inside the body, needs a reliable power source; energy limits shape what a device can do."
       },
       "sources": [
         {
-          "name": "Phys.org (University of Exeter)",
+          "name": "Tech Xplore (Fudan University study)",
+          "date": "2026-12-23",
+          "url": "https://techxplore.com/news/2026-12-swallowing-edible-battery-noodle-day.html"
+        }
+      ]
+    },
+    {
+      "id": "surgerypal-teen-recovery-app",
+      "type": "news",
+      "category": "Health and Apps",
+      "headline": "Seattle-led trial finds free app helps teens recover after spine surgery",
+      "summary": "Seattle Children's Research Institute tested SurgeryPal, a phone app that teaches skills for handling pain, stress and sleep. In a trial of 430 teens aged 12 to 18 having spinal fusion surgery for scoliosis, those who had online education before surgery and used the app afterward had less pain interfering with school and activities. At three months, 3% in that group had chronic pain, compared with 10% who got online education only. The study is in the journal Pain.",
+      "whyItMatters": "A well-designed app can extend care from the hospital to home. The app is free and stores no personal information, but so far it is available only in English.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A randomized trial compares groups assigned by chance, so differences in outcomes can be linked to the app rather than to who chose it."
+      },
+      "sources": [
+        {
+          "name": "Medical Xpress (Seattle Children's)",
+          "date": "2026-12-23",
+          "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
+        }
+      ]
+    },
+    {
+      "id": "moireskin-robot-fingertips",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "Inflatable robot fingertips feel a strawberry without crushing it",
+      "summary": "University of Michigan researchers built MoiréSkin, an air-filled robot fingertip with two striped see-through layers and a camera inside. Pressing it bends the wavy moiré patterns the stripes create, and software turns those changes into force readings. The team reports sensing forces as small as 3.78 millinewtons. In demonstrations, a gripper held a strawberry gently and tightened its grip on a glass as it filled with water.",
+      "whyItMatters": "Robots still struggle with soft or delicate objects. A sense of touch could help future robots in kitchens, farms or hospitals, though these were early lab demonstrations.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A camera turns touch into images, and software converts changes in the stripe patterns into numbers for force and position."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (University of Michigan)",
+          "date": "2026-12-23",
+          "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html"
+        }
+      ]
+    },
+    {
+      "id": "post-quantum-masking-backfires",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Chip test finds a security defense made an encryption attack easier",
+      "summary": "Post-quantum cryptography is encryption designed to resist future quantum computers. Researchers at DGIST in South Korea tested HQC, an algorithm chosen by the U.S. standards agency NIST, on a small chip. Secret key information leaked through tiny changes in the chip's power use. A protective technique proposed in 2025 made their attack succeed consistently, compared with almost never without it. The test used one chip platform.",
+      "whyItMatters": "Strong math is not enough: how encryption runs on real hardware matters too. Finding weaknesses now helps fix them before the new standards are widely used.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Security testing looks for unintended ways information can leak, including physical signals like power use, not just the code itself."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (DGIST)",
           "date": "2026-12-22",
-          "url": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html"
+          "url": "https://techxplore.com/news/2026-12-defense-generation-encryption-easier-chip.html"
+        }
+      ]
+    },
+    {
+      "id": "soccer-corner-kick-data",
+      "type": "news",
+      "category": "Sports Technology",
+      "headline": "Data from 3,238 corner kicks reveals three soccer danger zones",
+      "summary": "A researcher at Bulgaria's National Sports Academy coded 13 details, such as the ball's curve and where it was first touched, for 3,238 corners from English and Bulgarian top-league matches. Overall, 11.2% led to a goal or shot on target. Deliveries into three zones did best, at 17.4% to 24.1%. Simple corners beat set plays: success fell from 11.7% with no setup passes to 6% with three or more. The study is in PLOS One.",
+      "whyItMatters": "Coaches can use data instead of guesswork to plan set plays. The study shows patterns, not proof that a tactic causes goals.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Turning video into coded categories creates a dataset that can be searched for patterns, but correlation does not prove causation."
+      },
+      "sources": [
+        {
+          "name": "Phys.org (PLOS One study)",
+          "date": "2026-12-23",
+          "url": "https://phys.org/news/2026-12-soccer-players-corner-danger-zones.html"
+        }
+      ]
+    },
+    {
+      "id": "curiosity-longest-mars-mission",
+      "type": "news",
+      "category": "Space",
+      "headline": "NASA's Curiosity becomes the longest-operating Mars surface mission",
+      "summary": "On December 23, NASA's Curiosity rover reached its 5,112th Martian day, one more than the Opportunity rover, according to NASA. Curiosity landed in Gale Crater in 2012 and has climbed about 1 kilometer up Mount Sharp. To mark the milestone, it took its first selfie in five years, stitched together on Earth mostly from 57 arm-camera images. Engineers limited the arm's movements to reduce wear on its aging brakes.",
+      "whyItMatters": "Keeping a 14-year-old robot working millions of kilometers away takes careful planning by engineers on Earth, who must work around worn parts they can never repair.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A panorama is built by combining many smaller digital images into one, a common technique in image processing."
+      },
+      "sources": [
+        {
+          "name": "Phys.org (NASA)",
+          "date": "2026-12-23",
+          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html"
+        }
+      ]
+    },
+    {
+      "id": "turing-patterns-gel",
+      "type": "news",
+      "category": "Science and CS History",
+      "headline": "Chemists build Alan Turing's 1952 pattern theory into a gel",
+      "summary": "In 1952, computing pioneer Alan Turing proposed that two chemicals, one that boosts its own production and a faster-spreading one that blocks it, could create stripes and spots like a tiger's. Weizmann Institute chemists in Israel designed molecules that form these dots, stripes and nets in a soft gel. Math models built with Hungarian collaborators predicted how to change the patterns. The work so far is flat, not 3D. The study is in Nature Communications.",
+      "whyItMatters": "Turing is famous for ideas behind modern computers, but his math also explains patterns in nature. Simple rules repeated over and over can create complex designs.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Simple rules applied repeatedly can produce complex results, which is why scientists test such ideas with computer simulations."
+      },
+      "sources": [
+        {
+          "name": "Phys.org (Weizmann Institute)",
+          "date": "2026-12-23",
+          "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html"
         }
       ]
     }
