@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-25-daily",
+  "date": "2026-12-25",
+  "coverage": "Nine stories · seed 42, open source, AI prompts, smart glasses, streaks, persuasion, tablet updates, drones, ocean glint",
+  "cards": [
+    {
+      "id": "random-seed-42-papers",
+      "type": "news",
+      "category": "Data and Algorithms",
+      "headline": "Seed '42' exposes random numbers posing as real science data",
+      "summary": "Computers make 'random' numbers with a formula that starts from a seed, so the same seed always gives the same list. Two independent researchers scanned published data for numbers matching common seeds such as 42, 0 and 123, and flagged hundreds of papers where randomly generated numbers appeared as real measurements. About 20 authors have replied that it was an honest mistake, and about two-thirds of matches were innocent uses such as simulations.",
+      "whyItMatters": "Random numbers in code are repeatable, which helps with testing but leaves fingerprints. Checking data with code is becoming part of how science catches errors.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "A pseudorandom number generator is an algorithm: the same seed always produces the same sequence of numbers."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-23",
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+        }
+      ]
+    },
+    {
+      "id": "open-source-unpaid-maintenance",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Unpaid open-source upkeep leaves the internet open to attackers",
+      "summary": "Open-source code, which anyone can use and change, appears in about 98% of commercial software. In a commentary, Johan Linåker points to two flaws in PHP, a language behind many websites, that went unnoticed for over a decade. After details leaked, attack attempts seen by Cloudflare rose from thousands to millions within a day. The PHP Foundation received about $730,000 in 2025, far less than its users saved.",
+      "whyItMatters": "Apps students use every day are built on code kept running by small teams, often volunteers. The author argues that companies profiting from that code should help pay to maintain it.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Open-source sharing speeds innovation, but software still needs people to find and fix security flaws."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (The Conversation)",
+          "date": "2026-12-24",
+          "url": "https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html"
+        }
+      ]
+    },
+    {
+      "id": "uk-tribunal-ai-prompts",
+      "type": "news",
+      "category": "Artificial Intelligence",
+      "headline": "Flooded with AI-written claims, UK tribunal judge publishes prompt guidance",
+      "summary": "The president of the Employment Tribunals in England and Wales, Judge Barry Clarke, said AI-written applications have surged, and some arrive minutes after a judgment is published. He warned that chatbots can invent legal cases and misstate the law. He issued 18 pages of guidance with sample instructions for chatbots, such as 'do not invent laws, cases… or events' and 'do not tell me what you think I want to hear.'",
+      "whyItMatters": "Clarke says AI can help people without lawyers, but users stay responsible for every word they submit. Clear instructions and fact-checking matter whenever you use a chatbot.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "AI tools can widen access to information, but their outputs still need human checking for accuracy."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-23",
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+        }
+      ]
+    },
+    {
+      "id": "meta-glasses-netherlands-ban",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "Dutch court orders Meta to stop selling its smart glasses",
+      "summary": "An Amsterdam court ruled that Meta's camera glasses make it too easy to film people without their knowledge, saying the small recording light is not reliable enough. Meta must stop selling them in the Netherlands and stop using recordings of Dutch residents to train AI, or face fines of up to €10 million starting January 18. Consumer and digital rights groups brought the case. Meta disagrees and plans to appeal.",
+      "whyItMatters": "Wearable cameras affect the people around the wearer, not just the buyer. This case tests whether privacy law can require devices to protect bystanders.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Devices that collect data about bystanders raise questions about consent and how that data is used."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-24",
+          "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+        },
+        {
+          "name": "The Verge",
+          "date": "2026-12-24",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        }
+      ]
+    },
+    {
+      "id": "gaming-streaks-daily-rewards",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "Researchers say daily rewards and streaks make gaming breaks harder",
+      "summary": "In a commentary, John McAlaney and Ruijie Wang review research on why some players struggle to step away. Features like daily login rewards and streaks can make missing a day feel costly; one player quoted had logged in 857 days in a row. A review of 53 studies estimated that gaming disorder affects about 3% of people, and the World Health Organization says long hours alone do not make a disorder.",
+      "whyItMatters": "Game features are designed to bring players back. Knowing how streaks work can help you decide when to play on your own terms.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Designers choose features like streaks on purpose; design choices shape how people use software."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (The Conversation)",
+          "date": "2026-12-23",
+          "url": "https://techxplore.com/news/2026-12-problem-gaming-video-games-harder.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-chat-changes-beliefs",
+      "type": "news",
+      "category": "AI and Society",
+      "headline": "Five-minute chatbot conversations led 29% to drop a false belief",
+      "summary": "Researchers had 1,730 Americans each spend five minutes discussing a belief the team had identified as false, such as the idea that nuclear power is a dangerous energy source. Every chat was with a GPT-4o chatbot, but some people were told they were talking to ChatGPT, an expert or another participant. Overall, 29% changed their minds, and the chatbot was most persuasive when people thought it was a human expert. The study is in PNAS Nexus.",
+      "whyItMatters": "Who people think is talking can matter as much as what is said. The result shows both how AI could correct misinformation and why knowing the source matters.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Researchers changed one variable, the label on the chat partner, to measure its effect on the outcome."
+      },
+      "sources": [
+        {
+          "name": "ScienceDaily (PNAS Nexus)",
+          "date": "2026-12-24",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+        }
+      ]
+    },
+    {
+      "id": "tablets-ending-updates-2027",
+      "type": "news",
+      "category": "Everyday Devices",
+      "headline": "Several popular tablets will stop getting security updates in 2027",
+      "summary": "Samsung's Galaxy Tab S8 tablets from 2022 are expected to get their last security update in February 2027, and the OnePlus Pad and two Lenovo models also reach end of support in 2027, according to Engadget. Five older iPads that cannot run iPadOS 27 will get no new major version, though Apple often keeps patching older models. On an iPad, Settings > General > About shows the model name.",
+      "whyItMatters": "A device that no longer gets security updates can still work, but newly found flaws stay unfixed. Checking a device's support period is part of using it safely.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Security updates patch flaws in an operating system; without them, known weaknesses stay open."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-24",
+          "url": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/"
+        }
+      ]
+    },
+    {
+      "id": "fcc-dji-lookalike-ban",
+      "type": "news",
+      "category": "Drones and Policy",
+      "headline": "FCC bans drones and cameras it calls rebranded DJI products",
+      "summary": "The Federal Communications Commission, which approves radio devices sold in the US, now bars importing, marketing or selling products from nine companies it calls 'DJI white-label entities,' including Xtra cameras and Skyrover drones. The FCC says their products are rebranded versions of DJI gear, which was banned from the US market in late 2025. Sellers have 60 days to comply, and people who already own the products can keep using them.",
+      "whyItMatters": "Wireless gadgets need government approval before they can be sold. This case shows how regulators decide which connected devices reach store shelves.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Drones and cameras send data over radio; regulators approve devices that use the airwaves."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "date": "2026-12-24",
+          "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
+        }
+      ]
+    },
+    {
+      "id": "osiris-apex-earth-ocean-glint",
+      "type": "news",
+      "category": "Space and Science",
+      "headline": "Spacecraft looks back at Earth to learn how to spot oceans",
+      "summary": "NASA's OSIRIS-APEX spacecraft, on its way to the asteroid Apophis, measured light from Earth as it appeared as a distant crescent in August and September 2025. At some infrared wavelengths, Earth got relatively brighter as the crescent narrowed, matching models of sunlight glinting off oceans. The Nature study, led by NASA's Amy Simon, also found Earth brighter than simple models predict. The data will help plan a future telescope to find Earth-like planets.",
+      "whyItMatters": "Distant planets look like a single dot of light, so computer models are needed to understand them. Testing those models on Earth makes future searches for water more reliable.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Scientists compare measured data with computer model predictions to find where the models need improvement."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-24",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,177 +1,182 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-24-daily",
-  "date": "2026-12-24",
-  "coverage": "Nine stories · Roblox settlement, Cybercab, battery noodle, recovery app, robot touch, encryption test, corners, Curiosity, Turing",
+  "editionId": "2026-12-25-daily",
+  "date": "2026-12-25",
+  "coverage": "Nine stories · seed 42, open source, AI prompts, smart glasses, streaks, persuasion, tablet updates, drones, ocean glint",
   "cards": [
     {
-      "id": "roblox-texas-settlement",
+      "id": "random-seed-42-papers",
       "type": "news",
-      "category": "Gaming",
-      "headline": "Roblox agrees to stronger child-safety rules in $75 million settlement",
-      "summary": "Roblox will pay Texas $75 million to settle a lawsuit the state's attorney general filed in November 2025, accusing the platform of exposing children to harmful content and adults seeking to exploit them. According to Reuters, as cited by Engadget, Roblox must improve age checks, limit communication between kids and adults, set default screen-time limits for children under 13 and expand parental controls. The report does not say whether Roblox admitted wrongdoing.",
-      "whyItMatters": "Many students use Roblox. Rules like these show how laws and lawsuits can change the default settings of the apps people use every day.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Age checks and default settings are design choices that balance user safety, privacy and convenience."
-      },
-      "sources": [
-        {
-          "name": "Engadget",
-          "date": "2026-12-24",
-          "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
-        }
-      ]
-    },
-    {
-      "id": "tesla-cybercab-first-customer",
-      "type": "news",
-      "category": "Transportation",
-      "headline": "Tesla delivers its first self-driving Cybercab to a private owner",
-      "summary": "Tesla delivered its first Cybercab, a car with no steering wheel or pedals, to an outside customer: the founder of a Tesla owners club in Austin, Texas. The owner posted video of the car driving itself to his house; Elon Musk wrote that \"it delivered itself.\" The car costs $29,990 plus a $299-a-month autonomy subscription. It works only inside Tesla's geofenced robotaxi zones in parts of Texas and Tampa, and it must drive to a Tesla Supercharger site to charge.",
-      "whyItMatters": "Self-driving software is moving from company test fleets to individual owners. Its limits, such as operating only in approved zones, show how much the technology still depends on its surroundings.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "A geofence is a virtual boundary set by location data; software allows the car to drive only inside it."
-      },
-      "sources": [
-        {
-          "name": "Engadget",
-          "date": "2026-12-24",
-          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
-        }
-      ]
-    },
-    {
-      "id": "edible-battery-noodle",
-      "type": "news",
-      "category": "Health Technology",
-      "headline": "Swallowable 'noodle' battery powers medical devices in animal tests",
-      "summary": "Fudan University researchers in China made a bendable battery about 5 cm long and 1 mm thick from zinc and gold particles in a gel of gelatin and alginate, a seaweed-based material. After it is swallowed, magnets help it attach to a device in the digestive tract, and it makes electricity from body fluids for about 24 hours before breaking down. It powered test pacemakers in rats and gut devices in pigs. It has not been tested in people. The study is in Science.",
-      "whyItMatters": "Medical implants often need surgery to replace dead batteries. A swallow-to-recharge design could avoid that, though the researchers say long-term safety studies are still needed.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Every computing device, including ones inside the body, needs a reliable power source; energy limits shape what a device can do."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (Fudan University study)",
-          "date": "2026-12-23",
-          "url": "https://techxplore.com/news/2026-12-swallowing-edible-battery-noodle-day.html"
-        }
-      ]
-    },
-    {
-      "id": "surgerypal-teen-recovery-app",
-      "type": "news",
-      "category": "Health and Apps",
-      "headline": "Seattle-led trial finds free app helps teens recover after spine surgery",
-      "summary": "Seattle Children's Research Institute tested SurgeryPal, a phone app that teaches skills for handling pain, stress and sleep. In a trial of 430 teens aged 12 to 18 having spinal fusion surgery for scoliosis, those who had online education before surgery and used the app afterward had less pain interfering with school and activities. At three months, 3% in that group had chronic pain, compared with 10% who got online education only. The study is in the journal Pain.",
-      "whyItMatters": "A well-designed app can extend care from the hospital to home. The app is free and stores no personal information, but so far it is available only in English.",
-      "csp": {
-        "idea": "Data",
-        "connection": "A randomized trial compares groups assigned by chance, so differences in outcomes can be linked to the app rather than to who chose it."
-      },
-      "sources": [
-        {
-          "name": "Medical Xpress (Seattle Children's)",
-          "date": "2026-12-23",
-          "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html"
-        }
-      ]
-    },
-    {
-      "id": "moireskin-robot-fingertips",
-      "type": "news",
-      "category": "Robotics",
-      "headline": "Inflatable robot fingertips feel a strawberry without crushing it",
-      "summary": "University of Michigan researchers built MoiréSkin, an air-filled robot fingertip with two striped see-through layers and a camera inside. Pressing it bends the wavy moiré patterns the stripes create, and software turns those changes into force readings. The team reports sensing forces as small as 3.78 millinewtons. In demonstrations, a gripper held a strawberry gently and tightened its grip on a glass as it filled with water.",
-      "whyItMatters": "Robots still struggle with soft or delicate objects. A sense of touch could help future robots in kitchens, farms or hospitals, though these were early lab demonstrations.",
-      "csp": {
-        "idea": "Data",
-        "connection": "A camera turns touch into images, and software converts changes in the stripe patterns into numbers for force and position."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (University of Michigan)",
-          "date": "2026-12-23",
-          "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html"
-        }
-      ]
-    },
-    {
-      "id": "post-quantum-masking-backfires",
-      "type": "news",
-      "category": "Cybersecurity",
-      "headline": "Chip test finds a security defense made an encryption attack easier",
-      "summary": "Post-quantum cryptography is encryption designed to resist future quantum computers. Researchers at DGIST in South Korea tested HQC, an algorithm chosen by the U.S. standards agency NIST, on a small chip. Secret key information leaked through tiny changes in the chip's power use. A protective technique proposed in 2025 made their attack succeed consistently, compared with almost never without it. The test used one chip platform.",
-      "whyItMatters": "Strong math is not enough: how encryption runs on real hardware matters too. Finding weaknesses now helps fix them before the new standards are widely used.",
-      "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Security testing looks for unintended ways information can leak, including physical signals like power use, not just the code itself."
-      },
-      "sources": [
-        {
-          "name": "Tech Xplore (DGIST)",
-          "date": "2026-12-22",
-          "url": "https://techxplore.com/news/2026-12-defense-generation-encryption-easier-chip.html"
-        }
-      ]
-    },
-    {
-      "id": "soccer-corner-kick-data",
-      "type": "news",
-      "category": "Sports Technology",
-      "headline": "Data from 3,238 corner kicks reveals three soccer danger zones",
-      "summary": "A researcher at Bulgaria's National Sports Academy coded 13 details, such as the ball's curve and where it was first touched, for 3,238 corners from English and Bulgarian top-league matches. Overall, 11.2% led to a goal or shot on target. Deliveries into three zones did best, at 17.4% to 24.1%. Simple corners beat set plays: success fell from 11.7% with no setup passes to 6% with three or more. The study is in PLOS One.",
-      "whyItMatters": "Coaches can use data instead of guesswork to plan set plays. The study shows patterns, not proof that a tactic causes goals.",
-      "csp": {
-        "idea": "Data",
-        "connection": "Turning video into coded categories creates a dataset that can be searched for patterns, but correlation does not prove causation."
-      },
-      "sources": [
-        {
-          "name": "Phys.org (PLOS One study)",
-          "date": "2026-12-23",
-          "url": "https://phys.org/news/2026-12-soccer-players-corner-danger-zones.html"
-        }
-      ]
-    },
-    {
-      "id": "curiosity-longest-mars-mission",
-      "type": "news",
-      "category": "Space",
-      "headline": "NASA's Curiosity becomes the longest-operating Mars surface mission",
-      "summary": "On December 23, NASA's Curiosity rover reached its 5,112th Martian day, one more than the Opportunity rover, according to NASA. Curiosity landed in Gale Crater in 2012 and has climbed about 1 kilometer up Mount Sharp. To mark the milestone, it took its first selfie in five years, stitched together on Earth mostly from 57 arm-camera images. Engineers limited the arm's movements to reduce wear on its aging brakes.",
-      "whyItMatters": "Keeping a 14-year-old robot working millions of kilometers away takes careful planning by engineers on Earth, who must work around worn parts they can never repair.",
-      "csp": {
-        "idea": "Data",
-        "connection": "A panorama is built by combining many smaller digital images into one, a common technique in image processing."
-      },
-      "sources": [
-        {
-          "name": "Phys.org (NASA)",
-          "date": "2026-12-23",
-          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html"
-        }
-      ]
-    },
-    {
-      "id": "turing-patterns-gel",
-      "type": "news",
-      "category": "Science and CS History",
-      "headline": "Chemists build Alan Turing's 1952 pattern theory into a gel",
-      "summary": "In 1952, computing pioneer Alan Turing proposed that two chemicals, one that boosts its own production and a faster-spreading one that blocks it, could create stripes and spots like a tiger's. Weizmann Institute chemists in Israel designed molecules that form these dots, stripes and nets in a soft gel. Math models built with Hungarian collaborators predicted how to change the patterns. The work so far is flat, not 3D. The study is in Nature Communications.",
-      "whyItMatters": "Turing is famous for ideas behind modern computers, but his math also explains patterns in nature. Simple rules repeated over and over can create complex designs.",
+      "category": "Data and Algorithms",
+      "headline": "Seed '42' exposes random numbers posing as real science data",
+      "summary": "Computers make 'random' numbers with a formula that starts from a seed, so the same seed always gives the same list. Two independent researchers scanned published data for numbers matching common seeds such as 42, 0 and 123, and flagged hundreds of papers where randomly generated numbers appeared as real measurements. About 20 authors have replied that it was an honest mistake, and about two-thirds of matches were innocent uses such as simulations.",
+      "whyItMatters": "Random numbers in code are repeatable, which helps with testing but leaves fingerprints. Checking data with code is becoming part of how science catches errors.",
       "csp": {
         "idea": "Algorithms and Programming",
-        "connection": "Simple rules applied repeatedly can produce complex results, which is why scientists test such ideas with computer simulations."
+        "connection": "A pseudorandom number generator is an algorithm: the same seed always produces the same sequence of numbers."
       },
       "sources": [
         {
-          "name": "Phys.org (Weizmann Institute)",
+          "name": "Ars Technica",
           "date": "2026-12-23",
-          "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html"
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+        }
+      ]
+    },
+    {
+      "id": "open-source-unpaid-maintenance",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Unpaid open-source upkeep leaves the internet open to attackers",
+      "summary": "Open-source code, which anyone can use and change, appears in about 98% of commercial software. In a commentary, Johan Linåker points to two flaws in PHP, a language behind many websites, that went unnoticed for over a decade. After details leaked, attack attempts seen by Cloudflare rose from thousands to millions within a day. The PHP Foundation received about $730,000 in 2025, far less than its users saved.",
+      "whyItMatters": "Apps students use every day are built on code kept running by small teams, often volunteers. The author argues that companies profiting from that code should help pay to maintain it.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Open-source sharing speeds innovation, but software still needs people to find and fix security flaws."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (The Conversation)",
+          "date": "2026-12-24",
+          "url": "https://techxplore.com/news/2026-12-internet-unpaid-gift-hackers-problem.html"
+        }
+      ]
+    },
+    {
+      "id": "uk-tribunal-ai-prompts",
+      "type": "news",
+      "category": "Artificial Intelligence",
+      "headline": "Flooded with AI-written claims, UK tribunal judge publishes prompt guidance",
+      "summary": "The president of the Employment Tribunals in England and Wales, Judge Barry Clarke, said AI-written applications have surged, and some arrive minutes after a judgment is published. He warned that chatbots can invent legal cases and misstate the law. He issued 18 pages of guidance with sample instructions for chatbots, such as 'do not invent laws, cases… or events' and 'do not tell me what you think I want to hear.'",
+      "whyItMatters": "Clarke says AI can help people without lawyers, but users stay responsible for every word they submit. Clear instructions and fact-checking matter whenever you use a chatbot.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "AI tools can widen access to information, but their outputs still need human checking for accuracy."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-23",
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+        }
+      ]
+    },
+    {
+      "id": "meta-glasses-netherlands-ban",
+      "type": "news",
+      "category": "Privacy",
+      "headline": "Dutch court orders Meta to stop selling its smart glasses",
+      "summary": "An Amsterdam court ruled that Meta's camera glasses make it too easy to film people without their knowledge, saying the small recording light is not reliable enough. Meta must stop selling them in the Netherlands and stop using recordings of Dutch residents to train AI, or face fines of up to €10 million starting January 18. Consumer and digital rights groups brought the case. Meta disagrees and plans to appeal.",
+      "whyItMatters": "Wearable cameras affect the people around the wearer, not just the buyer. This case tests whether privacy law can require devices to protect bystanders.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Devices that collect data about bystanders raise questions about consent and how that data is used."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-24",
+          "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+        },
+        {
+          "name": "The Verge",
+          "date": "2026-12-24",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        }
+      ]
+    },
+    {
+      "id": "gaming-streaks-daily-rewards",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "Researchers say daily rewards and streaks make gaming breaks harder",
+      "summary": "In a commentary, John McAlaney and Ruijie Wang review research on why some players struggle to step away. Features like daily login rewards and streaks can make missing a day feel costly; one player quoted had logged in 857 days in a row. A review of 53 studies estimated that gaming disorder affects about 3% of people, and the World Health Organization says long hours alone do not make a disorder.",
+      "whyItMatters": "Game features are designed to bring players back. Knowing how streaks work can help you decide when to play on your own terms.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Designers choose features like streaks on purpose; design choices shape how people use software."
+      },
+      "sources": [
+        {
+          "name": "Tech Xplore (The Conversation)",
+          "date": "2026-12-23",
+          "url": "https://techxplore.com/news/2026-12-problem-gaming-video-games-harder.html"
+        }
+      ]
+    },
+    {
+      "id": "ai-chat-changes-beliefs",
+      "type": "news",
+      "category": "AI and Society",
+      "headline": "Five-minute chatbot conversations led 29% to drop a false belief",
+      "summary": "Researchers had 1,730 Americans each spend five minutes discussing a belief the team had identified as false, such as the idea that nuclear power is a dangerous energy source. Every chat was with a GPT-4o chatbot, but some people were told they were talking to ChatGPT, an expert or another participant. Overall, 29% changed their minds, and the chatbot was most persuasive when people thought it was a human expert. The study is in PNAS Nexus.",
+      "whyItMatters": "Who people think is talking can matter as much as what is said. The result shows both how AI could correct misinformation and why knowing the source matters.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Researchers changed one variable, the label on the chat partner, to measure its effect on the outcome."
+      },
+      "sources": [
+        {
+          "name": "ScienceDaily (PNAS Nexus)",
+          "date": "2026-12-24",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+        }
+      ]
+    },
+    {
+      "id": "tablets-ending-updates-2027",
+      "type": "news",
+      "category": "Everyday Devices",
+      "headline": "Several popular tablets will stop getting security updates in 2027",
+      "summary": "Samsung's Galaxy Tab S8 tablets from 2022 are expected to get their last security update in February 2027, and the OnePlus Pad and two Lenovo models also reach end of support in 2027, according to Engadget. Five older iPads that cannot run iPadOS 27 will get no new major version, though Apple often keeps patching older models. On an iPad, Settings > General > About shows the model name.",
+      "whyItMatters": "A device that no longer gets security updates can still work, but newly found flaws stay unfixed. Checking a device's support period is part of using it safely.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Security updates patch flaws in an operating system; without them, known weaknesses stay open."
+      },
+      "sources": [
+        {
+          "name": "Engadget",
+          "date": "2026-12-24",
+          "url": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/"
+        }
+      ]
+    },
+    {
+      "id": "fcc-dji-lookalike-ban",
+      "type": "news",
+      "category": "Drones and Policy",
+      "headline": "FCC bans drones and cameras it calls rebranded DJI products",
+      "summary": "The Federal Communications Commission, which approves radio devices sold in the US, now bars importing, marketing or selling products from nine companies it calls 'DJI white-label entities,' including Xtra cameras and Skyrover drones. The FCC says their products are rebranded versions of DJI gear, which was banned from the US market in late 2025. Sellers have 60 days to comply, and people who already own the products can keep using them.",
+      "whyItMatters": "Wireless gadgets need government approval before they can be sold. This case shows how regulators decide which connected devices reach store shelves.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Drones and cameras send data over radio; regulators approve devices that use the airwaves."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "date": "2026-12-24",
+          "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
+        }
+      ]
+    },
+    {
+      "id": "osiris-apex-earth-ocean-glint",
+      "type": "news",
+      "category": "Space and Science",
+      "headline": "Spacecraft looks back at Earth to learn how to spot oceans",
+      "summary": "NASA's OSIRIS-APEX spacecraft, on its way to the asteroid Apophis, measured light from Earth as it appeared as a distant crescent in August and September 2025. At some infrared wavelengths, Earth got relatively brighter as the crescent narrowed, matching models of sunlight glinting off oceans. The Nature study, led by NASA's Amy Simon, also found Earth brighter than simple models predict. The data will help plan a future telescope to find Earth-like planets.",
+      "whyItMatters": "Distant planets look like a single dot of light, so computer models are needed to understand them. Testing those models on Earth makes future searches for water more reliable.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Scientists compare measured data with computer model predictions to find where the models need improvement."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-24",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
         }
       ]
     }
