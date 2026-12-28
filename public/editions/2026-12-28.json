@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-28-daily",
+  "date": "2026-12-28",
+  "coverage": "Nine stories · Vodafone breach, court AI, voice actors, algae drones, trash robots, AI cakes, quantum guitar, sandworm probe, 49-day bug",
+  "cards": [
+    {
+      "id": "vodafone-cyberattack-customer-data",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Vodafone says hackers reached data on under 25,000 customers",
+      "summary": "UK phone company Vodafone, which has about 30 million customers, said an unauthorized outsider accessed 'limited parts' of its digital systems on December 22. The company says it took the affected systems offline right away, communication services kept working, and fewer than 25,000 customers had some information accessed. It contacted each one directly. The UK's data watchdog says Britain sees more than 100 cyberattacks a week that affect personal information.",
+      "whyItMatters": "Even a small breach means a company must cut off access quickly, work out exactly what was exposed and warn each person affected. Taking systems offline fast limits how far an intruder can reach.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Storing people's personal data creates a responsibility to protect it and to tell them quickly when it is exposed."
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "date": "2026-12-27",
+          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+        }
+      ]
+    },
+    {
+      "id": "india-courts-ai-backlog",
+      "type": "news",
+      "category": "Artificial Intelligence",
+      "headline": "India tries AI tools to tackle 50 million backlogged court cases",
+      "summary": "India's courts have more than 50 million pending cases, which could take judges an estimated 300 years to clear at the current pace. Start-up Adalat AI says its speech-to-text transcription, digitized records and WhatsApp chatbots are used in about 6,500 courtrooms in 12 states, and claims courts using it hear 33% more cases. A data-law expert warns that many records are still not digitized and that handling of sensitive court data is not transparent enough.",
+      "whyItMatters": "Adalat AI says it will not let AI help decide cases for now, partly because AI can 'hallucinate,' or make up information. Using AI for paperwork but not for judgment is a line many fields are drawing.",
+      "csp": {
+        "idea": "Data",
+        "connection": "AI tools can only use data they can read, and millions of India's court records are not yet machine-readable."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "date": "2026-12-28",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro"
+        }
+      ]
+    },
+    {
+      "id": "german-voice-actors-netflix-ai",
+      "type": "news",
+      "category": "Film and Streaming",
+      "headline": "German voice actors split over Netflix's AI voice contract",
+      "summary": "In Germany, nearly all foreign films and shows are dubbed, and each Hollywood star usually keeps the same German voice for years. About 1,500 German voice actors initially opposed Netflix's new AI contracts, fearing AI copies of their voices could replace them. A union deal taking effect in January requires Netflix to get 'separate and explicit consent' and pay future royalties before making an AI voice clone, but some actors say it does not go far enough.",
+      "whyItMatters": "A recording of your voice is personal data that can be used to train AI. This dispute shows how consent rules and contracts decide who controls that data and who gets paid.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Voice cloning depends on training recordings, so control over that data shapes who benefits from the technology."
+      },
+      "sources": [
+        {
+          "name": "BBC News",
+          "date": "2026-12-26",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo"
+        }
+      ]
+    },
+    {
+      "id": "uv-drones-toxic-algae",
+      "type": "news",
+      "category": "Climate Technology",
+      "headline": "Solar-powered floating drones zap toxic lake algae with UV light",
+      "summary": "Ohio start-up Caddis Technologies built an autonomous floating drone that sucks in lake water, treats it with ultraviolet (UV) light to destroy harmful algae and pumps it back out, using no chemicals. It treats about 1,800 gallons an hour and measures water clarity, temperature and dissolved solids as it works. Cleveland Metroparks reported an 80% drop in chemical cleaner use where the drone worked in one of its ponds last summer.",
+      "whyItMatters": "Algal blooms can make drinking water unsafe and harm wildlife and pets. Because the drone collects data while it cleans, park staff say it can help pinpoint exactly where a pond has problems.",
+      "csp": {
+        "idea": "Data",
+        "connection": "The drone streams thousands of sensor readings back to its team, so cleaning the water also builds a dataset about it."
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "date": "2026-12-25",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones"
+        }
+      ]
+    },
+    {
+      "id": "shinjuku-self-driving-trash-cans",
+      "type": "news",
+      "category": "Robotics",
+      "headline": "Self-driving trash cans roll through the world's busiest train station",
+      "summary": "Japan's largest railway company, JR East, tested robot trash cans with recycling bins and animated eyes inside Tokyo's Shinjuku Station, which about 2.7 million people pass through on an average day. Underground, GPS does not work, so the robots use vSLAM, which estimates position from camera images of the surroundings. They move at about 0.6 mph and stop for obstacles within 1 meter. The September–November trial reported no major issues.",
+      "whyItMatters": "Robots are usually tested in empty spaces first, but crowds are the real challenge. A slow, friendly machine lets engineers gather data on moving safely among thousands of people.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "vSLAM estimates a robot's location by analyzing camera images, which works where GPS signals cannot reach."
+      },
+      "sources": [
+        {
+          "name": "WIRED",
+          "date": "2026-12-28",
+          "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/"
+        }
+      ]
+    },
+    {
+      "id": "ai-cake-designs-bakers",
+      "type": "news",
+      "category": "Digital Culture",
+      "headline": "Bakers struggle with customers' impossible AI-generated cake designs",
+      "summary": "Bakers in Australia, the UK and the US told The Guardian that customers increasingly bring AI-generated pictures of dream cakes that cannot actually be made. One Melbourne baker said 90% of the inspiration images she receives are now AI. An Ohio baker described an AI image of a Nutcracker music box cake with lights and a dancing ballerina, requested on a $75 budget. Some bakers now refuse AI images; a New York baker shows customers 'AI vs. actual' photos.",
+      "whyItMatters": "Image generators do not have to follow physics. As one baker put it, 'AI doesn't have to consider gravity,' so a perfect-looking picture can show something that could never exist.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Generated images can look completely real, so viewers need to know a picture may show something no one could build."
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "date": "2026-12-28",
+          "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai"
+        }
+      ]
+    },
+    {
+      "id": "quantum-guitar-qubit-sound",
+      "type": "news",
+      "category": "Music and Emerging Tech",
+      "headline": "Physicist builds a guitar whose sound is shaped by a qubit",
+      "summary": "Physicist Bob Coecke, who also fronts a metal band, adapted an electric guitar so a qubit, the basic unit of quantum information, shapes its sound. A MIDI pickup turns each note into digital data, and synthesizer software uses the qubit's state to change the sound, while foot pedals change that state and trigger measurements. Unlike a regular bit, which is 0 or 1, a qubit can be in a combination of both until it is measured.",
+      "whyItMatters": "The instrument lets audiences hear a hard idea: measuring a qubit forces it into one outcome. It is described in a paper published in October and has already been played in concerts.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A MIDI pickup digitizes a performance, turning notes, bends and slides into numbers a computer can process."
+      },
+      "sources": [
+        {
+          "name": "WIRED",
+          "date": "2026-12-25",
+          "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+        }
+      ]
+    },
+    {
+      "id": "sandworm-soil-probe",
+      "type": "news",
+      "category": "Science and Engineering",
+      "headline": "Sandworm-inspired robot probe burrows through sand to study soil",
+      "summary": "Researchers at ETH Zurich in Switzerland built a worm-like probe that burrows through sand using two mechanical anchors: one grips the soil while the other pushes forward, then they switch roles. Sensors measure the forces as it moves, revealing how the soil behaves. Engineers need that information because buildings, bridges and roads depend on the ground beneath them. The device is still an experimental prototype tested in a lab.",
+      "whyItMatters": "Checking soil usually requires large drilling equipment that is hard to use near buildings or offshore. The researchers say small boats could deploy probes like this at many locations instead.",
+      "csp": {
+        "idea": "Data",
+        "connection": "The probe turns physical forces into sensor data that engineers analyze to understand what lies underground."
+      },
+      "sources": [
+        {
+          "name": "Space.com",
+          "date": "2026-12-25",
+          "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
+        }
+      ]
+    },
+    {
+      "id": "csp-49-day-timer-overflow",
+      "type": "concept",
+      "category": "CSP in the Wild",
+      "headline": "A 32-bit timer once froze Windows print jobs after 49 days",
+      "summary": "Former Microsoft tester Alan Morris recalled a bug he nicknamed the '49 and a half day bug.' Windows keeps a 32-bit counter of how long a system has been running, and the print spooler used it for print jobs. After about 49 days and 17 hours, the counter ran out of room and restarted at zero, leaving jobs stuck in the queue with no error message. Morris had to wait nearly 50 days to reproduce the bug.",
+      "whyItMatters": "A 32-bit number holds about 4.3 billion values; counting milliseconds, that fills up in about 49.7 days. Bugs that appear only after weeks of running can slip past ordinary testing.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A fixed number of bits limits the values a program can store; going past the limit causes an overflow error."
+      },
+      "sources": [
+        {
+          "name": "The Register",
+          "date": "2026-12-27",
+          "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+        }
+      ]
+    }
+  ]
+}
