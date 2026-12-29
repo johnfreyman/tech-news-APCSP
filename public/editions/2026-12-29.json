@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-29-daily",
+  "date": "2026-12-29",
+  "coverage": "Nine stories · 2038 TV bug, Starlink patch, Nature outage, Freenet 1.0, Doom CPU, AI cosmology, pigeon data, public domain, tracker scores",
+  "cards": [
+    {
+      "id": "uk-tvs-2038-date-bug",
+      "type": "news",
+      "category": "Computer Systems",
+      "headline": "Millions of UK TVs could lose their programme guides in 2038",
+      "summary": "BBC engineers say many UK televisions that receive over-the-air broadcasts, including some sold today, could see their on-screen programme guides stop working in 2038. The cause is two bugs in how the TVs' software stores dates and times, similar to the Y2K 'millennium bug'. A network operator argues a software update could fix it, but the BBC notes that TVs without internet connections can't easily receive updates.",
+      "whyItMatters": "Choosing how many bits store a value sets a hard limit that can surface decades later. It also shows why devices that can't be updated are harder to fix.",
+      "csp": {
+        "idea": "Data",
+        "connection": "A fixed number of bits can only represent a limited range of values; when time passes that limit, an overflow error can occur."
+      },
+      "sources": [
+        {
+          "name": "The Guardian",
+          "date": "2026-12-29",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug"
+        }
+      ]
+    },
+    {
+      "id": "starlink-dish-exploit-patched",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Researchers took over a Starlink dish, and SpaceX patched it fast",
+      "summary": "Two researchers from Vienna University of Technology showed at a Hamburg security conference how they gained full remote control of a Starlink satellite internet dish. The flaw, a 'stack overflow' that let them corrupt the device's memory, required being on the dish's local network. They reported it privately first, and SpaceX patched it back in March, paid a bug bounty and invited them to talk with its engineers.",
+      "whyItMatters": "This is responsible disclosure in action: researchers warn the company first so users are protected before the details go public. Fast patching keeps millions of internet users safer.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Responsible disclosure lets security researchers report vulnerabilities so they are fixed before attackers can exploit them."
+      },
+      "sources": [
+        {
+          "name": "The Register",
+          "date": "2026-12-28",
+          "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+        }
+      ]
+    },
+    {
+      "id": "springer-nature-cyberattack-outage",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Cyberattack knocks Nature journals offline for days",
+      "summary": "Springer Nature, which publishes the journal Nature and hundreds of other research journals, has had its websites down since detecting a cyberattack on Dec. 24. The company said it 'proactively suspended some systems' while it investigates, which also stopped paper submissions and peer review. It says there is no evidence customer data or research records were affected, and expects to restore access in phases.",
+      "whyItMatters": "Scientists and students around the world rely on these sites for research. Shutting systems down can limit an attack's damage, but it shows how much depends on a few online services.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "When a central server goes offline, every user who depends on it loses access; there is no other route to the content."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-28",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+        },
+        {
+          "name": "The Verge",
+          "date": "2026-12-28",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+        }
+      ]
+    },
+    {
+      "id": "freenet-1-0-serverless-web",
+      "type": "news",
+      "category": "Networks and the Internet",
+      "headline": "Freenet reaches version 1.0 as a web without servers",
+      "summary": "Freenet, a project first started in 1999 by Ian Clarke, released version 1.0 on Christmas Day. Instead of apps living on company servers, each user's computer shares a little bandwidth, storage and processing power, and together they host apps like group chat, forums and chess. The team says the network is still experimental in many ways and needs more users to find problems that appear only at scale.",
+      "whyItMatters": "Most websites stop working if one company's servers go down. Freenet tests a different design where the users themselves keep apps running.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Spreading data and work across many computers adds redundancy, so no single machine is a point of failure."
+      },
+      "sources": [
+        {
+          "name": "Freenet",
+          "date": "2026-12-25",
+          "url": "https://freenet.org/about/news/freenet-1-0/"
+        },
+        {
+          "name": "Gizmodo",
+          "date": "2026-12-29",
+          "url": "https://gizmodo.com/decentralized-web-alternative-freenet-launches-version-1-0-after-27-years-of-development-2000857339"
+        }
+      ]
+    },
+    {
+      "id": "youtuber-doom-cpu",
+      "type": "news",
+      "category": "Hardware and Gaming",
+      "headline": "YouTuber designs a processor built just to run Doom",
+      "summary": "A YouTuber called Tony Builds Things designed a virtual 32-bit processor, the RD32I, and kept adding hardware based on what the classic game Doom needed. His first version drew only nine frames in a three-second demo. Adding a hardware multiplier turned one multiplication from 121 instructions into one, and a dedicated texture unit helped him reach his 35 frames-per-second goal.",
+      "whyItMatters": "It shows how hardware designers find a program's slowest steps and build circuits to speed them up. The same idea is behind graphics cards and AI chips.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Measuring where a program spends its time, then speeding up that step, is how computer systems are made more efficient."
+      },
+      "sources": [
+        {
+          "name": "Gizmodo",
+          "date": "2026-12-28",
+          "url": "https://gizmodo.com/youtuber-designs-cpu-for-the-sole-purpose-of-running-doom-really-well-2000857305"
+        }
+      ]
+    },
+    {
+      "id": "ai-agents-cosmology-contest",
+      "type": "news",
+      "category": "Artificial Intelligence",
+      "headline": "AI agents helped researchers win part of a cosmology contest",
+      "summary": "Researchers from the University of Cambridge and ENS Paris used AI agents, programs that can plan and write code, to build a machine learning model for the FAIR Universe competition, which analyzes gravity-distorted space images. Their model won one of three categories, while a human-built model scored best overall. The team says the agents worked well only when humans steered them; without that guidance, the models worked poorly or not at all.",
+      "whyItMatters": "AI can help scientists work in areas outside their expertise, but this result shows human judgment still matters. It's an example of people and AI working as a team.",
+      "csp": {
+        "idea": "Creative Development",
+        "connection": "Humans guided the AI through repeated testing and revision, an iterative development process."
+      },
+      "sources": [
+        {
+          "name": "Space.com",
+          "date": "2026-12-28",
+          "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest"
+        }
+      ]
+    },
+    {
+      "id": "pigeons-motion-capture-gaze",
+      "type": "news",
+      "category": "Science and Data",
+      "headline": "Motion-capture data shows pigeons follow each other's gaze to spot danger",
+      "summary": "Researchers placed small reflective markers on pigeons in a motion-capture room, the same technology used in movies, to track exactly where each bird was looking. When a model predator appeared, a statistical method for tracking how information spreads through networks showed birds followed flockmates' gaze. In 28% of cases where a pigeon spotted the predator, it did so thanks to information from others.",
+      "whyItMatters": "Collecting precise data automatically let scientists answer a question that used to rely on estimating by hand from video. Data tools are changing how biology is done.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Large amounts of sensor data, analyzed with the right model, can reveal patterns people could not see by watching."
+      },
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "date": "2026-12-28",
+          "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
+        }
+      ]
+    },
+    {
+      "id": "public-domain-2027-films",
+      "type": "news",
+      "category": "Digital Culture",
+      "headline": "Dracula and Frankenstein films join the US public domain Jan. 1",
+      "summary": "On Jan. 1, many works from 1931 enter the U.S. public domain, meaning anyone can use, copy or adapt them freely. They include the films Dracula and Frankenstein, the Disney cartoon The Moose Hunt, which introduced Pluto, and Pearl S. Buck's novel The Good Earth. In the U.S., movies, music and books generally become public domain 95 years after release.",
+      "whyItMatters": "Creators can now remix these works in videos, games and art without permission. Knowing copyright rules helps you share and build on others' work legally.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Copyright and the public domain shape what digital content people can legally copy, share and remix."
+      },
+      "sources": [
+        {
+          "name": "Popular Science",
+          "date": "2026-12-27",
+          "url": "https://www.popsci.com/technology/dracula-frankenstein-enter-public-domain-2027/"
+        }
+      ]
+    },
+    {
+      "id": "fitness-tracker-scores",
+      "type": "concept",
+      "category": "CSP in the Wild",
+      "headline": "CSP in the Wild: Your fitness tracker's score is an estimate",
+      "summary": "A Fordham University researcher writes that wearables turn health into scores, even though a watch can't directly see your sleep stages; it estimates them from movement and heart rate. A 2025 study found wristbands caught over 90% of sleep but recognized lying awake only 29% to 52% of the time. The famous 10,000-step goal began as a 1965 pedometer marketing slogan, not medical research.",
+      "whyItMatters": "A precise-looking number can still be an estimate built from limited data. Knowing how a device calculates a score helps you decide how much to trust it.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Devices infer information from sensor data; the result depends on what data is collected and how the model interprets it."
+      },
+      "sources": [
+        {
+          "name": "The Conversation",
+          "date": "2026-12-28",
+          "url": "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602"
+        }
+      ]
+    }
+  ]
+}
