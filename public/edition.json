@@ -1,197 +1,202 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-30-daily",
-  "date": "2026-12-30",
-  "coverage": "Nine stories · Gemini code theft, Claude Desktop test, old Linux bug, WhatsApp quantum, AirPods bug, PlayStation AI, heart AI, Lunarlink, Windows 3.1",
+  "editionId": "2026-12-31-daily",
+  "date": "2026-12-31",
+  "coverage": "Nine stories · teen feed law, Snap limits, leaked key, encryption risk, hearing-aid buds, smart ring, Intel writes, Firefox, AI math proof",
   "cards": [
     {
-      "id": "google-gemini-code-stolen",
+      "id": "california-teen-feed-law",
       "type": "news",
-      "category": "Cybersecurity",
-      "headline": "Google says an attacker copied code from two Gemini AI models",
-      "summary": "Google says an attacker broke into a separate cloud testing environment on Dec. 24 and 25 and copied code from two of its released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker got in through a weakness involving an employee's login credential. Google says it found no sign that models were tampered with or that customer, user or training data was accessed, and it is working with law enforcement.",
-      "whyItMatters": "AI models are valuable software, so they are now targets for theft. One weak login can open a door, which is why companies protect accounts with layers of security.",
+      "category": "Social Media",
+      "headline": "Judge lets California limit addictive feeds for under-16s",
+      "summary": "A federal judge ruled Wednesday that Google, Meta and TikTok are unlikely to win their free-speech challenge to California's AB 1709, so it takes effect Jan. 1 while the case continues. For users under 16, apps must turn off personalized feeds, which pick posts using data about the user, and autoplay videos. A separate California law starting the same day has Apple require a parent to confirm the age of anyone under 18 creating a new Apple Account.",
+      "whyItMatters": "If you're under 16 in California, your feeds may soon look different. It shows how laws can require changes to the algorithms behind apps you use every day.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Stolen credentials are a common way attackers gain unauthorized access, which is why systems use multiple layers of authentication."
+        "connection": "Recommendation algorithms use personal data to decide what users see, raising questions about who should control them."
       },
       "sources": [
         {
-          "name": "Google",
-          "date": "2026-12-29",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-        }
-      ]
-    },
-    {
-      "id": "claude-desktop-device-check",
-      "type": "news",
-      "category": "Privacy",
-      "headline": "Anthropic removes hidden device check from its Claude Desktop app",
-      "summary": "A security researcher found a hidden module in Anthropic's Claude Desktop app that gathered device details such as hardware IDs, system settings and VPN use. Anthropic says it was a fraud-prevention test on under 10% of personal desktop accounts from Dec. 15 to 27, did not read conversations, and is now removed, with the data being deleted. An independent Mac security researcher wrote that they would not call it spyware.",
-      "whyItMatters": "Apps can collect information you never see on screen. Researchers who inspect software help hold companies accountable for what their apps actually do.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Software can collect data without users knowing, raising privacy concerns about what is gathered and why."
-      },
-      "sources": [
-        {
-          "name": "CyberInsider",
-          "date": "2026-12-29",
-          "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
+          "name": "The Next Web",
+          "date": "2026-12-31",
+          "url": "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge"
         },
         {
-          "name": "Objective-See",
-          "date": "2026-12-28",
-          "url": "https://objective-see.org/blog/blog_0x8B.html"
+          "name": "9to5Mac",
+          "date": "2026-12-23",
+          "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
         }
       ]
     },
     {
-      "id": "glibc-26-year-old-bug",
+      "id": "snap-teen-settlement",
       "type": "news",
-      "category": "Programming",
-      "headline": "AI agents helped find a 26-year-old bug in core Linux code",
-      "summary": "Security startup Wakefield says its AI agents found a flaw in glibc, a basic code library that most Linux systems rely on. Part of the faulty code dates to 1999. The bug let a user already logged into a computer gain full administrator control on many popular Linux systems. Wakefield reported it privately in November, and a fix was released Dec. 8 before details were published.",
-      "whyItMatters": "Code can hide mistakes for decades, even in software millions of computers use. It also shows AI tools are now being used to find bugs, which can help defenders patch them first.",
+      "category": "Social Media",
+      "headline": "Snap settles with states, adding default time limits for teens",
+      "summary": "Snap, the company behind Snapchat, agreed to a settlement with attorneys general from 38 U.S. states and territories plus Washington, D.C., over teen use of the app. For users 13 to 17, the terms include default daily time limits, limits on nighttime use, fewer notifications during school hours and break reminders. Snap will pay up to $500 million and admits no wrongdoing. The deal takes effect Feb. 1, needs court approval in each state and phases in changes.",
+      "whyItMatters": "Many students use Snapchat daily. The deal shows how limits like daily time caps and quiet hours can be built directly into an app's design.",
       "csp": {
-        "idea": "Algorithms and Programming",
-        "connection": "Testing and debugging find errors in programs; even widely used, long-running code can contain bugs no one noticed."
+        "idea": "Impact of Computing",
+        "connection": "Design choices such as default settings and notifications influence user behavior, an ethical issue software developers must weigh."
       },
       "sources": [
         {
-          "name": "Wakefield",
-          "date": "2026-12-29",
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+          "name": "Snap Inc. SEC filing",
+          "date": "2026-12-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001564408/000119312526514090/d194242d8k.htm"
         }
       ]
     },
     {
-      "id": "whatsapp-post-quantum-encryption",
+      "id": "basecamp-leaked-access-key",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "WhatsApp adds encryption built to resist future quantum computers",
-      "summary": "WhatsApp is gradually adding 'post-quantum' encryption to one-to-one text chats and some group chats on iPhone, Android and the web, with calls to follow in the coming months. Meta says it guards against 'store now, decrypt later' attacks, where someone saves encrypted messages today to unlock with a future quantum computer. The new layer works alongside existing encryption and turns on automatically.",
-      "whyItMatters": "Messages you send now could be stored for years. Upgrading encryption early protects today's chats from codebreaking tools that don't exist yet.",
+      "headline": "Access key left in public code exposed data from 76,000 accounts",
+      "summary": "37signals, maker of the Basecamp and HEY apps, says an internal access key, a secret code that unlocks its systems, was accidentally published in public code and stayed exposed for over a year. Someone used it to reach data from about 76,000 accounts, including names, emails and, for some, billing addresses and the last four digits of cards. The company says passwords, full card numbers and customer content were not accessed.",
+      "whyItMatters": "One secret pasted into shared code can unlock a whole system, which is why programmers keep keys out of their code. Leaked names and emails can also be used to write convincing phishing emails.",
       "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Encryption keeps data private on networks, and it must be upgraded as computing power grows."
+        "idea": "Impact of Computing",
+        "connection": "Leaked credentials give unauthorized access to personal data, and stolen details can be used in phishing attacks."
       },
       "sources": [
         {
           "name": "9to5Mac",
-          "date": "2026-12-28",
-          "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/"
-        },
-        {
-          "name": "Meta Engineering",
-          "date": "2026-12-21",
-          "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/"
+          "date": "2026-12-30",
+          "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
         }
       ]
     },
     {
-      "id": "airpods-pro-3-storage-bug",
+      "id": "encryption-ai-risk-list",
       "type": "news",
-      "category": "Everyday Tech",
-      "headline": "AirPods Pro 3 bug is filling some iPhones with duplicate files",
-      "summary": "Users report that iPhones paired with AirPods Pro 3 keep downloading the same 18 MB firmware update the earbuds already have. A faulty entry in Apple's online update list makes the phone think a newer version exists, so it downloads, unpacks and repeats. One Reddit user lost 3.44 GB of storage in 11 minutes. Apple had not commented as of Dec. 29; unpairing the AirPods stops the cycle.",
-      "whyItMatters": "One wrong entry in a data file can cause a loop that quietly eats storage on many phones. It's a real example of how small data errors can have big effects.",
+      "category": "Cybersecurity",
+      "headline": "U.S. agencies name encryption methods at risk from AI lab discoveries",
+      "summary": "The NSA, CISA, NIST and other U.S. agencies said Dec. 30 which public-key encryption methods are at risk after researchers testing unreleased AI models found new math shortcuts for working out private keys. They say DSA, older Diffie-Hellman key-exchange groups and pairing-based cryptography should be replaced immediately, and common curves like P-256 phased out quickly. The agencies did not say these methods are broken.",
+      "whyItMatters": "Public-key encryption protects logins, messages and online payments. When the math behind it weakens, systems around the world have to switch to stronger methods, which takes years of work.",
       "csp": {
-        "idea": "Algorithms and Programming",
-        "connection": "A loop with a condition that never becomes false keeps repeating, a classic logic error."
+        "idea": "Impact of Computing",
+        "connection": "Public key encryption keeps data secure online, and it depends on certain math problems staying hard for computers to solve."
       },
       "sources": [
         {
-          "name": "9to5Mac",
-          "date": "2026-12-29",
-          "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/"
+          "name": "Nextgov/FCW",
+          "date": "2026-12-30",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+        },
+        {
+          "name": "SiliconANGLE",
+          "date": "2026-12-30",
+          "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/"
         }
       ]
     },
     {
-      "id": "playstation-ai-training-policy",
+      "id": "galaxy-buds-hearing-aid",
       "type": "news",
-      "category": "Gaming and Privacy",
-      "headline": "PlayStation's updated privacy policy allows AI training on user data",
-      "summary": "Sony emailed PlayStation users around Christmas about a privacy policy update that took effect Sept. 29. The new wording says Sony may use personal information to develop technologies 'such as AI powered tools and capabilities.' Reporters found no setting to opt out of this use, and Sony has not said which data or AI models are involved.",
-      "whyItMatters": "The games and apps you use may treat your activity as training data for AI. Reading privacy updates helps you know what you've agreed to.",
+      "category": "Accessibility",
+      "headline": "Some Galaxy Buds can now work as FDA-cleared hearing aids",
+      "summary": "Samsung began rolling out Hearing Aid, Hearing Test and Hearing Protection features to Galaxy Buds 4 Pro and Buds 3 Pro owners in the U.S. on Dec. 29. A five-minute test plays tones at different pitches to map each ear's hearing, and the hearing aid boosts the sounds the user hears less well. The FDA-cleared hearing aid mode is for adults 18 and up with mild to moderate hearing loss and needs a Galaxy phone on Android 17 or later.",
+      "whyItMatters": "Earbuds people already own can become an accessibility tool through a software update. Hearing Protection also lowers loud sounds above 80 decibels to help prevent hearing damage.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Companies collect user data and may reuse it for new purposes, which raises questions about consent and privacy."
+        "connection": "Software updates can add accessibility features to existing hardware, making technology more inclusive."
+      },
+      "sources": [
+        {
+          "name": "9to5Google",
+          "date": "2026-12-29",
+          "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
+        },
+        {
+          "name": "Samsung",
+          "date": "2026-08-11",
+          "url": "https://www.samsungmobilepress.com/articles/galaxy-buds-hearing-aid-fda-cleared"
+        }
+      ]
+    },
+    {
+      "id": "ultrahuman-spo2-disabled",
+      "type": "news",
+      "category": "Health Tech",
+      "headline": "Smart ring maker turns off blood oxygen tracking over accuracy",
+      "summary": "Ultrahuman has disabled blood oxygen (SpO2) tracking on its Ring Air and Ring Pro through their firmware, the software built into the device. The company says the feature \"doesn't yet meet the accuracy standards\" it wants for health measurements and plans to bring back an improved version in a future update, without giving a date. It confirmed the change on Reddit after a user noticed the reading had disappeared.",
+      "whyItMatters": "Health numbers from wearables are only useful if they're accurate. It also shows a company can change what your device does long after you buy it.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Data from sensors can be inaccurate, and conclusions drawn from unreliable data can be misleading."
       },
       "sources": [
         {
           "name": "Gizmodo",
-          "date": "2026-12-28",
-          "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342"
-        },
-        {
-          "name": "PC Gamer",
           "date": "2026-12-29",
-          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/"
+          "url": "https://gizmodo.com/superhuman-smart-ring-blood-oxygen-feature-2000858364"
         }
       ]
     },
     {
-      "id": "oxford-ai-heart-inflammation",
+      "id": "intel-telemetry-ssd-writes",
       "type": "news",
-      "category": "Health Tech",
-      "headline": "AI finds hidden heart risk in routine CT scans, study shows",
-      "summary": "University of Oxford-led researchers trained an AI to measure inflammation around heart arteries using basic, low-radiation CT scans that need no dye. Tested on scans from 19,110 people without symptoms over about seven years, its score predicted heart problems even in people with little or no artery calcium. This is research; the authors say more study is needed before it is used for screening.",
-      "whyItMatters": "AI can find patterns in medical images that doctors can't see by eye. Reusing scans people already get could spot risk earlier without extra tests.",
+      "category": "Computer Systems",
+      "headline": "Developer finds Intel data tool rewriting gigabytes of files daily",
+      "summary": "A developer tested Intel's optional Computing Improvement Program, which collects data about how a PC performs, and found its background service requested 11.5 GB of writes to a laptop's SSD in one day. Most of that was the same small database files being rewritten again and again. In a lab replay, saving the data in one-minute batches cut writes from 2,315 MB to 68 MB. Intel has not publicly responded, and only two systems were tested.",
+      "whyItMatters": "How a program saves data affects how hard it works the hardware. Grouping many small saves into fewer larger ones is a simple design choice that cut writes by about 97% in this test.",
       "csp": {
-        "idea": "Data",
-        "connection": "Machine learning finds patterns in large data sets, like thousands of scans, to make predictions."
+        "idea": "Algorithms and Programming",
+        "connection": "Changing how often a program saves data can make it far more efficient without changing what it does."
       },
       "sources": [
         {
-          "name": "Oxford Biomedical Research Centre",
-          "date": "2026-11-11",
-          "url": "https://oxfordbrc.nihr.ac.uk/standard-non-contrast-ct-scans-reveal-hidden-coronary-inflammation-research-shows/"
+          "name": "Wccftech",
+          "date": "2026-12-29",
+          "url": "https://wccftech.com/after-amd-and-nvidia-intels-optional-telemetry-software-is-reportedly-writing-11-5-gb-of-data-to-ssds-every-day/"
         },
         {
-          "name": "IBTimes UK",
-          "date": "2026-12-30",
-          "url": "https://www.ibtimes.co.uk/oxford-ai-detects-hidden-heart-inflammation-1841819"
+          "name": "WindowsForum",
+          "date": "2026-12-29",
+          "url": "https://windowsforum.com/news/intel-cip-2-4-11261-developer-reports-up-to-11-5-gb-of-daily-writes-on-windows-11-laptop.459003/"
         }
       ]
     },
     {
-      "id": "spacex-lunarlink-moon-network",
+      "id": "firefox-browser-choice-screens",
       "type": "news",
-      "category": "Space and Networks",
-      "headline": "SpaceX asks regulators to approve an internet network for the Moon",
-      "summary": "SpaceX has asked the U.S. Federal Communications Commission to approve Lunarlink, a planned network of 605 satellites. Under the proposal, 288 would orbit the Moon and 317 relay satellites would pass data to SpaceX's Starlink network near Earth, mostly using laser signals. Some would also provide navigation and timing, similar to GPS. The plan is only an application so far.",
-      "whyItMatters": "Future Moon missions and rovers will need reliable communication and navigation. Lunarlink shows how ideas from Earth's internet are being extended into space.",
+      "category": "Internet",
+      "headline": "Mozilla says browser choice screens brought Firefox 8 million users",
+      "summary": "Mozilla CEO Anthony Enzor-DeMeo told Fortune that Firefox gained over 8 million users from EU rules requiring new devices to show a \"choice screen\" for picking a web browser. He also said Firefox lost about a million users after Windows 11 told people upgrading that it \"runs best on Edge.\" In the U.S., Chrome has about 56% of browser use, Safari about 30% and Firefox about 3%, according to Statcounter.",
+      "whyItMatters": "Most people stick with whatever app comes preinstalled. A single prompt or setup screen can shift millions of users, which is why regulators watch them closely.",
       "csp": {
-        "idea": "Computer Systems and Networks",
-        "connection": "Data travels through relays between networks, the same layered routing idea that makes the internet work."
+        "idea": "Impact of Computing",
+        "connection": "Defaults and on-screen prompts nudge user decisions, affecting competition between software makers."
       },
       "sources": [
+        {
+          "name": "Fortune",
+          "date": "2026-12-29",
+          "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"
+        }
+      ]
+    },
+    {
+      "id": "langlands-ai-proof-claim",
+      "type": "news",
+      "category": "Math and AI",
+      "headline": "Anonymous AI-assisted proof claims to solve a major math puzzle",
+      "summary": "An anonymous GitHub user posted about 18 million lines of code claiming to prove a large part of the Langlands program, a set of ideas linking different branches of math. The proof is written in Lean, a programming language that lets a computer check every step. MIT mathematician Andrew Sutherland is running an independent audit that had found no errors as of Dec. 29, but the claim is not yet verified.",
+      "whyItMatters": "Computers can now check proofs far too long for any person to read. If it holds up, it shows how AI and code are changing the way new math is discovered and checked.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "A proof checker is a program that verifies each logical step automatically, much like running tests to catch errors in code."
+      },
+      "sources": [
+        {
+          "name": "Scientific American",
+          "date": "2026-12-29",
+          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+        },
         {
           "name": "SiliconANGLE",
           "date": "2026-12-29",
-          "url": "https://siliconangle.com/2026/12/29/spacex-seeks-regulatory-approval-for-new-lunar-satellite-constellation/"
-        }
-      ]
-    },
-    {
-      "id": "windows-31-source-code",
-      "type": "news",
-      "category": "Tech History",
-      "headline": "Windows 3.1 source code turns up on the Internet Archive",
-      "summary": "An old IBM disc uploaded to the Internet Archive on Dec. 25 contains what developers say is Microsoft's original 1992 Windows 3.1 source code, the human-readable instructions behind the program. Hobbyists compiled it into a working copy and found developer comments and an unused sound clip. The code is still copyrighted, and Microsoft has not commented.",
-      "whyItMatters": "Source code shows how programmers really built software 34 years ago, comments and all. It also shows that sharing code publicly doesn't make it free to reuse.",
-      "csp": {
-        "idea": "Creative Development",
-        "connection": "Comments in source code document how a program works for other programmers, even decades later."
-      },
-      "sources": [
-        {
-          "name": "Notebookcheck",
-          "date": "2026-12-27",
-          "url": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html"
+          "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
         }
       ]
     }
