@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2026-12-31-daily",
+  "date": "2026-12-31",
+  "coverage": "Nine stories · teen feed law, Snap limits, leaked key, encryption risk, hearing-aid buds, smart ring, Intel writes, Firefox, AI math proof",
+  "cards": [
+    {
+      "id": "california-teen-feed-law",
+      "type": "news",
+      "category": "Social Media",
+      "headline": "Judge lets California limit addictive feeds for under-16s",
+      "summary": "A federal judge ruled Wednesday that Google, Meta and TikTok are unlikely to win their free-speech challenge to California's AB 1709, so it takes effect Jan. 1 while the case continues. For users under 16, apps must turn off personalized feeds, which pick posts using data about the user, and autoplay videos. A separate California law starting the same day has Apple require a parent to confirm the age of anyone under 18 creating a new Apple Account.",
+      "whyItMatters": "If you're under 16 in California, your feeds may soon look different. It shows how laws can require changes to the algorithms behind apps you use every day.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Recommendation algorithms use personal data to decide what users see, raising questions about who should control them."
+      },
+      "sources": [
+        {
+          "name": "The Next Web",
+          "date": "2026-12-31",
+          "url": "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge"
+        },
+        {
+          "name": "9to5Mac",
+          "date": "2026-12-23",
+          "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
+        }
+      ]
+    },
+    {
+      "id": "snap-teen-settlement",
+      "type": "news",
+      "category": "Social Media",
+      "headline": "Snap settles with states, adding default time limits for teens",
+      "summary": "Snap, the company behind Snapchat, agreed to a settlement with attorneys general from 38 U.S. states and territories plus Washington, D.C., over teen use of the app. For users 13 to 17, the terms include default daily time limits, limits on nighttime use, fewer notifications during school hours and break reminders. Snap will pay up to $500 million and admits no wrongdoing. The deal takes effect Feb. 1, needs court approval in each state and phases in changes.",
+      "whyItMatters": "Many students use Snapchat daily. The deal shows how limits like daily time caps and quiet hours can be built directly into an app's design.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Design choices such as default settings and notifications influence user behavior, an ethical issue software developers must weigh."
+      },
+      "sources": [
+        {
+          "name": "Snap Inc. SEC filing",
+          "date": "2026-12-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001564408/000119312526514090/d194242d8k.htm"
+        }
+      ]
+    },
+    {
+      "id": "basecamp-leaked-access-key",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Access key left in public code exposed data from 76,000 accounts",
+      "summary": "37signals, maker of the Basecamp and HEY apps, says an internal access key, a secret code that unlocks its systems, was accidentally published in public code and stayed exposed for over a year. Someone used it to reach data from about 76,000 accounts, including names, emails and, for some, billing addresses and the last four digits of cards. The company says passwords, full card numbers and customer content were not accessed.",
+      "whyItMatters": "One secret pasted into shared code can unlock a whole system, which is why programmers keep keys out of their code. Leaked names and emails can also be used to write convincing phishing emails.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Leaked credentials give unauthorized access to personal data, and stolen details can be used in phishing attacks."
+      },
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "date": "2026-12-30",
+          "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
+        }
+      ]
+    },
+    {
+      "id": "encryption-ai-risk-list",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "U.S. agencies name encryption methods at risk from AI lab discoveries",
+      "summary": "The NSA, CISA, NIST and other U.S. agencies said Dec. 30 which public-key encryption methods are at risk after researchers testing unreleased AI models found new math shortcuts for working out private keys. They say DSA, older Diffie-Hellman key-exchange groups and pairing-based cryptography should be replaced immediately, and common curves like P-256 phased out quickly. The agencies did not say these methods are broken.",
+      "whyItMatters": "Public-key encryption protects logins, messages and online payments. When the math behind it weakens, systems around the world have to switch to stronger methods, which takes years of work.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Public key encryption keeps data secure online, and it depends on certain math problems staying hard for computers to solve."
+      },
+      "sources": [
+        {
+          "name": "Nextgov/FCW",
+          "date": "2026-12-30",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+        },
+        {
+          "name": "SiliconANGLE",
+          "date": "2026-12-30",
+          "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-buds-hearing-aid",
+      "type": "news",
+      "category": "Accessibility",
+      "headline": "Some Galaxy Buds can now work as FDA-cleared hearing aids",
+      "summary": "Samsung began rolling out Hearing Aid, Hearing Test and Hearing Protection features to Galaxy Buds 4 Pro and Buds 3 Pro owners in the U.S. on Dec. 29. A five-minute test plays tones at different pitches to map each ear's hearing, and the hearing aid boosts the sounds the user hears less well. The FDA-cleared hearing aid mode is for adults 18 and up with mild to moderate hearing loss and needs a Galaxy phone on Android 17 or later.",
+      "whyItMatters": "Earbuds people already own can become an accessibility tool through a software update. Hearing Protection also lowers loud sounds above 80 decibels to help prevent hearing damage.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Software updates can add accessibility features to existing hardware, making technology more inclusive."
+      },
+      "sources": [
+        {
+          "name": "9to5Google",
+          "date": "2026-12-29",
+          "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
+        },
+        {
+          "name": "Samsung",
+          "date": "2026-08-11",
+          "url": "https://www.samsungmobilepress.com/articles/galaxy-buds-hearing-aid-fda-cleared"
+        }
+      ]
+    },
+    {
+      "id": "ultrahuman-spo2-disabled",
+      "type": "news",
+      "category": "Health Tech",
+      "headline": "Smart ring maker turns off blood oxygen tracking over accuracy",
+      "summary": "Ultrahuman has disabled blood oxygen (SpO2) tracking on its Ring Air and Ring Pro through their firmware, the software built into the device. The company says the feature \"doesn't yet meet the accuracy standards\" it wants for health measurements and plans to bring back an improved version in a future update, without giving a date. It confirmed the change on Reddit after a user noticed the reading had disappeared.",
+      "whyItMatters": "Health numbers from wearables are only useful if they're accurate. It also shows a company can change what your device does long after you buy it.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Data from sensors can be inaccurate, and conclusions drawn from unreliable data can be misleading."
+      },
+      "sources": [
+        {
+          "name": "Gizmodo",
+          "date": "2026-12-29",
+          "url": "https://gizmodo.com/superhuman-smart-ring-blood-oxygen-feature-2000858364"
+        }
+      ]
+    },
+    {
+      "id": "intel-telemetry-ssd-writes",
+      "type": "news",
+      "category": "Computer Systems",
+      "headline": "Developer finds Intel data tool rewriting gigabytes of files daily",
+      "summary": "A developer tested Intel's optional Computing Improvement Program, which collects data about how a PC performs, and found its background service requested 11.5 GB of writes to a laptop's SSD in one day. Most of that was the same small database files being rewritten again and again. In a lab replay, saving the data in one-minute batches cut writes from 2,315 MB to 68 MB. Intel has not publicly responded, and only two systems were tested.",
+      "whyItMatters": "How a program saves data affects how hard it works the hardware. Grouping many small saves into fewer larger ones is a simple design choice that cut writes by about 97% in this test.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Changing how often a program saves data can make it far more efficient without changing what it does."
+      },
+      "sources": [
+        {
+          "name": "Wccftech",
+          "date": "2026-12-29",
+          "url": "https://wccftech.com/after-amd-and-nvidia-intels-optional-telemetry-software-is-reportedly-writing-11-5-gb-of-data-to-ssds-every-day/"
+        },
+        {
+          "name": "WindowsForum",
+          "date": "2026-12-29",
+          "url": "https://windowsforum.com/news/intel-cip-2-4-11261-developer-reports-up-to-11-5-gb-of-daily-writes-on-windows-11-laptop.459003/"
+        }
+      ]
+    },
+    {
+      "id": "firefox-browser-choice-screens",
+      "type": "news",
+      "category": "Internet",
+      "headline": "Mozilla says browser choice screens brought Firefox 8 million users",
+      "summary": "Mozilla CEO Anthony Enzor-DeMeo told Fortune that Firefox gained over 8 million users from EU rules requiring new devices to show a \"choice screen\" for picking a web browser. He also said Firefox lost about a million users after Windows 11 told people upgrading that it \"runs best on Edge.\" In the U.S., Chrome has about 56% of browser use, Safari about 30% and Firefox about 3%, according to Statcounter.",
+      "whyItMatters": "Most people stick with whatever app comes preinstalled. A single prompt or setup screen can shift millions of users, which is why regulators watch them closely.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Defaults and on-screen prompts nudge user decisions, affecting competition between software makers."
+      },
+      "sources": [
+        {
+          "name": "Fortune",
+          "date": "2026-12-29",
+          "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"
+        }
+      ]
+    },
+    {
+      "id": "langlands-ai-proof-claim",
+      "type": "news",
+      "category": "Math and AI",
+      "headline": "Anonymous AI-assisted proof claims to solve a major math puzzle",
+      "summary": "An anonymous GitHub user posted about 18 million lines of code claiming to prove a large part of the Langlands program, a set of ideas linking different branches of math. The proof is written in Lean, a programming language that lets a computer check every step. MIT mathematician Andrew Sutherland is running an independent audit that had found no errors as of Dec. 29, but the claim is not yet verified.",
+      "whyItMatters": "Computers can now check proofs far too long for any person to read. If it holds up, it shows how AI and code are changing the way new math is discovered and checked.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "A proof checker is a program that verifies each logical step automatically, much like running tests to catch errors in code."
+      },
+      "sources": [
+        {
+          "name": "Scientific American",
+          "date": "2026-12-29",
+          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
+        },
+        {
+          "name": "SiliconANGLE",
+          "date": "2026-12-29",
+          "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+        }
+      ]
+    }
+  ]
+}
