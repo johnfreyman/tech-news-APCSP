@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "editionId": "2027-01-01-daily",
+  "date": "2027-01-01",
+  "coverage": "Nine stories · chatbot laws, PaperCut attacks, SIM checks, Spain arrest, Ladybird, Withings, Waymo storms, Steam sales, week 53",
+  "cards": [
+    {
+      "id": "wa-oregon-chatbot-laws",
+      "type": "news",
+      "category": "Artificial Intelligence",
+      "headline": "Washington and Oregon chatbot rules for minors start today",
+      "summary": "New laws in Washington and Oregon took effect Jan. 1 for AI companion chatbots, apps built to chat like a friend. Washington's law requires them to say they are AI, not human, and to repeat that every hour for users the company knows are minors. Both states require plans to spot signs of self-harm and point users to crisis help such as 988. Oregon also requires \"take a break\" reminders for minors.",
+      "whyItMatters": "If you use an AI chat app in Washington, it now has to keep telling you it isn't a person. The laws also show lawmakers writing rules for how software talks to teens.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Laws can require developers to add features, like disclosures and safety checks, that change how a program interacts with users."
+      },
+      "sources": [
+        {
+          "name": "UNILAD Tech",
+          "date": "2026-12-31",
+          "url": "https://www.uniladtech.com/news/new-laws-take-effect-us-ai-technology-148668-20261231"
+        },
+        {
+          "name": "Future of Privacy Forum",
+          "date": "2026-04-07",
+          "url": "https://fpf.org/blog/the-rest-of-the-west-oregon-and-washington-build-on-california-chatbot-law/"
+        }
+      ]
+    },
+    {
+      "id": "papercut-ai-assisted-attacks",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Printing software hit by attacks that chained several flaws",
+      "summary": "PaperCut, whose software manages printing for many organizations, warned of \"AI-generated, multi-step attacks\" on its servers that are reachable from the internet. The attacks chained several security flaws together to break into servers. PaperCut scheduled fixes for Dec. 28, and on Dec. 30 the U.S. agency CISA added the flaws to its list of actively exploited bugs, telling federal agencies to patch by Jan. 2 or Jan. 13.",
+      "whyItMatters": "Even a printing server can be a doorway into a network. PaperCut says attackers can now turn a new fix into an attack within a day or two, so patching fast matters.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Software vulnerabilities can be combined by attackers, and applying security updates quickly reduces the risk."
+      },
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "date": "2026-12-31",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+        },
+        {
+          "name": "The Hacker News",
+          "date": "2026-12-24",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+      ]
+    },
+    {
+      "id": "india-sim-binding",
+      "type": "news",
+      "category": "Privacy & Identity",
+      "headline": "India starts requiring messaging apps to check for your SIM card",
+      "summary": "Starting Jan. 1, India requires apps like WhatsApp to create new accounts only with \"SIM binding,\" meaning the app checks that the SIM card for the registered phone number is in the phone. Existing accounts get automated checks and prompts and may eventually be logged out. India's telecom ministry says this fights fraud by criminals who use accounts without the SIM. A digital rights group says it goes beyond the law and raises privacy concerns.",
+      "whyItMatters": "A phone number often works like your online ID. This rule shows the tradeoff between tracing scammers and keeping records of which SIM is in which phone.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Authentication rules can reduce fraud, but collecting device data for checks raises privacy and access questions."
+      },
+      "sources": [
+        {
+          "name": "Khaleej Times (Reuters)",
+          "date": "2026-12-12",
+          "url": "https://www.khaleejtimes.com/world/asia/india-sim-binding-new-users-whatsapp-messaging-apps"
+        },
+        {
+          "name": "FoneArena",
+          "date": "2026-12-12",
+          "url": "https://www.fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html"
+        },
+        {
+          "name": "Internet Freedom Foundation",
+          "date": "2026-12-16",
+          "url": "https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/"
+        }
+      ]
+    },
+    {
+      "id": "spain-traffic-agency-arrest",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Spain arrests suspect in AI-assisted attack on traffic agency",
+      "summary": "Spanish police arrested a man in Barcelona over a Dec. 21 cyberattack on the DGT, Spain's national traffic agency. The attack knocked out its website and phone app, delaying vehicle registrations and driving test results. Spain's interior ministry says the suspect appears to have used an AI tool that could automate several steps of an attack and run many operations at once. Police have not ruled out links to other recent attacks.",
+      "whyItMatters": "Government websites handle everyday tasks like driving tests. Automated tools let one attacker do more at once, so defenders need systems that can keep up.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Cyberattacks can disrupt public services, and automation can increase the scale of an attack."
+      },
+      "sources": [
+        {
+          "name": "TimesLIVE (Reuters)",
+          "date": "2026-12-30",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-30-man-suspected-of-ai-powered-cyberattacks-arrested-in-spain/"
+        }
+      ]
+    },
+    {
+      "id": "ladybird-windows-alpha",
+      "type": "news",
+      "category": "Software",
+      "headline": "Browser built from scratch releases its first Windows test version",
+      "summary": "Ladybird, a web browser made by a nonprofit, released its first Windows alpha on Dec. 30; an alpha is an early test version. Nearly every major browser runs on one of three engines: Google's Blink, Apple's WebKit or Mozilla's Gecko. Ladybird uses its own engine, written without code from any of them. The project warns the alpha has bugs and makes no security promises yet.",
+      "whyItMatters": "The engine decides how every webpage you visit is drawn and run. Having more independent engines means fewer browsers share the same bugs and one company has less control over the web.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Browsers follow shared web standards so pages written in HTML, CSS and JavaScript work the same across different engines."
+      },
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "date": "2026-12-30",
+          "url": "https://siliconangle.com/2026/12/30/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-first-alpha/"
+        }
+      ]
+    },
+    {
+      "id": "withings-grapheneos",
+      "type": "news",
+      "category": "Health & Wearables",
+      "headline": "Health device maker reverses app change that locked out some phones",
+      "summary": "A December update to the Withings app, used to set up and sync its smartwatches, scales and blood pressure monitors, added a Google check called Play Integrity. It confirms an app runs on a certified Android phone, so phones running alternatives like GrapheneOS were blocked. After complaints, Withings said it will undo the change. Reports say a fixed version is due to start rolling out Jan. 4.",
+      "whyItMatters": "When your device depends on an app, a single update can cut off access to your own health data. It shows how one security setting can affect real users.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Apps can check the system they run on; strict checks may improve security but can exclude legitimate users."
+      },
+      "sources": [
+        {
+          "name": "iDevice",
+          "date": "2026-12-29",
+          "url": "https://idevice.com/withings-android-app-now-refuses-to-run-on-grapheneos-phones"
+        },
+        {
+          "name": "mobiFlip",
+          "date": "2026-12-30",
+          "url": "https://www.mobiflip.de/withings-rudert-zurueck-grapheneos-bleibt-nutzbar/"
+        }
+      ]
+    },
+    {
+      "id": "waymo-storm-pause",
+      "type": "news",
+      "category": "Transportation",
+      "headline": "Waymo pauses Bay Area robotaxi rides as storms hit California",
+      "summary": "Waymo, which runs driverless taxis, paused rides in San Francisco and the wider Bay Area on Tuesday as heavy rain, high winds and landslide risk moved in. The company said it would decide on New Year's Day whether to restart service. Forecasters expected nearly back-to-back storms through Jan. 1.",
+      "whyItMatters": "Self-driving cars depend on sensors and software to read the road. Pausing in extreme weather shows companies still treat some conditions as too risky for the software.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Automated systems have limits, and people must decide when conditions fall outside what the software can safely handle."
+      },
+      "sources": [
+        {
+          "name": "CBS San Francisco",
+          "date": "2026-12-29",
+          "url": "https://cbsnews.com/sanfrancisco/news/waymo-suspends-bay-area-service-during-storm"
+        },
+        {
+          "name": "Palo Alto Online",
+          "date": "2026-12-29",
+          "url": "https://www.paloaltoonline.com/transportation/2026/12/29/waymo-pauses-bay-area-service-amid-storms/"
+        }
+      ]
+    },
+    {
+      "id": "steam-2026-old-games",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "Only 30 of Steam's 100 top sellers in 2026 were new games",
+      "summary": "Steam's \"Best of 2026\" list ranks the 100 games that earned the most money on the store this year, and only 30 of them came out in 2026. That's despite about 35,000 new games launching on Steam in 2026, up from roughly 21,000 in 2025, according to IG News, which cited Steam's charts. Players kept spending on older games.",
+      "whyItMatters": "Thousands of new games a year makes it hard for any one to get noticed. Rankings like this come from sales data, which can reveal trends no single player would notice.",
+      "csp": {
+        "idea": "Data",
+        "connection": "Large sales datasets can be summarized into rankings that reveal trends, like players favoring older games."
+      },
+      "sources": [
+        {
+          "name": "Game Informer",
+          "date": "2026-12-30",
+          "url": "https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year"
+        },
+        {
+          "name": "IG News",
+          "date": "2026-12-30",
+          "url": "https://news.instant-gaming.com/en/articles/23789-steam-added-35-000-new-games-in-2026-and-phantom-blade-zero-tops-the-sales-charts-among-new-releases"
+        }
+      ]
+    },
+    {
+      "id": "iso-week-53-bug",
+      "type": "concept",
+      "category": "CSP in the Wild",
+      "headline": "CSP in the Wild: Why today is still week 53 of 2026",
+      "summary": "Under the ISO calendar standard, a week belongs to the year that contains its Thursday. This week's Thursday was Dec. 31, so Jan. 1 to 3, 2027, count as week 53 of 2026, and week 1 of 2027 starts Monday, Jan. 4. Code that combines the regular year with the week number can produce \"2027-W53,\" a label for a week that doesn't exist and that sorts after every other week of 2027.",
+      "whyItMatters": "Date bugs often hide until edge cases like New Year's. Testing code with boundary dates, not just typical ones, helps catch errors before users see them.",
+      "csp": {
+        "idea": "Algorithms and Programming",
+        "connection": "Programs must handle edge cases; testing boundary values like year changes reveals logic errors."
+      },
+      "sources": [
+        {
+          "name": "DEV Community",
+          "date": "2027-01-01",
+          "url": "https://dev.to/vladimirdev/its-2027-but-your-code-may-think-its-2026-three-new-year-date-bugs-318b"
+        }
+      ]
+    }
+  ]
+}

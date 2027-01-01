@@ -1,202 +1,212 @@
 {
   "schemaVersion": 1,
-  "editionId": "2026-12-31-daily",
-  "date": "2026-12-31",
-  "coverage": "Nine stories · teen feed law, Snap limits, leaked key, encryption risk, hearing-aid buds, smart ring, Intel writes, Firefox, AI math proof",
+  "editionId": "2027-01-01-daily",
+  "date": "2027-01-01",
+  "coverage": "Nine stories · chatbot laws, PaperCut attacks, SIM checks, Spain arrest, Ladybird, Withings, Waymo storms, Steam sales, week 53",
   "cards": [
     {
-      "id": "california-teen-feed-law",
+      "id": "wa-oregon-chatbot-laws",
       "type": "news",
-      "category": "Social Media",
-      "headline": "Judge lets California limit addictive feeds for under-16s",
-      "summary": "A federal judge ruled Wednesday that Google, Meta and TikTok are unlikely to win their free-speech challenge to California's AB 1709, so it takes effect Jan. 1 while the case continues. For users under 16, apps must turn off personalized feeds, which pick posts using data about the user, and autoplay videos. A separate California law starting the same day has Apple require a parent to confirm the age of anyone under 18 creating a new Apple Account.",
-      "whyItMatters": "If you're under 16 in California, your feeds may soon look different. It shows how laws can require changes to the algorithms behind apps you use every day.",
+      "category": "Artificial Intelligence",
+      "headline": "Washington and Oregon chatbot rules for minors start today",
+      "summary": "New laws in Washington and Oregon took effect Jan. 1 for AI companion chatbots, apps built to chat like a friend. Washington's law requires them to say they are AI, not human, and to repeat that every hour for users the company knows are minors. Both states require plans to spot signs of self-harm and point users to crisis help such as 988. Oregon also requires \"take a break\" reminders for minors.",
+      "whyItMatters": "If you use an AI chat app in Washington, it now has to keep telling you it isn't a person. The laws also show lawmakers writing rules for how software talks to teens.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Recommendation algorithms use personal data to decide what users see, raising questions about who should control them."
+        "connection": "Laws can require developers to add features, like disclosures and safety checks, that change how a program interacts with users."
       },
       "sources": [
         {
-          "name": "The Next Web",
+          "name": "UNILAD Tech",
           "date": "2026-12-31",
-          "url": "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge"
+          "url": "https://www.uniladtech.com/news/new-laws-take-effect-us-ai-technology-148668-20261231"
         },
         {
-          "name": "9to5Mac",
-          "date": "2026-12-23",
-          "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
+          "name": "Future of Privacy Forum",
+          "date": "2026-04-07",
+          "url": "https://fpf.org/blog/the-rest-of-the-west-oregon-and-washington-build-on-california-chatbot-law/"
         }
       ]
     },
     {
-      "id": "snap-teen-settlement",
-      "type": "news",
-      "category": "Social Media",
-      "headline": "Snap settles with states, adding default time limits for teens",
-      "summary": "Snap, the company behind Snapchat, agreed to a settlement with attorneys general from 38 U.S. states and territories plus Washington, D.C., over teen use of the app. For users 13 to 17, the terms include default daily time limits, limits on nighttime use, fewer notifications during school hours and break reminders. Snap will pay up to $500 million and admits no wrongdoing. The deal takes effect Feb. 1, needs court approval in each state and phases in changes.",
-      "whyItMatters": "Many students use Snapchat daily. The deal shows how limits like daily time caps and quiet hours can be built directly into an app's design.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Design choices such as default settings and notifications influence user behavior, an ethical issue software developers must weigh."
-      },
-      "sources": [
-        {
-          "name": "Snap Inc. SEC filing",
-          "date": "2026-12-30",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001564408/000119312526514090/d194242d8k.htm"
-        }
-      ]
-    },
-    {
-      "id": "basecamp-leaked-access-key",
+      "id": "papercut-ai-assisted-attacks",
       "type": "news",
       "category": "Cybersecurity",
-      "headline": "Access key left in public code exposed data from 76,000 accounts",
-      "summary": "37signals, maker of the Basecamp and HEY apps, says an internal access key, a secret code that unlocks its systems, was accidentally published in public code and stayed exposed for over a year. Someone used it to reach data from about 76,000 accounts, including names, emails and, for some, billing addresses and the last four digits of cards. The company says passwords, full card numbers and customer content were not accessed.",
-      "whyItMatters": "One secret pasted into shared code can unlock a whole system, which is why programmers keep keys out of their code. Leaked names and emails can also be used to write convincing phishing emails.",
+      "headline": "Printing software hit by attacks that chained several flaws",
+      "summary": "PaperCut, whose software manages printing for many organizations, warned of \"AI-generated, multi-step attacks\" on its servers that are reachable from the internet. The attacks chained several security flaws together to break into servers. PaperCut scheduled fixes for Dec. 28, and on Dec. 30 the U.S. agency CISA added the flaws to its list of actively exploited bugs, telling federal agencies to patch by Jan. 2 or Jan. 13.",
+      "whyItMatters": "Even a printing server can be a doorway into a network. PaperCut says attackers can now turn a new fix into an attack within a day or two, so patching fast matters.",
       "csp": {
         "idea": "Impact of Computing",
-        "connection": "Leaked credentials give unauthorized access to personal data, and stolen details can be used in phishing attacks."
+        "connection": "Software vulnerabilities can be combined by attackers, and applying security updates quickly reduces the risk."
       },
       "sources": [
         {
-          "name": "9to5Mac",
-          "date": "2026-12-30",
-          "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/"
-        }
-      ]
-    },
-    {
-      "id": "encryption-ai-risk-list",
-      "type": "news",
-      "category": "Cybersecurity",
-      "headline": "U.S. agencies name encryption methods at risk from AI lab discoveries",
-      "summary": "The NSA, CISA, NIST and other U.S. agencies said Dec. 30 which public-key encryption methods are at risk after researchers testing unreleased AI models found new math shortcuts for working out private keys. They say DSA, older Diffie-Hellman key-exchange groups and pairing-based cryptography should be replaced immediately, and common curves like P-256 phased out quickly. The agencies did not say these methods are broken.",
-      "whyItMatters": "Public-key encryption protects logins, messages and online payments. When the math behind it weakens, systems around the world have to switch to stronger methods, which takes years of work.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Public key encryption keeps data secure online, and it depends on certain math problems staying hard for computers to solve."
-      },
-      "sources": [
-        {
-          "name": "Nextgov/FCW",
-          "date": "2026-12-30",
-          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+          "name": "The Hacker News",
+          "date": "2026-12-31",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
         },
+        {
+          "name": "The Hacker News",
+          "date": "2026-12-24",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+        }
+      ]
+    },
+    {
+      "id": "india-sim-binding",
+      "type": "news",
+      "category": "Privacy & Identity",
+      "headline": "India starts requiring messaging apps to check for your SIM card",
+      "summary": "Starting Jan. 1, India requires apps like WhatsApp to create new accounts only with \"SIM binding,\" meaning the app checks that the SIM card for the registered phone number is in the phone. Existing accounts get automated checks and prompts and may eventually be logged out. India's telecom ministry says this fights fraud by criminals who use accounts without the SIM. A digital rights group says it goes beyond the law and raises privacy concerns.",
+      "whyItMatters": "A phone number often works like your online ID. This rule shows the tradeoff between tracing scammers and keeping records of which SIM is in which phone.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Authentication rules can reduce fraud, but collecting device data for checks raises privacy and access questions."
+      },
+      "sources": [
+        {
+          "name": "Khaleej Times (Reuters)",
+          "date": "2026-12-12",
+          "url": "https://www.khaleejtimes.com/world/asia/india-sim-binding-new-users-whatsapp-messaging-apps"
+        },
+        {
+          "name": "FoneArena",
+          "date": "2026-12-12",
+          "url": "https://www.fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html"
+        },
+        {
+          "name": "Internet Freedom Foundation",
+          "date": "2026-12-16",
+          "url": "https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/"
+        }
+      ]
+    },
+    {
+      "id": "spain-traffic-agency-arrest",
+      "type": "news",
+      "category": "Cybersecurity",
+      "headline": "Spain arrests suspect in AI-assisted attack on traffic agency",
+      "summary": "Spanish police arrested a man in Barcelona over a Dec. 21 cyberattack on the DGT, Spain's national traffic agency. The attack knocked out its website and phone app, delaying vehicle registrations and driving test results. Spain's interior ministry says the suspect appears to have used an AI tool that could automate several steps of an attack and run many operations at once. Police have not ruled out links to other recent attacks.",
+      "whyItMatters": "Government websites handle everyday tasks like driving tests. Automated tools let one attacker do more at once, so defenders need systems that can keep up.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Cyberattacks can disrupt public services, and automation can increase the scale of an attack."
+      },
+      "sources": [
+        {
+          "name": "TimesLIVE (Reuters)",
+          "date": "2026-12-30",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-30-man-suspected-of-ai-powered-cyberattacks-arrested-in-spain/"
+        }
+      ]
+    },
+    {
+      "id": "ladybird-windows-alpha",
+      "type": "news",
+      "category": "Software",
+      "headline": "Browser built from scratch releases its first Windows test version",
+      "summary": "Ladybird, a web browser made by a nonprofit, released its first Windows alpha on Dec. 30; an alpha is an early test version. Nearly every major browser runs on one of three engines: Google's Blink, Apple's WebKit or Mozilla's Gecko. Ladybird uses its own engine, written without code from any of them. The project warns the alpha has bugs and makes no security promises yet.",
+      "whyItMatters": "The engine decides how every webpage you visit is drawn and run. Having more independent engines means fewer browsers share the same bugs and one company has less control over the web.",
+      "csp": {
+        "idea": "Computer Systems and Networks",
+        "connection": "Browsers follow shared web standards so pages written in HTML, CSS and JavaScript work the same across different engines."
+      },
+      "sources": [
         {
           "name": "SiliconANGLE",
           "date": "2026-12-30",
-          "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries/"
+          "url": "https://siliconangle.com/2026/12/30/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-first-alpha/"
         }
       ]
     },
     {
-      "id": "galaxy-buds-hearing-aid",
+      "id": "withings-grapheneos",
       "type": "news",
-      "category": "Accessibility",
-      "headline": "Some Galaxy Buds can now work as FDA-cleared hearing aids",
-      "summary": "Samsung began rolling out Hearing Aid, Hearing Test and Hearing Protection features to Galaxy Buds 4 Pro and Buds 3 Pro owners in the U.S. on Dec. 29. A five-minute test plays tones at different pitches to map each ear's hearing, and the hearing aid boosts the sounds the user hears less well. The FDA-cleared hearing aid mode is for adults 18 and up with mild to moderate hearing loss and needs a Galaxy phone on Android 17 or later.",
-      "whyItMatters": "Earbuds people already own can become an accessibility tool through a software update. Hearing Protection also lowers loud sounds above 80 decibels to help prevent hearing damage.",
+      "category": "Health & Wearables",
+      "headline": "Health device maker reverses app change that locked out some phones",
+      "summary": "A December update to the Withings app, used to set up and sync its smartwatches, scales and blood pressure monitors, added a Google check called Play Integrity. It confirms an app runs on a certified Android phone, so phones running alternatives like GrapheneOS were blocked. After complaints, Withings said it will undo the change. Reports say a fixed version is due to start rolling out Jan. 4.",
+      "whyItMatters": "When your device depends on an app, a single update can cut off access to your own health data. It shows how one security setting can affect real users.",
       "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Software updates can add accessibility features to existing hardware, making technology more inclusive."
+        "idea": "Computer Systems and Networks",
+        "connection": "Apps can check the system they run on; strict checks may improve security but can exclude legitimate users."
       },
       "sources": [
         {
-          "name": "9to5Google",
+          "name": "iDevice",
           "date": "2026-12-29",
-          "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/"
+          "url": "https://idevice.com/withings-android-app-now-refuses-to-run-on-grapheneos-phones"
         },
         {
-          "name": "Samsung",
-          "date": "2026-08-11",
-          "url": "https://www.samsungmobilepress.com/articles/galaxy-buds-hearing-aid-fda-cleared"
+          "name": "mobiFlip",
+          "date": "2026-12-30",
+          "url": "https://www.mobiflip.de/withings-rudert-zurueck-grapheneos-bleibt-nutzbar/"
         }
       ]
     },
     {
-      "id": "ultrahuman-spo2-disabled",
+      "id": "waymo-storm-pause",
       "type": "news",
-      "category": "Health Tech",
-      "headline": "Smart ring maker turns off blood oxygen tracking over accuracy",
-      "summary": "Ultrahuman has disabled blood oxygen (SpO2) tracking on its Ring Air and Ring Pro through their firmware, the software built into the device. The company says the feature \"doesn't yet meet the accuracy standards\" it wants for health measurements and plans to bring back an improved version in a future update, without giving a date. It confirmed the change on Reddit after a user noticed the reading had disappeared.",
-      "whyItMatters": "Health numbers from wearables are only useful if they're accurate. It also shows a company can change what your device does long after you buy it.",
+      "category": "Transportation",
+      "headline": "Waymo pauses Bay Area robotaxi rides as storms hit California",
+      "summary": "Waymo, which runs driverless taxis, paused rides in San Francisco and the wider Bay Area on Tuesday as heavy rain, high winds and landslide risk moved in. The company said it would decide on New Year's Day whether to restart service. Forecasters expected nearly back-to-back storms through Jan. 1.",
+      "whyItMatters": "Self-driving cars depend on sensors and software to read the road. Pausing in extreme weather shows companies still treat some conditions as too risky for the software.",
+      "csp": {
+        "idea": "Impact of Computing",
+        "connection": "Automated systems have limits, and people must decide when conditions fall outside what the software can safely handle."
+      },
+      "sources": [
+        {
+          "name": "CBS San Francisco",
+          "date": "2026-12-29",
+          "url": "https://cbsnews.com/sanfrancisco/news/waymo-suspends-bay-area-service-during-storm"
+        },
+        {
+          "name": "Palo Alto Online",
+          "date": "2026-12-29",
+          "url": "https://www.paloaltoonline.com/transportation/2026/12/29/waymo-pauses-bay-area-service-amid-storms/"
+        }
+      ]
+    },
+    {
+      "id": "steam-2026-old-games",
+      "type": "news",
+      "category": "Gaming",
+      "headline": "Only 30 of Steam's 100 top sellers in 2026 were new games",
+      "summary": "Steam's \"Best of 2026\" list ranks the 100 games that earned the most money on the store this year, and only 30 of them came out in 2026. That's despite about 35,000 new games launching on Steam in 2026, up from roughly 21,000 in 2025, according to IG News, which cited Steam's charts. Players kept spending on older games.",
+      "whyItMatters": "Thousands of new games a year makes it hard for any one to get noticed. Rankings like this come from sales data, which can reveal trends no single player would notice.",
       "csp": {
         "idea": "Data",
-        "connection": "Data from sensors can be inaccurate, and conclusions drawn from unreliable data can be misleading."
+        "connection": "Large sales datasets can be summarized into rankings that reveal trends, like players favoring older games."
       },
       "sources": [
         {
-          "name": "Gizmodo",
-          "date": "2026-12-29",
-          "url": "https://gizmodo.com/superhuman-smart-ring-blood-oxygen-feature-2000858364"
-        }
-      ]
-    },
-    {
-      "id": "intel-telemetry-ssd-writes",
-      "type": "news",
-      "category": "Computer Systems",
-      "headline": "Developer finds Intel data tool rewriting gigabytes of files daily",
-      "summary": "A developer tested Intel's optional Computing Improvement Program, which collects data about how a PC performs, and found its background service requested 11.5 GB of writes to a laptop's SSD in one day. Most of that was the same small database files being rewritten again and again. In a lab replay, saving the data in one-minute batches cut writes from 2,315 MB to 68 MB. Intel has not publicly responded, and only two systems were tested.",
-      "whyItMatters": "How a program saves data affects how hard it works the hardware. Grouping many small saves into fewer larger ones is a simple design choice that cut writes by about 97% in this test.",
-      "csp": {
-        "idea": "Algorithms and Programming",
-        "connection": "Changing how often a program saves data can make it far more efficient without changing what it does."
-      },
-      "sources": [
-        {
-          "name": "Wccftech",
-          "date": "2026-12-29",
-          "url": "https://wccftech.com/after-amd-and-nvidia-intels-optional-telemetry-software-is-reportedly-writing-11-5-gb-of-data-to-ssds-every-day/"
+          "name": "Game Informer",
+          "date": "2026-12-30",
+          "url": "https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year"
         },
         {
-          "name": "WindowsForum",
-          "date": "2026-12-29",
-          "url": "https://windowsforum.com/news/intel-cip-2-4-11261-developer-reports-up-to-11-5-gb-of-daily-writes-on-windows-11-laptop.459003/"
+          "name": "IG News",
+          "date": "2026-12-30",
+          "url": "https://news.instant-gaming.com/en/articles/23789-steam-added-35-000-new-games-in-2026-and-phantom-blade-zero-tops-the-sales-charts-among-new-releases"
         }
       ]
     },
     {
-      "id": "firefox-browser-choice-screens",
-      "type": "news",
-      "category": "Internet",
-      "headline": "Mozilla says browser choice screens brought Firefox 8 million users",
-      "summary": "Mozilla CEO Anthony Enzor-DeMeo told Fortune that Firefox gained over 8 million users from EU rules requiring new devices to show a \"choice screen\" for picking a web browser. He also said Firefox lost about a million users after Windows 11 told people upgrading that it \"runs best on Edge.\" In the U.S., Chrome has about 56% of browser use, Safari about 30% and Firefox about 3%, according to Statcounter.",
-      "whyItMatters": "Most people stick with whatever app comes preinstalled. A single prompt or setup screen can shift millions of users, which is why regulators watch them closely.",
-      "csp": {
-        "idea": "Impact of Computing",
-        "connection": "Defaults and on-screen prompts nudge user decisions, affecting competition between software makers."
-      },
-      "sources": [
-        {
-          "name": "Fortune",
-          "date": "2026-12-29",
-          "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"
-        }
-      ]
-    },
-    {
-      "id": "langlands-ai-proof-claim",
-      "type": "news",
-      "category": "Math and AI",
-      "headline": "Anonymous AI-assisted proof claims to solve a major math puzzle",
-      "summary": "An anonymous GitHub user posted about 18 million lines of code claiming to prove a large part of the Langlands program, a set of ideas linking different branches of math. The proof is written in Lean, a programming language that lets a computer check every step. MIT mathematician Andrew Sutherland is running an independent audit that had found no errors as of Dec. 29, but the claim is not yet verified.",
-      "whyItMatters": "Computers can now check proofs far too long for any person to read. If it holds up, it shows how AI and code are changing the way new math is discovered and checked.",
+      "id": "iso-week-53-bug",
+      "type": "concept",
+      "category": "CSP in the Wild",
+      "headline": "CSP in the Wild: Why today is still week 53 of 2026",
+      "summary": "Under the ISO calendar standard, a week belongs to the year that contains its Thursday. This week's Thursday was Dec. 31, so Jan. 1 to 3, 2027, count as week 53 of 2026, and week 1 of 2027 starts Monday, Jan. 4. Code that combines the regular year with the week number can produce \"2027-W53,\" a label for a week that doesn't exist and that sorts after every other week of 2027.",
+      "whyItMatters": "Date bugs often hide until edge cases like New Year's. Testing code with boundary dates, not just typical ones, helps catch errors before users see them.",
       "csp": {
         "idea": "Algorithms and Programming",
-        "connection": "A proof checker is a program that verifies each logical step automatically, much like running tests to catch errors in code."
+        "connection": "Programs must handle edge cases; testing boundary values like year changes reveals logic errors."
       },
       "sources": [
         {
-          "name": "Scientific American",
-          "date": "2026-12-29",
-          "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/"
-        },
-        {
-          "name": "SiliconANGLE",
-          "date": "2026-12-29",
-          "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/"
+          "name": "DEV Community",
+          "date": "2027-01-01",
+          "url": "https://dev.to/vladimirdev/its-2027-but-your-code-may-think-its-2026-three-new-year-date-bugs-318b"
         }
       ]
     }
